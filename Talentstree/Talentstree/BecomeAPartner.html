@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Become a Partner — Software Development Partnership | Talentstree</title>
+<meta name="description"
+    content="Talentstree builds elite software, mobile, cloud and AI products for ambitious teams worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#000000;              /* pure black */
+    --bg-2:#0a0a0a;
+    --panel:#141414;
+    --panel-2:#1c1c1c;
+    --line:#2a2a2a;
+    --muted:#9a9a9a;           /* neutral grey */
+    --text:#ffffff;
+    --white:#ffffff;
+    --beige:#ffffff;
+    --beige-2:#e6e6e6;
+    --beige-soft:#ffffff;
+    --glow:radial-gradient(1200px 500px at 50% -10%, rgba(255,255,255,.12), transparent 60%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--text);font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  h1,h2,h3,h4{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;color:var(--white);font-weight:700}
+  .beige h1,.beige h2,.beige h3,.beige h4{color:#000}
+  .container{max-width:1400px;margin:0 auto;padding:0 4px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--line);transition:all .25s ease;cursor:pointer;font-family:inherit}
+  .btn-primary{background:#ffffff;color:#000000;border-color:transparent;box-shadow:0 10px 30px -10px rgba(255,255,255,.35)}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 18px 40px -12px rgba(255,255,255,.5)}
+  .btn-ghost{background:transparent;color:var(--white)}
+  .btn-ghost:hover{background:var(--panel-2)}
+  .btn-light{background:#fff;color:#000;border-color:transparent}
+  .btn-light:hover{background:#e6e6e6}
+
+  /* CIRCUIT TEXTURE */
+  .circuit-bg{position:relative;background:#000;overflow:hidden}
+  .circuit-bg::before{content:"";position:absolute;inset:0;background:url('./images/circuit-bg.png') center/cover;opacity:.32;pointer-events:none}
+  .circuit-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 20% 20%, rgba(255,255,255,.06), transparent 60%),radial-gradient(700px 400px at 80% 80%, rgba(255,255,255,.04), transparent 60%);pointer-events:none}
+  .circuit-bg > *{position:relative;z-index:1}
+
+   /* NAV */
+   header.nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      transition: background 0.3s ease;
+    }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque';font-weight:1000;font-size:50px;color:#fff;letter-spacing:.02em}
+  .logo img{height:85px;width:200px;object-fit:contain}
+  nav.primary{display:flex;gap:2px;align-items:center}
+  .nav-item{position:static}
+  .nav-link{padding:10px 14px;border-radius:8px;font-size:14px;font-weight:500;color:#ffffff;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:inherit;background:none;border:none}
+  .nav-link:hover{color:#fff;background:var(--panel-2)}
+  .caret{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;opacity:.7}
+.nav-item::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 56px;
+      height: 16px;
+      display: none
+    }
+
+    .nav-item:hover::after,
+    .nav-item:focus-within::after {
+      display: block
+    }
+
+/* Navigation */
+nav.primary{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    margin-left:0;
+}
+
+  .nav-item{position:static}
+  .nav-link{padding:10px 14px;border-radius:8px;font-size:15px;font-weight:500;color:#ffffff;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:inherit;background:none;border:none}
+  .nav-link:hover{color:#fff;background:var(--panel-2)}
+  .caret{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;opacity:.7}
+
+  /* MEGA MENU — full screen width, white background */
+  .mega{
+    position:fixed; top:72px; left:0; right:0; width:100vw;
+    background:#ffffff;
+    border-top:1px solid #e5e5e5; border-bottom:1px solid #e5e5e5;
+    padding:36px 0;
+    box-shadow:0 40px 80px -20px rgba(0,0,0,.4);
+    border-radius: 0 0 60px 60px;
+    opacity:0; visibility:hidden; transform:translateY(6px);
+    transition:opacity .2s ease, transform .2s ease, visibility .2s;
+    pointer-events:none;
+  }
+
+  .nav-item:hover > .mega, .nav-item:focus-within > .mega{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .mega-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:1240px;margin:0 auto;padding:0 24px}
+  @media (max-width:1240px){ .mega-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:720px){ .mega{padding:20px 0} .mega-grid{grid-template-columns:1fr;gap:18px;padding:0 16px} .mega .promo{min-height:160px} }
+  .mega h4{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#000;margin-bottom:14px;font-weight:1200;font-family:'Manrope'}
+  .mega ul{list-style:none;display:flex;flex-direction:column;gap:2px}
+  .mega li a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;font-size:14px;color:#000;font-weight:800}
+  .mega li a:hover{background:#f2f2f2;color:#000}
+  .mega .dot{width:6px;height:6px;border-radius:99px;background:#000;opacity:.5}
+  .mega .promo{grid-column:span 1;background-image:url('./images/circuit-bg.png');background-size:cover;background-position:center;border:1px solid #111;border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;min-height:200px;position:relative;overflow:hidden;background-color:#000}
+  .mega .promo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,.9))}
+  .mega .promo > *{position:relative;z-index:1}
+  .mega .promo strong{color:#fff;font-family:'Bricolage Grotesque';font-size:18px;display:block;margin-bottom:6px}
+  .mega .promo span{color:#e6e6e6;font-size:13px}
+
+  /* Hero */
+  .hero { padding: 140px 0 60px;; background: #fafafa; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .hero h1 { font-size: 54px; font-weight: 800; line-height: 1.15; color: #0a0a0a; margin-bottom: 26px; }
+  .hero p { color: #444; font-size: 16px; margin-bottom: 34px; max-width: 560px; }
+  .btn-dark { display: inline-block; background: #0a0a0a; color: #fff; padding: 16px 38px; border-radius: 40px; font-weight: 600; transition: transform .2s; }
+  .btn-dark:hover { transform: translateY(-2px); }
+  .hero-img img { border-radius: 12px; }
+
+  /* Important part */
+  .important { padding: 50px 0; background: #F5F5F5}
+  .important h2 { font-size: 34px; font-weight: 800; margin-bottom: 30px; color:  #0a0a0a;}
+  .important p { color: #333; margin-bottom: 22px; font-size: 16px; }
+  .important strong { color:  #0a0a0a; }
+
+  .next-partner {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 90px 20px 100px;
+    color: #fff;
+    z-index: 1;
+}
+
+.next-partner h2 { font-size: 44px; font-weight: 800; margin-bottom: 30px; color: #fafafa; }
+.join-btn { display: inline-block; background: #fff; color: #0a0a0a; padding: 18px 42px; border-radius: 40px; font-weight: 600; } 
+
+/* Background image */
+.next-partner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./images/circuit-bg.png") center/cover no-repeat;
+    filter: brightness(0.5) contrast(1.1);
+    z-index: -2;
+}
+
+/* Dark overlay */
+.next-partner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.45)
+    );
+    z-index: -1;
+}
+
+  /* Benefits */
+  .benefits { padding: 50px 0; background: #fafafa;}
+  .pill { display: inline-block; background: #0a0a0a; color: #fff; padding: 10px 22px; border-radius: 40px; font-size: 14px; font-weight: 600; margin-bottom: 22px; }
+  .benefits h2 { font-size: 40px; font-weight: 800; margin-bottom: 26px; color: #0a0a0a}
+  .benefits p { color: #333; font-size: 16px; margin-bottom: 20px; }
+  .benefits ul { padding-left: 24px; color: #333; }
+  .benefits ul li { margin-bottom: 14px; }
+
+  /* Partnership Types (dark w/ circuit)
+  .types { padding: 90px 0; background: linear-gradient(rgba(10,10,15,.94), rgba(10,10,15,.96)), url('./images/circuit-bg.png') center/cover no-repeat; color: #fff; }
+  .types-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: start; }
+  .types h2 { font-size: 38px; font-weight: 800; margin-bottom: 26px; }
+  .types p { color: #cfcfcf; font-size: 15px; line-height: 1.8; }
+  .accordion-item { border-bottom: 1px solid rgba(255,255,255,.15); padding: 24px 0; cursor: pointer; }
+  .acc-head { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+  .acc-title { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; }
+  .acc-title::before { content: '👍'; }
+  .acc-toggle { font-size: 26px; font-weight: 300; }
+  .acc-body { display: none; margin-top: 14px; color: #cfcfcf; font-size: 15px; line-height: 1.7; }
+  .accordion-item.open .acc-body { display: block; }
+  .accordion-item.open .acc-toggle { transform: rotate(45deg); } */
+
+  /* Partnership Types (dark w/ circuit) */
+.types {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0;
+    color: #fff;
+    z-index: 1;
+}
+
+/* Background Image */
+.types::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./images/circuit-bg.png") center/cover no-repeat;
+    filter: brightness(0.5) contrast(1.1) saturate(1.1);
+    z-index: -2;
+}
+
+/* Gradient Overlay */
+.types::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.45)
+    );
+    z-index: -1;
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.types h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 26px;
+}
+
+.types p {
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.accordion-item {
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    padding: 24px 0;
+    cursor: pointer;
+}
+
+.acc-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.acc-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.acc-title::before {
+    content: "👍";
+}
+
+.acc-toggle {
+    font-size: 26px;
+    font-weight: 300;
+    transition: transform .3s ease;
+}
+
+.acc-body {
+    display: none;
+    margin-top: 14px;
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.accordion-item.open .acc-body {
+    display: block;
+}
+
+.accordion-item.open .acc-toggle {
+    transform: rotate(45deg);
+}
+
+  /* Programs */
+  .programs { padding: 50px 0; text-align: center; background:#fff}
+  .programs .pill { margin: 0 auto 24px; }
+  .programs h2 { font-size: 42px; font-weight: 800; margin-bottom: 18px; color: #0a0a0a;}
+  .programs .sub { color: #444; max-width: 800px; margin: 0 auto 60px;}
+  .programs-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: center; text-align: left; }
+  .prog-list { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 30px; }
+  .prog-item h3 { font-size: 20px; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+  .prog-item h3::before { content: '✓'; color: #0a0a0a; background: #f0f0f0; width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 14px; }
+  .prog-item p { color: #444; font-size: 14.5px; }
+  .prog-img img { border-radius: 12px; }
+
+  /* Solutions CTA banner */
+  .solutions { padding: 70px 0; background:#fff}
+  .solutions-banner { position: relative; border-radius: 14px; overflow: hidden; padding: 90px 20px; text-align: center; color: #fff; background: linear-gradient(rgba(10,10,15,.6), rgba(10,10,15,.6)), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80') center/cover; }
+  .solutions-banner h2 { font-size: 42px; font-weight: 800; margin-bottom: 30px; }
+  .solutions-banner .btn-light { display: inline-block; background: #fff; color: #0a0a0a; padding: 16px 38px; border-radius: 40px; font-weight: 600; }
+
+  /* Collab benefits */
+  .collab { padding: 40px 0 100px; background:#fff}
+  .collab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .collab h2 { font-size: 38px; font-weight: 800; margin-bottom: 22px; color: #0a0a0a}
+  .collab p { color: #444; font-size: 15.5px; }
+  .benefit-cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; }
+  .b-card { background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.08); border-radius: 12px; padding: 30px 22px; text-align: center; font-weight: 600; color: #0a0a0a; font-size: 15px; }
+
+ /* Partnership Types (dark w/ circuit) */
+.types {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0;
+    color: #fff;
+    z-index: 1;
+}
+
+/* Background Image */
+.types::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./images/circuit-bg.png") center/cover no-repeat;
+    filter: brightness(0.5) contrast(1.1) saturate(1.1);
+    z-index: -2;
+}
+
+/* Gradient Overlay */
+.types::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.45)
+    );
+    z-index: -1;
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.types h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 26px;
+}
+
+.types p {
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.accordion-item {
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    padding: 24px 0;
+    cursor: pointer;
+}
+
+.acc-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.acc-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.acc-title::before {
+    content: "👍";
+}
+
+.acc-toggle {
+    font-size: 26px;
+    font-weight: 300;
+    transition: transform .3s ease;
+}
+
+.acc-body {
+    display: none;
+    margin-top: 14px;
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.accordion-item.open .acc-body {
+    display: block;
+}
+
+.accordion-item.open .acc-toggle {
+    transform: rotate(45deg);
+}/* Partnership Types (dark w/ circuit) */
+.types {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0;
+    color: #fff;
+    z-index: 1;
+}
+
+/* Background Image */
+.types::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./images/circuit-bg.png") center/cover no-repeat;
+    filter: brightness(0.5) contrast(1.1) saturate(1.1);
+    z-index: -2;
+}
+
+/* Gradient Overlay */
+.types::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.45)
+    );
+    z-index: -1;
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.types h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 26px;
+}
+
+.types p {
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.accordion-item {
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    padding: 24px 0;
+    cursor: pointer;
+}
+
+.acc-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.acc-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.acc-title::before {
+    content: "👍";
+}
+
+.acc-toggle {
+    font-size: 26px;
+    font-weight: 300;
+    transition: transform .3s ease;
+}
+
+.acc-body {
+    display: none;
+    margin-top: 14px;
+    color: #cfcfcf;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.accordion-item.open .acc-body {
+    display: block;
+}
+
+.accordion-item.open .acc-toggle {
+    transform: rotate(45deg);
+}
+
+ /* CONTACT CARD */
+  .contact-card{background:linear-gradient(180deg,#111,#050505);border:1px solid var(--line);border-radius:20px;padding:28px;color:#fff;position:relative;overflow:hidden;margin-top:28px}
+  .contact-card::before{content:"";position:absolute;inset:0;background:url('./images/circuit-bg.png') center/cover;opacity:.25}
+  .contact-card > *{position:relative;z-index:1}
+  .contact-card h4{font-size:18px;margin-bottom:16px;color:#fff}
+  .contact-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.15);font-size:14px;color:#eeeeee}
+  .contact-row:last-child{border-bottom:none}
+  .contact-row .lbl{color:#ffffff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;min-width:74px;font-weight:600}
+  .contact-row .val{font-family:'Bricolage Grotesque';font-weight:600;color:#fff}
+
+  /* JOIN HANDS / CONTACT FORM */
+  .join{background:#000;color:#fff;position:relative;overflow:hidden; padding:90px 20px}
+  .join::before{content:"";position:absolute;inset:0;background:url('./images/circuit-bg.png') center/cover;opacity:.25;pointer-events:none}
+  .join .container{position:relative;z-index:1}
+  .join-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:stretch}
+  .join-left h2{font-size:clamp(36px,4.4vw,58px);line-height:1.05;margin:14px 0 20px;color:#fff}
+  .join-left .eyebrow-line{display:inline-block;font-size:14px;color:#fff;font-weight:600;padding-bottom:6px;border-bottom:2px solid #ffffff;letter-spacing:.02em}
+  .join-left p.lead{color:#dddddd;font-size:15.5px;line-height:1.7;max-width:520px;margin-bottom:32px}
+  .join-contacts{display:flex;flex-direction:column;gap:18px;margin-bottom:34px}
+  .join-contact{display:flex;align-items:center;gap:14px;color:#eeeeee;font-size:15px}
+  .join-contact .ic{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:#fff;font-size:14px;flex-shrink:0}
+  .join-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#111;border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:520px}
+  .join-stat{padding:22px;background:#0a0a0a;text-align:left}
+  .join-stat h3{font-size:34px;color:#fff;margin-bottom:4px}
+  .join-stat span{color:#bbbbbb;font-size:13px}
+  .join-right{position:relative;border-radius:24px;overflow:hidden;background:url('./images/novastack-team2.jpg') center/cover;min-height:560px;padding:36px}
+  .join-right::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.85))}
+  .join-form{position:relative;z-index:1;display:flex;flex-direction:column;gap:16px;max-width:440px;margin-left:auto}
+  .join-form label{color:#fff;font-size:13.5px;font-weight:600;display:block;margin-bottom:6px}
+  .join-form input,.join-form textarea{width:100%;background:transparent;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:14px 22px;color:#fff;font-family:inherit;font-size:14px;outline:none;transition:border-color .2s}
+  .join-form textarea{border-radius:20px;resize:vertical;min-height:110px}
+  .join-form input::placeholder,.join-form textarea::placeholder{color:#aaaaaa}
+  .join-form input:focus,.join-form textarea:focus{border-color:#ffffff}
+  .join-form button{background:#fff;color:#000;border:none;padding:14px 30px;border-radius:999px;font-weight:600;font-family:inherit;font-size:14px;cursor:pointer;align-self:flex-start;transition:transform .2s}
+  .join-form button:hover{transform:translateY(-1px)}
+  @media (max-width:960px){ .join-wrap{grid-template-columns:1fr} .join-right{min-height:auto} .join-form{margin-left:0} }
+
+  /* FOOTER */
+  footer{background:#000000;border-top:0.5px solid var(--line);padding:40px 0 15px;position:relative;overflow:hidden}
+  footer::before{content:"";position:absolute;inset:0;background:url('./images/circuit-bg.png') center/cover;opacity:.18}
+  footer .container{position:relative;z-index:1}
+  .foot-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:36px;margin-bottom:20px;align-items:start}
+  .foot-top h5{color:#fff;font-family:'Bricolage Grotesque';font-size:14px;margin:0 0 16px;line-height:1.2}
+  .foot-brand{display:flex;align-items:center;gap:0px;margin:0 0 4px;line-height:1}
+  .foot-brand img{height:40px;width:auto}
+  .cert-row{display:flex;align-items:center;gap:0px;flex-wrap:wrap}
+  .cert-row img{height:35px;width:50px;opacity:.95;filter:grayscale(1) brightness(1.1) }
+  .foot-top ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .foot-top a{color:#cccccc;font-size:13px}
+  .foot-top a:hover{color:#ffffff}
+  .foot-social{display:flex;gap:10px;margin:16px 0 20px}
+  .foot-social a{width:36px;height:36px;border-radius:99px;border:1px solid var(--line);display:grid;place-items:center;color:#ffffff;font-size:13px;font-family:'Bricolage Grotesque';font-weight:600}
+  .foot-social a:hover{background:#ffffff;color:#000;border-color:transparent}
+    .foot-locs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
+    .foot-loc{display:flex;flex-direction:column;gap:8px;text-align:center;align-items:center}
+    .foot-loc .flag-ico{width:72px;height:72px;object-fit:contain;background:#fff;border-radius:50%;padding:8px;box-shadow:0 6px 18px rgba(255,255,255,.1);margin-bottom:4px}
+    .foot-loc strong{color:#ffffff;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+    .foot-loc span{color:#cccccc;font-size:13px;line-height:1.5}
+  .newsletter{display:flex;gap:10px;background:#0a0a0a;border:1px solid var(--line);border-radius:99px;padding:6px;max-width:420px;margin-top:16px}
+  .newsletter input{flex:1;background:transparent;border:none;padding:10px 16px;color:#fff;font-family:inherit;font-size:13px;outline:none}
+  .newsletter button{border:none;background:#ffffff;color:#000;padding:10px 20px;border-radius:99px;font-weight:600;cursor:pointer;font-family:inherit;font-size:13px}
+  .foot-bottom{padding-top:4px;display:flex;justify-content:space-between;align-items:center;color:#888;font-size:12px;flex-wrap:wrap;gap:5px}
+
+  @media (max-width:960px){
+    nav.primary{display:none}
+    .hire-wrap,.offers-wrap,.proc-wrap,.faq-wrap{grid-template-columns:1fr}
+    .offers-grid,.eng-grid,.ind-grid,.why-grid,.quotes,.blog-grid{grid-template-columns:1fr 1fr;gap:14px}
+    .foot-top,.foot-locs{grid-template-columns:1fr 1fr}
+    .ind-panel{grid-template-columns:1fr}
+    .hire-collage{grid-template-columns:1fr;height:auto}
+    .hire-collage > div:first-child{grid-row:auto;min-height:220px}
+    .hire-collage > div{min-height:160px}
+  }
+  @media (max-width:640px){
+    .offers-grid,.eng-grid,.ind-grid,.why-grid,.quotes,.blog-grid,.foot-top,.foot-locs{grid-template-columns:1fr}
+  }
+
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree"/></a>
+    <nav class="primary">
+      <div class="nav-item"><a class="nav-link" href="Index.html">Home</a></div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Company <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Who We Are</h4><ul>
+              <li><a href="about-Us.html"><span class="dot"></span>About Us</a></li>
+              <li><a href="leadershipCircle.html"><span class="dot"></span>Leadership Circle</a></li>
+              <li><a href="#"><span class="dot"></span>Culture &amp; Values</a></li>
+              <li><a href="#"><span class="dot"></span>Newsroom</a></li>
+            </ul></div>
+            <div><h4>Partnerships</h4><ul>
+              <li><a href="becomeAPartner.html"><span class="dot"></span>Become A Partner</a></li>
+              <li><a href="#"><span class="dot"></span>Referral Network</a></li>
+              <li><a href="#"><span class="dot"></span>Team Extension</a></li>
+              <li><a href="#"><span class="dot"></span>Client Voices</a></li>
+            </ul></div>
+            <div><h4>Working With Us</h4><ul>
+              <li><a href="#"><span class="dot"></span>Open Roles</a></li>
+              <li><a href="#"><span class="dot"></span>Delivery Playbook</a></li>
+              <li><a href="#"><span class="dot"></span>Case Studies</a></li>
+              <li><a href="#"><span class="dot"></span>Talk to Us</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Building at scale</strong><span>See how we ship production-grade platforms in 90 days.</span></div>
+              <a class="btn btn-primary" href="#">Read the story →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Services <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Web Platforms</h4><ul>
+              <li><a href="#"><span class="dot"></span>Laravel Builds</a></li>
+              <li><a href="#"><span class="dot"></span>Django &amp; Python</a></li>
+              <li><a href="#"><span class="dot"></span>Node.js Systems</a></li>
+              <li><a href="#"><span class="dot"></span>Rails Craft</a></li>
+            </ul></div>
+            <div><h4>Mobile Craft</h4><ul>
+              <li><a href="#"><span class="dot"></span>Native Android</a></li>
+              <li><a href="#"><span class="dot"></span>iOS Studio</a></li>
+              <li><a href="#"><span class="dot"></span>React Native</a></li>
+              <li><a href="#"><span class="dot"></span>Flutter Motion</a></li>
+            </ul></div>
+            <div><h4>Frontend &amp; Design</h4><ul>
+              <li><a href="#"><span class="dot"></span>Experience Design</a></li>
+              <li><a href="#"><span class="dot"></span>Vue Interfaces</a></li>
+              <li><a href="#"><span class="dot"></span>Angular Systems</a></li>
+              <li><a href="#"><span class="dot"></span>React Foundations</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Ship 2× faster</strong><span>Full-stack squads plugged into your roadmap in a week.</span></div>
+              <a class="btn btn-primary" href="#">Explore squads →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Industries <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Commerce</h4><ul>
+              <li><a href="#"><span class="dot"></span>Retail &amp; Ecommerce</a></li>
+              <li><a href="#"><span class="dot"></span>Marketplaces</a></li>
+              <li><a href="#"><span class="dot"></span>Supply &amp; Logistics</a></li>
+            </ul></div>
+            <div><h4>People &amp; Places</h4><ul>
+              <li><a href="#"><span class="dot"></span>Learning Platforms</a></li>
+              <li><a href="#"><span class="dot"></span>Real Estate Tech</a></li>
+              <li><a href="#"><span class="dot"></span>Travel &amp; Hospitality</a></li>
+            </ul></div>
+            <div><h4>Business Systems</h4><ul>
+              <li><a href="#"><span class="dot"></span>Healthcare Tech</a></li>
+              <li><a href="#"><span class="dot"></span>HRIS Suites</a></li>
+              <li><a href="#"><span class="dot"></span>Cybersecurity</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Industry playbooks</strong><span>Battle-tested blueprints for regulated verticals.</span></div>
+              <a class="btn btn-primary" href="#">Download →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Digital Marketing <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Search</h4><ul>
+              <li><a href="#"><span class="dot"></span>Organic SEO</a></li>
+              <li><a href="#"><span class="dot"></span>Technical Audits</a></li>
+              <li><a href="#"><span class="dot"></span>Content Ops</a></li>
+            </ul></div>
+            <div><h4>Performance</h4><ul>
+              <li><a href="#"><span class="dot"></span>Paid Media (PPC)</a></li>
+              <li><a href="#"><span class="dot"></span>Growth Analytics</a></li>
+              <li><a href="#"><span class="dot"></span>Conversion Design</a></li>
+            </ul></div>
+            <div><h4>Brand</h4><ul>
+              <li><a href="#"><span class="dot"></span>Social Presence</a></li>
+              <li><a href="#"><span class="dot"></span>Creative Studio</a></li>
+              <li><a href="#"><span class="dot"></span>Reputation</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Full-funnel growth</strong><span>From first click to loyal customer, engineered.</span></div>
+              <a class="btn btn-primary" href="#">Book audit →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Hire Developer <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Backend</h4><ul>
+              <li><a href="#"><span class="dot"></span>PHP Engineers</a></li>
+              <li><a href="#"><span class="dot"></span>Laravel Experts</a></li>
+              <li><a href="#"><span class="dot"></span>Java Architects</a></li>
+            </ul></div>
+            <div><h4>Mobile</h4><ul>
+              <li><a href="#"><span class="dot"></span>Android Devs</a></li>
+              <li><a href="#"><span class="dot"></span>iOS Devs</a></li>
+              <li><a href="#"><span class="dot"></span>Cross-platform</a></li>
+            </ul></div>
+            <div><h4>Frontend &amp; Design</h4><ul>
+              <li><a href="#"><span class="dot"></span>UI/UX Designers</a></li>
+              <li><a href="#"><span class="dot"></span>Frontend Devs</a></li>
+              <li><a href="#"><span class="dot"></span>Web App Engineers</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Talent in 72h</strong><span>Vetted engineers integrated with your workflow.</span></div>
+              <a class="btn btn-primary" href="#">Hire now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item"><a class="nav-link" href="#blog">Blog</a></div>
+    </nav>
+    <a class="btn btn-primary" href="#contact">Start a Project</a>
+  </div>
+</header> 
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>Become a Software Development Partner</h1>
+      <p>Are you looking for an outsourcing software development partner with a strong track record and a broad range of technical knowledge? We at Talentstree Technologies deliver innovative and effective IT software solutions while cutting your costs and saving you time so that you can focus on more important tasks.</p>
+      <a href="#contact" class="btn-dark">Let's Talk</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Business partnership handshake" />
+    </div>
+  </div>
+</section>
+
+<!-- Important Part -->
+<section class="important">
+  <div class="container">
+    <h2>Be A Important Part Of Development</h2>
+    <p>Are you a <strong>software development company</strong>, technology startup or an independent <strong>software development firm</strong> looking for a partnership to outsource your development and testing requirements?</p>
+    <p>Talentstree is your ideal solution. We give the most efficient solution, lowering your expenses and assisting you in meeting deadlines, with the aid of our knowledge, targeted new solutions.</p>
+    <p>We have a long history of productive alliances. Creating ethical business alliances has always been one of our main objectives.</p>
+    <p>At Talentstree, we keep good working relationships and alliances with our business partners. Our collaboration agreement is built on a shared goal, mutual trust, and professional ethics. We make a constant effort to communicate with one another.</p>
+    <p>We adhere to certain partnership models while remaining adaptable enough to meet your unique requirements for the partnership agreement. So let's get to work and overcome the hurdles posed by industry together!</p>
+  </div>
+</section>
+
+<!-- Next Partner CTA -->
+<section class="next-partner">
+  <h2>ARE YOU OUR NEXT PARTNER?</h2>
+  <a href="#contact" class="join-btn">Join The Family</a>
+</section>
+
+<!-- Benefits -->
+<section class="benefits">
+  <div class="container">
+    <span class="pill">Why Partnering with RBT</span>
+    <h2>Partnership Benefits:</h2>
+    <p>The success and quality of your future project will be determined by the skill and knowledge of the software and app development company you intend to collaborate with. Our custom software development team offers a collaborative working relationship centred on superior service and a thorough comprehension of the issues you and your customers confront.</p>
+    <p>By partnering with us, you'll be able to fully focus on your core strengths for business, take on fresh, interesting challenges, increase your market share, and enjoy other advantages like:</p>
+    <ul>
+      <li>Expanding the list of your professional services.</li>
+      <li>Increasing the value you provide to your clients.</li>
+      <li>Saving time and money by avoiding hiring developers, project managers, and other specialists because you will have access to a broad range of development and consulting services with our team at your side.</li>
+      <li>Access to industry-leading technical expertise and modern tools.</li>
+      <li>Shared growth through long-term, trust-based collaboration.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Partnership Types (Dark w/ Circuit) -->
+<section class="types">
+  <div class="container types-grid">
+    <div>
+      <h2>Types of Talentstree Partnership Programs</h2>
+      <p>Our partnership programmes enable businesses of all sizes to benefit from our high technical proficiency and extensive software development knowledge. We provide a wide range of partnership programmes especially suited to your needs, whether you need to construct a digital product from the ground up or grow your present team with more resources. We are prepared to collaborate with startups in technology, independent software vendors, IT specialists, consultants, and businesses that provide outsourced services to their customers.</p>
+    </div>
+    <div>
+      <div class="accordion-item open">
+        <div class="acc-head"><div class="acc-title">Business Partner</div><div class="acc-toggle">−</div></div>
+        <div class="acc-body">This approach is ideal for IT companies with few resources but a strong clientele. Call us right away.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="acc-head"><div class="acc-title">Sales Partner</div><div class="acc-toggle">+</div></div>
+        <div class="acc-body">Perfect for companies with strong sales teams who want to expand their product offering with our development capabilities.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="acc-head"><div class="acc-title">Referral Partner</div><div class="acc-toggle">+</div></div>
+        <div class="acc-body">Earn rewards by introducing new clients to Talentstree. A low-effort program with attractive commissions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Programs -->
+<section class="programs">
+  <div class="container">
+    <span class="pill">Talentstree Partnership Program</span>
+    <h2>Explore Our Rewarding Business Programs</h2>
+    <p class="sub">As a top software development company in India, we offer varied business alliance programs for partner entities.</p>
+    <div class="programs-grid">
+      <div class="prog-list">
+        <div class="prog-item">
+          <h3>Sales-centric Alliance</h3>
+          <p>Businesses with strong sales teams lacking mobile and web app development expertise may benefit from this arrangement.</p>
+        </div>
+        <div class="prog-item">
+          <h3>Franchise Model</h3>
+          <p>Are you seeking a lucrative franchise opportunity with a renowned mobile app development company? It will help if you look no further than this bundle.</p>
+        </div>
+        <div class="prog-item">
+          <h3>Intra-sector Alliance</h3>
+          <p>We provide collaboration programmes for other top App Development industry firms. Let's work together for our mutual advancement and benefit.</p>
+        </div>
+        <div class="prog-item">
+          <h3>Referral-based Alliance</h3>
+          <p>Use our referral alliance programme and profit by introducing new customers to us. It works well for organisations from adjacent industries.</p>
+        </div>
+        <div class="prog-item">
+          <h3>Enterprise Alliance</h3>
+          <p>We also collaborate with organisations that require specialised technological solutions to drive growth.</p>
+        </div>
+      </div>
+      <div class="prog-img">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="Business handshake illustration" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Solutions banner -->
+<section class="solutions">
+  <div class="container">
+    <div class="solutions-banner">
+      <h2>Looking For The Perfect Business Solutions?</h2>
+      <a href="#contact" class="btn-light">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- Collaborate -->
+<section class="collab">
+  <div class="container collab-grid">
+    <div>
+      <span class="pill">Benefits Talentstree Offers</span>
+      <h2>Collaborate with Us</h2>
+      <p>Join together with the innovative online and mobile app development company to quickly acquire an advantage over rivals. Please use our vast experience developing websites and mobile applications and let our alliance solutions revolutionise your business. We provide programmes for flexible business alliances.</p>
+    </div>
+    <div class="benefit-cards">
+      <div class="b-card">Robust<br/>support</div>
+      <div class="b-card">Sales-centric<br/>programs</div>
+      <div class="b-card">Tailor-made<br/>alliance models</div>
+      <div class="b-card">Comprehensive<br/>digital marketing</div>
+      <div class="b-card">Diverse<br/>industry coverage</div>
+      <div class="b-card">Case<br/>studies</div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<!-- JOIN HANDS / READY TO BEGIN -->
+<section class="block join" id="ready">
+  <div class="container">
+    <div class="join-wrap">
+      <div class="join-left">
+        <span class="eyebrow-line">Let's Join Hands</span>
+        <h2>Ready to Begin?</h2>
+        <p class="lead">Do you require more details regarding the partnership? Get in touch with us to discuss a free consultation and possible collaboration.</p>
+        <div class="join-contacts">
+          <div class="join-contact"><span class="ic">S</span><span><strong style="color:#fff">live:</strong> namit_123</span></div>
+          <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">IND —</strong> +91 98765 43210</span></div>
+          <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">USA —</strong> +1 723 456 787</span></div>
+          <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">UK —</strong> +44 20 8144 4732</span></div>
+        </div>
+        <div class="join-stats">
+          <div class="join-stat"><h3>1K</h3><span>Projects</span></div>
+          <div class="join-stat"><h3>150+</h3><span>Clients</span></div>
+          <div class="join-stat"><h3>50+</h3><span>Top Brands</span></div>
+        </div>
+      </div>
+      <div class="join-right">
+        <form class="join-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Sent ✓'">
+          <div>
+            <label>Your Name</label>
+            <input type="text" placeholder="Name" required/>
+          </div>
+          <div>
+            <label>Email</label>
+            <input type="email" placeholder="E-mail Address" required/>
+          </div>
+          <div>
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Contact Number"/>
+          </div>
+          <div>
+            <label>How can we help?</label>
+            <textarea placeholder="Message"></textarea>
+          </div>
+          <button type="submit">Get Connect</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section> 
+
+<!-- <div id="contact"></div> -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree"/></div>
+        <p style="color:#cccccc;font-size:13px;line-height:1.6;max-width:280px">A modern software studio building elite digital products for teams that refuse to settle.</p>
+        <div class="foot-social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">X</a>
+        </div>
+        <p style="color:#ffffff;font-size:12px;margin-top:4px">✉ info@elkhornsoftware.com</p>
+        <p style="color:#ffffff;font-size:12px;margin-top:4px">✉ hr@elkhornsoftware.com</p>
+        <p style="color:#ffffff;font-size:12px;margin-top:4px">✉ sales@elkhornsoftware.com</p>
+        <p style="color:#ffffff;font-size:12px;margin-top:4px">🌐 www.elkhornsoftware.com</p>
+      </div>
+      <div><h5>Industries</h5><ul>
+        <li><a href="#">Real Estate Solutions</a></li>
+        <li><a href="#">Social Media Solutions</a></li>
+        <li><a href="#">Travel &amp; Tour</a></li>
+        <li><a href="#">Hotel And Hospitality</a></li>
+        <li><a href="#">Supply Chain Management</a></li>
+        <li><a href="#">Healthcare Solutions</a></li>
+        <li><a href="#">HRIS Solutions</a></li>
+      </ul></div>
+      <div><h5>Hire Developer</h5><ul>
+        <li><a href="#">Hire UI/UX Designers</a></li>
+        <li><a href="#">Hire Frontend Developers</a></li>
+        <li><a href="#">Hire Java Developers</a></li>
+        <li><a href="#">Hire Android Developers</a></li>
+        <li><a href="#">Hire iOS Developers</a></li>
+        <li><a href="#">Hire Web App Developers</a></li>
+      </ul></div>
+      <div><h5>Services</h5><ul>
+        <li><a href="#">Frontend Development</a></li>
+        <li><a href="#">PHP Development</a></li>
+        <li><a href="#">Node JS Development</a></li>
+        <li><a href="#">WordPress Development</a></li>
+        <li><a href="#">Android Development</a></li>
+        <li><a href="#">React Native Development</a></li>
+        <li><a href="#">UI/UX Development</a></li>
+      </ul></div>
+      <div><h5>Company</h5><ul>
+        <li><a href="#">Affiliate Program</a></li>
+        <li><a href="#">Staff Augmentation</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Testimonial</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Our Methodology</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul></div>
+    </div>
+
+    <div style="margin-bottom:24px">
+      <h5 style="color:#fff;font-family:'Bricolage Grotesque';font-size:16px;margin-bottom:6px">Subscribe To Our Newsletter</h5>
+      <p style="color:#a8a49b;font-size:13px">Get product engineering insights delivered monthly.</p>
+      <form class="newsletter" onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed ✓'">
+        <input type="email" placeholder="Enter your email ID" required/>
+        <button type="submit">Subscribe →</button>
+      </form>
+    </div>
+
+    <div class="foot-locs" style="grid-template-columns:repeat(4,1fr)">
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-india.png" alt="India"/><strong>India</strong><span>1st floor - 50th Lord Adinath Colony, Indore,<br/>Madhya Pradesh 453555<br/>📞 +91 98765 43210</span></div>
+      <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-london.png" alt="London"/><strong>London</strong><span>59 Hamilton Road,<br/>Feltham, TW13 4PR, UK<br/>📞 +44 20 8144 4732</span></div>
+      <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-usa.png" alt="America"/><strong>America</strong><span>228 Park Ave S,<br/>New York, NY 10003<br/>📞 +1 723 456 787</span></div>
+      <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-italy.png" alt="Italy"/><strong>Italy</strong><span>Via del Corso 112,<br/>00186 Roma RM, Italy<br/>📞 +39 06 8412 3390</span></div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Talentstree Software. All rights reserved.</span>
+      <div class="cert-row" aria-label="Certifications and partners">
+        <img src="./src/assets/cert-iso.png" alt="ISO 9001 Certified"/>
+	<img src="./src/assets/cert-aws.png" alt="AWS Partner Network"/>
+        <img src="./src/assets/cert-microsoft.png" alt="Microsoft Certified"/>
+        <img src="./src/assets/cert-clutch.png" alt="Clutch"/>
+        <img src="./src/assets/cert-goodfirms.png" alt="GoodFirms"/>
+      </div>
+    </div>
+  </div>
+</footer> 
+
+<!-- <div id="footer"></div> -->
+
+<script>
+
+  async function load(id, file) {
+    const response = await fetch(file);
+    document.getElementById(id).innerHTML = await response.text();
+}
+
+load("header", "Header.html");
+load("contact", "Contact-Us.html");
+load("footer", "Footer.html");
+
+
+  // Industries toggle
+  const indButtons = document.querySelectorAll('.ind-btn');
+  const indPanels = document.querySelectorAll('.ind-panel');
+  indButtons.forEach(btn => btn.addEventListener('click', () => {
+    indButtons.forEach(b => b.classList.remove('active'));
+    indPanels.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.getAttribute('data-ind');
+    const panel = document.querySelector('.ind-panel[data-panel="'+target+'"]');
+    if(panel) panel.classList.add('active');
+  }));
+
+  // Tech stack tabs
+  const stackTabs = document.querySelectorAll('.stack-tab');
+  const stackChips = document.querySelectorAll('.stack-chip');
+  stackTabs.forEach(tab => tab.addEventListener('click', () => {
+    stackTabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const cat = tab.getAttribute('data-cat');
+    stackChips.forEach(chip => {
+      if(cat === 'all' || chip.getAttribute('data-cat') === cat){
+        chip.classList.add('show');
+      } else {
+        chip.classList.remove('show');
+      }
+    });
+  }));
+</script>
+
+</body>
+</html>

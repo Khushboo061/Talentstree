@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — Talentstree</title>
+<meta name="description"
+    content="Talentstree builds elite software, mobile, cloud and AI products for ambitious teams worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+    
+<style>
+  :root {
+      --bg: #000000;
+      /* pure black */
+      --bg-2: #0a0a0a;
+      --panel: #141414;
+      --panel-2: #1c1c1c;
+      --line: #2a2a2a;
+      --muted: #9a9a9a;
+      /* neutral grey */
+      --text: #ffffff;
+      --white: #ffffff;
+      --beige: #ffffff;
+      --beige-2: #e6e6e6;
+      --beige-soft: #ffffff;
+      --glow: radial-gradient(1200px 500px at 50% -10%, rgba(255, 255, 255, .12), transparent 60%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html,
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Manrope', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    img {
+      max-width: 100%;
+      display: block
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      font-weight: 700
+    }
+
+    .beige h1,
+    .beige h2,
+    .beige h3,
+    .beige h4 {
+      color: #000
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 4px
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      transition: all .25s ease;
+      cursor: pointer;
+      font-family: inherit
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #000000;
+      border-color: transparent;
+      box-shadow: 0 10px 30px -10px rgba(255, 255, 255, .35)
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px -12px rgba(255, 255, 255, .5)
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--white)
+    }
+
+    .btn-ghost:hover {
+      background: var(--panel-2)
+    }
+
+    .btn-light {
+      background: #fff;
+      color: #000;
+      border-color: transparent
+    }
+
+    .btn-light:hover {
+      background: #e6e6e6
+    }
+
+    /* CIRCUIT TEXTURE */
+    .circuit-bg {
+      position: relative;
+      background: #000;
+      overflow: hidden
+    }
+
+    .circuit-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .32;
+      pointer-events: none
+    }
+
+    .circuit-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(800px 400px at 20% 20%, rgba(255, 255, 255, .06), transparent 60%), radial-gradient(700px 400px at 80% 80%, rgba(255, 255, 255, .04), transparent 60%);
+      pointer-events: none
+    }
+
+    .circuit-bg>* {
+      position: relative;
+      z-index: 1
+    }
+
+    /* NAV */
+    header.nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      transition: background 0.3s ease;
+    }
+
+    /*header.nav{position:fixed; top:0;z-index:80;background:rgba(0,0,0,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}*/
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 1000;
+      font-size: 50px;
+      color: #fff;
+      letter-spacing: .02em
+    }
+
+    .logo img {
+      height: 85px;
+      width: 200px;
+      object-fit: contain
+    }
+
+    nav.primary {
+      display: flex;
+      gap: 2px;
+      align-items: center
+    }
+
+    .nav-item {
+      position: static
+    }
+
+    .nav-link {
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      background: none;
+      border: none
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      background: var(--panel-2)
+    }
+
+    .caret {
+      width: 9px;
+      height: 9px;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg);
+      margin-top: -3px;
+      opacity: .7
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px
+    }
+
+    .btn-primary {
+      background: #fff;
+      color: #000
+    }
+
+    /* Bridge so hover doesn't drop when moving from nav-link → mega */
+    .nav-item::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 56px;
+      height: 16px;
+      display: none
+    }
+
+    .nav-item:hover::after,
+    .nav-item:focus-within::after {
+      display: block
+    }
+
+    /* Navigation */
+    nav.primary {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-left: 0;
+    }
+
+    .nav-item {
+      position: static
+    }
+
+    .nav-link {
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      background: none;
+      border: none
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      background: var(--panel-2)
+    }
+
+    .caret {
+      width: 9px;
+      height: 9px;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg);
+      margin-top: -3px;
+      opacity: .7
+    }
+
+    /* MEGA MENU — full screen width, white background */
+    .mega {
+      position: fixed;
+      top: 72px;
+      left: 0;
+      right: 0;
+      width: 100vw;
+      background: #ffffff;
+      border-top: 1px solid #e5e5e5;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 36px 0;
+      box-shadow: 0 40px 80px -20px rgba(0, 0, 0, .4);
+      border-radius: 0 0 60px 60px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(6px);
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      pointer-events: none;
+    }
+
+    .nav-item:hover>.mega,
+    .nav-item:focus-within>.mega {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto
+    }
+
+    .mega-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px
+    }
+
+    @media (max-width:1240px) {
+      .mega-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media (max-width:720px) {
+      .mega {
+        padding: 20px 0
+      }
+
+      .mega-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 0 16px
+      }
+
+      .mega .promo {
+        min-height: 160px
+      }
+    }
+
+    .mega h4 {
+      font-size: 16px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #000;
+      margin-bottom: 14px;
+      font-weight: 1200;
+      font-family: 'Manrope'
+    }
+
+    .mega ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px
+    }
+
+    .mega li a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: #000;
+      font-weight: 800;
+      font:bold
+    }
+
+    .mega li a:hover {
+      background: #f2f2f2;
+      color: #000
+    }
+
+    .mega .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 99px;
+      background: #000;
+      opacity: .5
+    }
+
+    .mega .promo {
+      grid-column: span 1;
+      background-image: url('./images/circuit-bg.png');
+      background-size: cover;
+      background-position: center;
+      border: 1px solid #111;
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 200px;
+      position: relative;
+      overflow: hidden;
+      background-color: #000
+    }
+
+    .mega .promo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, .4), rgba(0, 0, 0, .9))
+    }
+
+    .mega .promo>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .mega .promo strong {
+      color: #fff;
+      font-family: 'Bricolage Grotesque';
+      font-size: 18px;
+      display: block;
+      margin-bottom: 6px
+    }
+
+    .mega .promo span {
+      color: #e6e6e6;
+      font-size: 13px
+    }
+
+    /* Main Content */
+main {
+  background: #ffffff;
+  color: #333;
+  padding: 140px 0 60px;
+}
+
+/* Page Title */
+h1 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 56px;
+  font-weight: 800;
+  color: #111111;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+}
+
+/* Last Updated */
+.updated {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.updated b {
+  color: #111111;
+}
+
+/* Section Headings */
+h2 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: #111111;
+  margin: 48px 0 20px;
+}
+
+h3 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #222222;
+  margin: 30px 0 12px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #5f6368;
+  margin-bottom: 16px;
+}
+
+/* Lists */
+ul {
+  padding-left: 24px;
+  margin-bottom: 18px;
+}
+
+li {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #5f6368;
+  margin-bottom: 10px;
+}
+
+li b {
+  color: #222222;
+}
+
+/* Divider */
+hr.sep {
+  border: 0;
+  border-top: 1px solid  #5f6368;
+  margin: 48px 0;
+}
+
+
+ /* CONTACT CARD */
+    .contact-card {
+      background: linear-gradient(180deg, #111, #050505);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      margin-top: 28px
+    }
+
+    .contact-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .25
+    }
+
+    .contact-card>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .contact-card h4 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: #fff
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, .15);
+      font-size: 14px;
+      color: #eeeeee
+    }
+
+    .contact-row:last-child {
+      border-bottom: none
+    }
+
+    .contact-row .lbl {
+      color: #ffffff;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      min-width: 74px;
+      font-weight: 600
+    }
+
+    .contact-row .val {
+      font-family: 'Bricolage Grotesque';
+      font-weight: 600;
+      color: #fff
+    }
+
+    /* JOIN HANDS / CONTACT FORM */
+    .join {
+    background: #000;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    padding-top: 100px;
+    padding-bottom: 80px;
+    }
+
+    .join::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .25;
+      pointer-events: none
+    }
+
+    .join .container {
+      position: relative;
+      z-index: 1
+    }
+
+    .join-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 60px;
+      align-items: stretch
+    }
+
+    .join-left h2 {
+      font-size: clamp(36px, 4.4vw, 58px);
+      line-height: 1.05;
+      margin: 14px 0 20px;
+      color: #fff
+    }
+
+    .join-left .eyebrow-line {
+      display: inline-block;
+      font-size: 14px;
+      color: #fff;
+      font-weight: 600;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #ffffff;
+      letter-spacing: .02em
+    }
+
+    .join-left p.lead {
+      color: #dddddd;
+      font-size: 15.5px;
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 32px
+    }
+
+    .join-contacts {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 34px
+    }
+
+    .join-contact {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #eeeeee;
+      font-size: 15px
+    }
+
+    .join-contact .ic {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 14px;
+      flex-shrink: 0
+    }
+
+    .join-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: #111;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      max-width: 520px
+    }
+
+    .join-stat {
+      padding: 22px;
+      background: #0a0a0a;
+      text-align: left
+    }
+
+    .join-stat h3 {
+      font-size: 34px;
+      color: #fff;
+       margin-top: 0;
+      margin-bottom: 4px
+    }
+
+    .join-stat span {
+      color: #bbbbbb;
+      font-size: 13px
+    }
+
+    .join-right {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: url('./images/novastack-team2.jpg') center/cover;
+      min-height: 560px;
+      padding: 36px
+    }
+
+    .join-right::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, .55), rgba(0, 0, 0, .85))
+    }
+
+    .join-form {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 440px;
+      margin-left: auto
+    }
+
+    .join-form label {
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px
+    }
+
+    .join-form input,
+    .join-form textarea {
+      width: 100%;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, .35);
+      border-radius: 999px;
+      padding: 14px 22px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color .2s
+    }
+
+    .join-form textarea {
+      border-radius: 20px;
+      resize: vertical;
+      min-height: 110px
+    }
+
+    .join-form input::placeholder,
+    .join-form textarea::placeholder {
+      color: #aaaaaa
+    }
+
+    .join-form input:focus,
+    .join-form textarea:focus {
+      border-color: #ffffff
+    }
+
+    .join-form button {
+      background: #fff;
+      color: #000;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-family: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: transform .2s
+    }
+
+    .join-form button:hover {
+      transform: translateY(-1px)
+    }
+
+    @media (max-width:960px) {
+      .join-wrap {
+        grid-template-columns: 1fr
+      }
+
+      .join-right {
+        min-height: auto
+      }
+
+      .join-form {
+        margin-left: 0
+      }
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000000;
+      border-top: 0.5px solid var(--line);
+      padding: 40px 0 15px;
+      position: relative;
+      overflow: hidden
+    }
+
+    footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .18
+    }
+
+    footer .container {
+      position: relative;
+      z-index: 1
+    }
+
+    .foot-top {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+      gap: 36px;
+      margin-bottom: 20px;
+      align-items: start
+    }
+
+    .foot-top h5 {
+      color: #fff;
+      font-family: 'Bricolage Grotesque';
+      font-size: 20px;
+      margin: 0 0 10px;
+      line-height: 1.2
+    }
+
+    .foot-brand {
+      display: flex;
+      align-items: center;
+      gap: 0px;
+      margin: 0 0 4px;
+      line-height: 1
+    }
+
+    .foot-brand img {
+      height: 40px;
+      width: auto
+    }
+
+    .cert-row {
+      display: flex;
+      align-items: center;
+      gap: 0px;
+      flex-wrap: wrap
+    }
+
+    .cert-row img {
+      height: 35px;
+      width: 50px;
+      opacity: .95;
+      filter: grayscale(1) brightness(1.1)
+    }
+
+    .foot-top ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap:6px
+    }
+
+    .foot-top a {
+      color: #cccccc;
+      font-size: 13px
+    }
+
+    .foot-top a:hover {
+      color: #ffffff
+    }
+
+    .foot-social {
+      display: flex;
+      gap: 10px;
+      margin: 16px 0 20px
+    }
+
+    .foot-social a {
+      width: 40px;
+      height: 40px;
+      border-radius: 99px;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      font-size: 20px;
+      font-family: 'Bricolage Grotesque';
+      font-weight: 800
+    }
+
+    .foot-social a:hover {
+      background: #ffffff;
+      color: #000;
+      border-color: transparent
+    }
+
+    .foot-locs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 24px
+    }
+
+    .foot-loc {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+      align-items: center
+    }
+
+    .foot-loc .flag-ico {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 50%;
+      padding: 8px;
+      box-shadow: 0 6px 18px rgba(255, 255, 255, .1);
+      margin-bottom: 4px
+    }
+
+    .foot-loc strong {
+      color: #ffffff;
+      font-size: 14px;
+      letter-spacing: .2em;
+      text-transform: uppercase
+    }
+
+    .foot-loc span {
+      color: #cccccc;
+      font-size: 13px;
+      line-height: 1.5
+    }
+
+    .newsletter {
+      display: flex;
+      gap: 10px;
+      background: #0a0a0a;
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 6px;
+      max-width: 420px;
+      margin-top: 16px
+    }
+
+    .newsletter input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      padding: 10px 16px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 13px;
+      outline: none
+    }
+
+    .newsletter button {
+      border: none;
+      background: #ffffff;
+      color: #000;
+      padding: 10px 20px;
+      border-radius: 99px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 13px
+    }
+
+    .foot-bottom {
+      padding-top: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #888;
+      font-size: 14px;
+      flex-wrap: wrap;
+      gap: 5px
+    }
+
+    @media (max-width:960px) {
+      nav.primary {
+        display: none
+      }
+
+      .hire-wrap,
+      .offers-wrap,
+      .proc-wrap,
+      .faq-wrap {
+        grid-template-columns: 1fr
+      }
+
+      .offers-grid,
+      .eng-grid,
+      .ind-grid,
+      .why-grid,
+      .quotes,
+      .blog-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px
+      }
+
+      .foot-top,
+      .foot-locs {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .ind-panel {
+        grid-template-columns: 1fr
+      }
+
+      .hire-collage {
+        grid-template-columns: 1fr;
+        height: auto
+      }
+
+      .hire-collage>div:first-child {
+        grid-row: auto;
+        min-height: 220px
+      }
+
+      .hire-collage>div {
+        min-height: 160px
+      }
+    }
+
+    @media (max-width:640px) {
+
+      .offers-grid,
+      .eng-grid,
+      .ind-grid,
+      .why-grid,
+      .quotes,
+      .blog-grid,
+      .foot-top,
+      .foot-locs {
+        grid-template-columns: 1fr
+      }
+    }
+
+</style>
+</head>
+<body>
+
+ <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="Index.html"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree" /></a>
+      <nav class="primary">
+        <div class="nav-item"><a class="nav-link" href="#">Home</a></div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Company <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Who We Are</h4>
+                <ul>
+                  <li><a href="about-Us.html"><span class="dot"></span>About Us</a></li>
+                  <li><a href="#"><span class="dot"></span>Portfolio</a></li>
+                  <li><a href="Our_Methology.html"><span class="dot"></span>Our Methodology</a></li>
+                  <li><a href="#"><span class="dot"></span>Testimonial</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Partnerships</h4>
+                <ul>
+                  <li><a href="becomeAPartner.html"><span class="dot"></span>Become A Partner</a></li>
+                  <li><a href="#"><span class="dot"></span>Referral Network</a></li>
+                  <li><a href="#"><span class="dot"></span>Team Extension</a></li>
+                  <li><a href="#"><span class="dot"></span>Client Voices</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Working With Us</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Open Roles</a></li>
+                  <li><a href="#"><span class="dot"></span>Delivery Playbook</a></li>
+                  <li><a href="#"><span class="dot"></span>Case Studies</a></li>
+                  <li><a href="#"><span class="dot"></span>Talk to Us</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Building at scale</strong><span>See how we ship production-grade platforms in 90
+                    days.</span></div>
+                <a class="btn btn-primary" href="#">Read the story →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Services <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Web Platforms</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Laravel Builds</a></li>
+                  <li><a href="#"><span class="dot"></span>Django &amp; Python</a></li>
+                  <li><a href="#"><span class="dot"></span>Node.js Systems</a></li>
+                  <li><a href="#"><span class="dot"></span>Rails Craft</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Mobile Craft</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Native Android</a></li>
+                  <li><a href="#"><span class="dot"></span>iOS Studio</a></li>
+                  <li><a href="#"><span class="dot"></span>React Native</a></li>
+                  <li><a href="#"><span class="dot"></span>Flutter Motion</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Frontend &amp; Design</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Experience Design</a></li>
+                  <li><a href="#"><span class="dot"></span>Vue Interfaces</a></li>
+                  <li><a href="#"><span class="dot"></span>Angular Systems</a></li>
+                  <li><a href="#"><span class="dot"></span>React Foundations</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Ship 2× faster</strong><span>Full-stack squads plugged into your roadmap in a week.</span>
+                </div>
+                <a class="btn btn-primary" href="#">Explore squads →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Industries <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Commerce</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Retail &amp; Ecommerce</a></li>
+                  <li><a href="#"><span class="dot"></span>Marketplaces</a></li>
+                  <li><a href="#"><span class="dot"></span>Supply &amp; Logistics</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>People &amp; Places</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Learning Platforms</a></li>
+                  <li><a href="#"><span class="dot"></span>Real Estate Tech</a></li>
+                  <li><a href="#"><span class="dot"></span>Travel &amp; Hospitality</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Business Systems</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Healthcare Tech</a></li>
+                  <li><a href="#"><span class="dot"></span>HRIS Suites</a></li>
+                  <li><a href="#"><span class="dot"></span>Cybersecurity</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Industry playbooks</strong><span>Battle-tested blueprints for regulated verticals.</span>
+                </div>
+                <a class="btn btn-primary" href="#">Download →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Digital Marketing <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Search</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Organic SEO</a></li>
+                  <li><a href="#"><span class="dot"></span>Technical Audits</a></li>
+                  <li><a href="#"><span class="dot"></span>Content Ops</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Performance</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Paid Media (PPC)</a></li>
+                  <li><a href="#"><span class="dot"></span>Growth Analytics</a></li>
+                  <li><a href="#"><span class="dot"></span>Conversion Design</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Brand</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Social Presence</a></li>
+                  <li><a href="#"><span class="dot"></span>Creative Studio</a></li>
+                  <li><a href="#"><span class="dot"></span>Reputation</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Full-funnel growth</strong><span>From first click to loyal customer, engineered.</span>
+                </div>
+                <a class="btn btn-primary" href="#">Book audit →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Hire Developer <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Backend</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>PHP Engineers</a></li>
+                  <li><a href="#"><span class="dot"></span>Laravel Experts</a></li>
+                  <li><a href="#"><span class="dot"></span>Java Architects</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Mobile</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Android Devs</a></li>
+                  <li><a href="#"><span class="dot"></span>iOS Devs</a></li>
+                  <li><a href="#"><span class="dot"></span>Cross-platform</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Frontend &amp; Design</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>UI/UX Designers</a></li>
+                  <li><a href="#"><span class="dot"></span>Frontend Devs</a></li>
+                  <li><a href="#"><span class="dot"></span>Web App Engineers</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Talent in 72h</strong><span>Vetted engineers integrated with your workflow.</span></div>
+                <a class="btn btn-primary" href="#">Hire now →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="#blog">Blog</a></div>
+      </nav>
+      <a class="btn btn-primary" href="Contact-Us.html">Contact Us</a>
+    </div>
+  </header>
+
+<main>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="updated"><b>Last updated:</b> 15 Aug 2024</p>
+
+    <h2>1. Introduction</h2>
+    <p>Right Byte Technology ("we", "our", "us") is committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.</p>
+
+    <hr class="sep"/>
+
+    <h2>2. Information We Collect</h2>
+
+    <h3>2.1 Personal Data</h3>
+    <ul>
+      <li><b>Contact Information:</b> Such as your name, email address, phone number, and address when you contact us or subscribe to our services.</li>
+      <li><b>Billing Information:</b> Information necessary for payment processing (e.g., credit card information) via a secure payment gateway.</li>
+    </ul>
+
+    <h3>2.2 Usage Data</h3>
+    <ul>
+      <li><b>Device Information:</b> Information about the device you use to access our website, including IP address, browser type, and operating system.</li>
+      <li><b>Usage Information:</b> Data on how you interact with our website, including pages viewed, time spent, and navigation patterns.</li>
+    </ul>
+
+    <h3>2.3 Cookies</h3>
+    <p>We use cookies to enhance your experience on our website. Cookies help us understand how you use our site and improve its functionality. You can control your cookie preferences in your browser settings.</p>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We may use the collected information for various purposes, including:</p>
+    <ul>
+      <li>To provide and maintain our services</li>
+      <li>To communicate with you regarding our services, updates, or promotional materials</li>
+      <li>To process your transactions and manage your accounts</li>
+      <li>To improve our website's functionality and user experience</li>
+      <li>To monitor website usage and analyze trends</li>
+    </ul>
+
+    <h2>4. Sharing Your Information</h2>
+    <ul>
+      <li><b>With Service Providers:</b> We work with third-party providers who support our business, such as payment processors and analytics providers.</li>
+      <li><b>For Legal Reasons:</b> We may disclose your information if required by law, in response to lawful requests by public authorities, or to protect our rights.</li>
+    </ul>
+
+    <h2>5. Data Security</h2>
+    <p>We implement industry-standard security measures to protect your data. However, no online transmission or storage system can be guaranteed to be 100% secure, so we cannot ensure absolute security.</p>
+
+    <h2>6. Your Rights</h2>
+    <ul>
+      <li>Access, update, or delete your personal information</li>
+      <li>Opt out of receiving promotional emails by following the unsubscribe instructions in the email or contacting us.</li>
+      <li>Request the restriction of processing of your data in certain circumstances.</li>
+    </ul>
+
+    <h2>7. Data Retention</h2>
+    <p>We retain your personal data only as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required by law.</p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy occasionally. We will notify you of any changes by updating the "Last Updated" date at the beginning of this policy.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or our data practices, please contact us at:</p>
+    <p>Right Byte Technology<br/>Email: <a href="mailto:namit@talentstree.com" style="color:#ff2b2b;text-decoration:none">namit@talentstree.com</a></p>
+  </div>
+</main>
+
+<!-- JOIN HANDS / READY TO BEGIN -->
+  <section class="block join" id="ready">
+    <div class="container">
+      <div class="join-wrap">
+        <div class="join-left">
+          <span class="eyebrow-line">Let's Join Hands</span>
+          <h2>Ready to Begin?</h2>
+          <p class="lead">Do you require more details regarding the partnership? Get in touch with us to discuss a free
+            consultation and possible collaboration.</p>
+          <div class="join-contacts">
+            <div class="join-contact"><span class="ic">S</span><span><strong style="color:#fff">live:</strong>
+                namit_123</span></div>
+            <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">IND —</strong> +91
+                98765 43210</span></div>
+            <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">USA —</strong> +1 723
+                456 787</span></div>
+            <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">UK —</strong> +44 20
+                8144 4732</span></div>
+          </div>
+          <div class="join-stats">
+            <div class="join-stat">
+              <h3>1K</h3><span>Projects</span>
+            </div>
+            <div class="join-stat">
+              <h3>150+</h3><span>Clients</span>
+            </div>
+            <div class="join-stat">
+              <h3>50+</h3><span>Top Brands</span>
+            </div>
+          </div>
+        </div>
+        <div class="join-right">
+          <form class="join-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Sent ✓'">
+            <div>
+              <label>Your Name</label>
+              <input type="text" placeholder="Name" required />
+            </div>
+            <div>
+              <label>Email</label>
+              <input type="email" placeholder="E-mail Address" required />
+            </div>
+            <div>
+              <label>Phone Number</label>
+              <input type="tel" placeholder="Contact Number" />
+            </div>
+            <div>
+              <label>How can we help?</label>
+              <textarea placeholder="Message"></textarea>
+            </div>
+            <button type="submit">Get Connect</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <div id="contact"></div> -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="foot-top">
+        <div>
+          <div class="foot-brand"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree" /></div>
+          <p style="color:#cccccc;font-size:14px;line-height:1.6;max-width:280px">A modern software studio building
+            elite digital products for teams that refuse to settle.</p>
+          <div class="foot-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">✉ info@talentstree.com</p>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">✉ hr@talentstree.com</p>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">✉ sales@talentstree.com</p>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">🌐 www.talentstree.com</p>
+        </div>
+        <div>
+          <h5>Industries</h5>
+          <ul>
+            <li><a href="#">Real Estate Solutions</a></li>
+            <li><a href="#">Social Media Solutions</a></li>
+            <li><a href="#">Travel &amp; Tour</a></li>
+            <li><a href="#">Hotel And Hospitality</a></li>
+            <li><a href="#">Supply Chain Management</a></li>
+            <li><a href="#">Healthcare Solutions</a></li>
+            <li><a href="#">HRIS Solutions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Hire Developer</h5>
+          <ul>
+            <li><a href="#">Hire UI/UX Designers</a></li>
+            <li><a href="#">Hire Frontend Developers</a></li>
+            <li><a href="#">Hire Java Developers</a></li>
+            <li><a href="#">Hire Android Developers</a></li>
+            <li><a href="#">Hire iOS Developers</a></li>
+            <li><a href="#">Hire Web App Developers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#">Frontend Development</a></li>
+            <li><a href="#">PHP Development</a></li>
+            <li><a href="#">Node JS Development</a></li>
+            <li><a href="#">WordPress Development</a></li>
+            <li><a href="#">Android Development</a></li>
+            <li><a href="#">React Native Development</a></li>
+            <li><a href="#">UI/UX Development</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Company</h5>
+          <ul>
+            <li><a href="About-Us.html">About Us</a></li>
+            <li><a href="Affiliate-Program.html">Affiliate Program</a></li>
+            <li><a href="Staff Augmentation.html">Staff Augmentation</a></li>
+            <li><a href="Career.html">Careers</a></li>
+            <li><a href="Testimonials.html">Testimonial</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="Our_Methology.html">Our Methodology</a></li>
+            <li><a href="Contact-Us.html">Contact Us</a></li>
+            <li><a href="Privacy-Policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px">
+        <h5 style="color:#fff;font-family:'Bricolage Grotesque';font-size:16px;margin-bottom:6px">Subscribe To Our
+          Newsletter</h5>
+        <p style="color:#a8a49b;font-size:13px">Get product engineering insights delivered monthly.</p>
+        <form class="newsletter"
+          onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed ✓'">
+          <input type="email" placeholder="Enter your email ID" required />
+          <button type="submit">Subscribe →</button>
+        </form>
+      </div>
+
+      <div class="foot-locs" style="grid-template-columns:repeat(4,1fr)">
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-india.png"
+            alt="India" /><strong>India</strong><span>1st floor - 50th Lord Adinath Colony, Indore,<br />Madhya Pradesh
+            453555<br />📞 +91 98765 43210</span></div>
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-london.png"
+            alt="London" /><strong>London</strong><span>59 Hamilton Road,<br />Feltham, TW13 4PR, UK<br />📞 +44 20 8144
+            4732</span></div>
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-usa.png"
+            alt="America" /><strong>America</strong><span>228 Park Ave S,<br />New York, NY 10003<br />📞 +1 723 456
+            787</span></div>
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-italy.png"
+            alt="Italy" /><strong>Italy</strong><span>Via del Corso 112,<br />00186 Roma RM, Italy<br />📞 +39 06 8412
+            3390</span></div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© 2026 Talentstree Software. All rights reserved.</span>
+        <div class="cert-row" aria-label="Certifications and partners">
+          <img src="./src/assets/cert-iso.png" alt="ISO 9001 Certified" />
+          <img src="./src/assets/cert-aws.png" alt="AWS Partner Network" />
+                 <img src="./src/assets/cert-microsoft.png" alt="Microsoft Certified" />
+                 <img src="./src/assets/cert-clutch.png" alt="Clutch" />
+                 <img src="./src/assets/cert-goodfirms.png" alt="GoodFirms" />
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- <div id="footer"></div> -->
+
+  <script>
+
+    async function load(id, file) {
+      const response = await fetch(file);
+      document.getElementById(id).innerHTML = await response.text();
+    }
+
+    load("header", "Header.html");
+    load("contact", "Contact-Us.html");
+    load("footer", "Footer.html");
+
+
+    // Industries toggle
+    const indButtons = document.querySelectorAll('.ind-btn');
+    const indPanels = document.querySelectorAll('.ind-panel');
+    indButtons.forEach(btn => btn.addEventListener('click', () => {
+      indButtons.forEach(b => b.classList.remove('active'));
+      indPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      const target = btn.getAttribute('data-ind');
+      const panel = document.querySelector('.ind-panel[data-panel="' + target + '"]');
+      if (panel) panel.classList.add('active');
+    }));
+
+    // Tech stack tabs
+    const stackTabs = document.querySelectorAll('.stack-tab');
+    const stackChips = document.querySelectorAll('.stack-chip');
+    stackTabs.forEach(tab => tab.addEventListener('click', () => {
+      stackTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const cat = tab.getAttribute('data-cat');
+      stackChips.forEach(chip => {
+        if (cat === 'all' || chip.getAttribute('data-cat') === cat) {
+          chip.classList.add('show');
+        } else {
+          chip.classList.remove('show');
+        }
+      });
+    }));
+  </script>
+
+</body>
+</html>

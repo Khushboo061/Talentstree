@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Careers — Rightbyte</title>
+<meta name="description" content="Join the Rightbyte team. Explore open positions and grow your career with India's pioneering software development company." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#000000;              /* pure black */
+    --bg-2:#0a0a0a;
+    --panel:#141414;
+    --panel-2:#1c1c1c;
+    --line:#2a2a2a;
+    --muted:#9a9a9a;           /* neutral grey */
+    --text:#ffffff;
+    --white:#ffffff;
+    --beige:#ffffff;
+    --beige-2:#e6e6e6;
+    --beige-soft:#ffffff;
+    --glow:radial-gradient(1200px 500px at 50% -10%, rgba(255,255,255,.12), transparent 60%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--text);font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  h1,h2,h3,h4{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;color:var(--white);font-weight:700}
+  .beige h1,.beige h2,.beige h3,.beige h4{color:#000}
+  .container{max-width:1400px;margin:0 auto;padding:0 4px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--line);transition:all .25s ease;cursor:pointer;font-family:inherit}
+  .btn-primary{background:#ffffff;color:#000000;border-color:transparent;box-shadow:0 10px 30px -10px rgba(255,255,255,.35)}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 18px 40px -12px rgba(255,255,255,.5)}
+  .btn-ghost{background:transparent;color:var(--white)}
+  .btn-ghost:hover{background:var(--panel-2)}
+  .btn-light{background:#fff;color:#000;border-color:transparent}
+  .btn-light:hover{background:#e6e6e6}
+
+  /* CIRCUIT TEXTURE */
+  .circuit-bg{position:relative;background:#000;overflow:hidden}
+  .circuit-bg::before{content:"";position:absolute;inset:0;background:url('./images/circuit-bg.png') center/cover;opacity:.32;pointer-events:none}
+  .circuit-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 20% 20%, rgba(255,255,255,.06), transparent 60%),radial-gradient(700px 400px at 80% 80%, rgba(255,255,255,.04), transparent 60%);pointer-events:none}
+  .circuit-bg > *{position:relative;z-index:1}
+
+   /* NAV */
+  header.nav{position:sticky;top:0;z-index:80;background:rgba(0,0,0,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque';font-weight:1000;font-size:50px;color:#fff;letter-spacing:.02em}
+  .logo img{height:85px;width:200px;object-fit:contain}
+  nav.primary{display:flex;gap:2px;align-items:center}
+  .nav-item{position:static}
+  .nav-link{padding:10px 14px;border-radius:8px;font-size:14px;font-weight:500;color:#ffffff;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:inherit;background:none;border:none}
+  .nav-link:hover{color:#fff;background:var(--panel-2)}
+  .caret{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;opacity:.7}
+
+
+/* Navigation */
+nav.primary{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    margin-left:0;
+}
+
+  .nav-item{position:static}
+  .nav-link{padding:10px 14px;border-radius:8px;font-size:15px;font-weight:500;color:#ffffff;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:inherit;background:none;border:none}
+  .nav-link:hover{color:#fff;background:var(--panel-2)}
+  .caret{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;opacity:.7}
+
+  /* MEGA MENU — full screen width, white background */
+  .mega{
+    position:fixed; top:72px; left:0; right:0; width:100vw;
+    background:#ffffff;
+    border-top:1px solid #e5e5e5; border-bottom:1px solid #e5e5e5;
+    padding:36px 0;
+    box-shadow:0 40px 80px -20px rgba(0,0,0,.4);
+    border-radius: 0 0 60px 60px;
+    opacity:0; visibility:hidden; transform:translateY(6px);
+    transition:opacity .2s ease, transform .2s ease, visibility .2s;
+    pointer-events:none;
+  }
+
+  .nav-item:hover > .mega, .nav-item:focus-within > .mega{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .mega-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:1240px;margin:0 auto;padding:0 24px}
+  @media (max-width:1240px){ .mega-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:720px){ .mega{padding:20px 0} .mega-grid{grid-template-columns:1fr;gap:18px;padding:0 16px} .mega .promo{min-height:160px} }
+  .mega h4{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#000;margin-bottom:14px;font-weight:1200;font-family:'Manrope'}
+  .mega ul{list-style:none;display:flex;flex-direction:column;gap:2px}
+  .mega li a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;font-size:14px;color:#000;font-weight:800}
+  .mega li a:hover{background:#f2f2f2;color:#000}
+  .mega .dot{width:6px;height:6px;border-radius:99px;background:#000;opacity:.5}
+  .mega .promo{grid-column:span 1;background-image:url('./images/circuit-bg.png');background-size:cover;background-position:center;border:1px solid #111;border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;min-height:200px;position:relative;overflow:hidden;background-color:#000}
+  .mega .promo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,.9))}
+  .mega .promo > *{position:relative;z-index:1}
+  .mega .promo strong{color:#fff;font-family:'Bricolage Grotesque';font-size:18px;display:block;margin-bottom:6px}
+  .mega .promo span{color:#e6e6e6;font-size:13px}
+  
+  /* Hero */
+  .hero {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center;
+    padding: 80px 0; background: #f7f7f9;
+  }
+  .tag { display: inline-block; background: #0a0a0f; color: #fff; padding: 8px 20px; border-radius: 40px; font-size: 14px; font-weight: 500; margin-bottom: 24px; }
+  .hero h1 { font-size: 58px; line-height: 1.05; font-weight: 800; letter-spacing: -1px; margin-bottom: 20px; }
+  .hero p { color: #4b5563; font-size: 18px; margin-bottom: 32px; }
+  .hero-img { border-radius: 12px; overflow: hidden; }
+  .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* Jobs */
+  .section { padding: 90px 0; }
+  .section-head { text-align: center; margin-bottom: 60px; }
+  .section-head h2 { font-size: 44px; font-weight: 800; margin-bottom: 18px; }
+  .section-head p { color: #4b5563; font-size: 18px; max-width: 780px; margin: 0 auto; }
+  .chip { display: inline-block; padding: 10px 26px; background: #0a0a0f; color: #fff; border-radius: 40px; font-weight: 500; font-size: 15px; }
+
+  .jobs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .job {
+    background: #fff; border: 1px solid #eee; border-radius: 20px; padding: 38px;
+    box-shadow: 0 20px 40px -30px rgba(0,0,0,.15);
+    transition: .25s;
+  }
+  .job:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -30px rgba(0,0,0,.25); }
+  .job-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+  .job-type { display: flex; align-items: center; gap: 8px; font-weight: 500; color: #0a0a0f; }
+  .job-type svg { width: 20px; height: 20px; }
+  .job-cat { background: #0a0a0f; color: #fff; padding: 8px 20px; border-radius: 40px; font-size: 13px; font-weight: 500; }
+  .job h3 { font-size: 28px; font-weight: 700; margin-bottom: 28px; }
+
+  /* Growth banner */
+  .growth-banner {
+    position: relative; border-radius: 20px; overflow: hidden; height: 320px;
+    display: flex; align-items: center; justify-content: center; flex-direction: column;
+    color: #fff; text-align: center;
+    background: linear-gradient(rgba(10,10,15,.6), rgba(10,10,15,.75)),
+                url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80') center/cover;
+  }
+  .growth-banner h2 { font-size: 46px; font-weight: 800; margin-bottom: 28px; max-width: 900px; padding: 0 20px; }
+
+  /* Why us / ambience */
+  .ambience { background: #f7f7f9; }
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .card { background: #fff; border-radius: 20px; padding: 44px; text-align: center; box-shadow: 0 10px 30px -20px rgba(0,0,0,.15); }
+  .card h3 { font-size: 26px; margin-bottom: 18px; font-weight: 700; }
+  .card p { color: #4b5563; font-size: 16px; }
+
+  /* Why us black */
+  .why-us { background: linear-gradient(rgba(10,10,15,.94), rgba(10,10,15,.96)), var(--circuit); background-size: cover; color: #fff; }
+  .why-us .section-head h2 { color: #fff; }
+  .why-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .why-card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 36px 24px; text-align: center; backdrop-filter: blur(6px); }
+  .why-card h4 { font-size: 22px; margin-bottom: 16px; font-weight: 700; }
+  .why-card p { color: #d1d5db; font-size: 15px; line-height: 1.9; }
+
+  /* Testimonials */
+  .test-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 50px; flex-wrap: wrap; gap: 20px; }
+  .test-head h2 { font-size: 42px; font-weight: 800; }
+  .test-nav { display: flex; gap: 14px; }
+  .test-nav button {
+    width: 60px; height: 60px; border-radius: 50%; border: 1px solid #e5e7eb;
+    background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: .2s;
+  }
+  .test-nav button:hover { background: #0a0a0f; color: #fff; }
+  .test-nav svg { width: 22px; height: 22px; }
+  .test-track { display: flex; gap: 28px; overflow: hidden; }
+  .test-card {
+    min-width: calc(50% - 14px); background: #fff; border-radius: 20px; padding: 40px;
+    box-shadow: 0 20px 40px -30px rgba(0,0,0,.2); transition: .3s;
+  }
+  .test-card h3 { font-size: 24px; margin-bottom: 18px; font-weight: 700; }
+  .test-card > p { color: #4b5563; margin-bottom: 28px; font-size: 15px; }
+  .test-person { display: flex; align-items: center; gap: 14px; }
+  .test-person img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+  .test-person strong { display: block; font-size: 17px; }
+  .test-person span { color: #6b7280; font-size: 14px; }
+
+  /* Footer */
+  .footer {
+    background: linear-gradient(rgba(10,10,15,.94), rgba(10,10,15,.96)), var(--circuit);
+    background-size: cover; color: #fff; padding: 60px 0 30px;
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+  .footer h5 { margin-bottom: 20px; font-size: 16px; font-weight: 600; }
+  .footer ul { list-style: none; }
+  .footer li { margin-bottom: 10px; color: #d1d5db; font-size: 14px; }
+  .footer li a:hover { color: var(--accent); }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px; text-align: center; color: #9ca3af; font-size: 14px; }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; padding: 60px 0; }
+    .hero h1 { font-size: 40px; }
+    .menu { display: none; }
+    .jobs, .cards { grid-template-columns: 1fr; }
+    .why-cards { grid-template-columns: repeat(2, 1fr); }
+    .test-card { min-width: 100%; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .section-head h2, .test-head h2, .growth-banner h2 { font-size: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <div class="logo"><span>b.</span> <em>RIGHTBYTE</em></div>
+    <nav class="menu">
+      <a href="/">Home</a>
+      <a href="/AboutUs.html">Company</a>
+      <a href="#">Services</a>
+      <a href="#">Industries</a>
+      <a href="#">Digital Marketing</a>
+      <a href="#">Hire Developers</a>
+      <a href="#">Blog</a>
+    </nav>
+    <a href="#" class="btn">Request a Quote</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container" style="display:contents;">
+    <div style="padding-left: 24px;">
+      <span class="tag">We Are Hiring</span>
+      <h1>Become A Part of The Rightbyte Team</h1>
+      <p>Your dream job and dream team are here</p>
+      <a href="#jobs" class="btn btn-dark">Join Rightbyte</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1587613864411-63eec48d3b7b?w=1200&q=80" alt="Working at Rightbyte" />
+    </div>
+  </div>
+</section>
+
+<!-- Job Openings -->
+<section class="section" id="jobs">
+  <div class="container">
+    <div class="section-head">
+      <span class="chip" style="margin-bottom: 30px;">Job Openings</span>
+      <h2 style="margin-top:24px;">Now We Are Hiring</h2>
+      <p>We have requirements for various positions, and it is time you use this opportunity. Start working at India's pioneering software development company and experience your career reaching the acme.</p>
+    </div>
+
+    <div class="jobs">
+      <!-- Job cards -->
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Digital Marketing</span>
+        </div>
+        <h3>Content Writer</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Developer</span>
+        </div>
+        <h3>Flutter Developer</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Developer</span>
+        </div>
+        <h3>Full Stack Developer</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Developer</span>
+        </div>
+        <h3>PHP Developer</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Sales And Marketing</span>
+        </div>
+        <h3>BDE</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Sales And Marketing</span>
+        </div>
+        <h3>Business Analyst</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Human Resource</span>
+        </div>
+        <h3>Human Resource Executive</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Developer</span>
+        </div>
+        <h3>Mean Stack</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Digital Marketing</span>
+        </div>
+        <h3>SEO Executive</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+
+      <div class="job">
+        <div class="job-top">
+          <div class="job-type"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6 0h-4V4h4v2z"/></svg> Full Time</div>
+          <span class="job-cat">Digital Marketing</span>
+        </div>
+        <h3>Graphic Designer</h3>
+        <a href="#" class="btn btn-dark">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Growth Banner -->
+<section style="padding: 40px 0;">
+  <div class="container">
+    <div class="growth-banner">
+      <h2>Climb Up The Ladder Of Your Growth</h2>
+      <a href="#jobs" class="btn">Join The Team.</a>
+    </div>
+  </div>
+</section>
+
+<!-- Career Growth / Ambience -->
+<section class="section ambience">
+  <div class="container">
+    <div class="section-head">
+      <span class="chip">Career Growth</span>
+      <h2 style="margin-top:24px;">Amazing Work Ambience</h2>
+      <p>Start working with the top <strong>software developers</strong> and gain from their insights and teamwork. Rightbyte is among the most loved workplaces in the fiercely competitive IT industry.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Skill Assessment</h3>
+        <p>When ready to go up a level, you can contact your manager with a review request. You will go through two rounds of interviews for both hard and soft skills, and the outcomes will determine your advancement.</p>
+      </div>
+      <div class="card">
+        <h3>Salary Analysis</h3>
+        <p>We use financial rewards to encourage our employees' professional growth. A wage review is conducted every six months. Our open system considers the state of the labor market and your skill set.</p>
+      </div>
+      <div class="card">
+        <h3>Growth Programmes</h3>
+        <p>You will receive a comprehensive career program on your first day of work at Rightbyte Technologies. We provide attainable objectives for junior, medium, and senior developers so that you can advance your career and learn new skills.</p>
+      </div>
+      <div class="card">
+        <h3>Implementation</h3>
+        <p>Your inquiries and recommendations are most welcome by our mentors at any time. They view your growth strategy as a completely adaptable road map. They will assist you in creating a personal growth plan to help you study effectively.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us — black with circuit bg -->
+<section class="section why-us">
+  <div class="container">
+    <div class="section-head">
+      <h2>WHY US</h2>
+    </div>
+    <div class="why-cards">
+      <div class="why-card">
+        <h4>Work</h4>
+        <p>Flexibility Working Hours<br/>Open Culture</p>
+      </div>
+      <div class="why-card">
+        <h4>Learning</h4>
+        <p>Mentorship program<br/>Meetups</p>
+      </div>
+      <div class="why-card">
+        <h4>Entertainment</h4>
+        <p>Corporate events<br/>Games Every Friday</p>
+      </div>
+      <div class="why-card">
+        <h4>Bonuses</h4>
+        <p>Set Your Vacations<br/>Sick Leaves</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section ambience">
+  <div class="container">
+    <div class="test-head">
+      <div>
+        <span class="chip" style="margin-bottom:20px; display:inline-block;">Feedback From Our Employees</span>
+        <h2 style="margin-top:20px;">What our employees say about us</h2>
+      </div>
+      <div class="test-nav">
+        <button id="prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button id="next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="test-track" id="track">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px;"><span>b.</span> <em>RIGHTBYTE</em></div>
+        <p style="color:#d1d5db; font-size:14px; max-width:340px;">Building world-class software and digital experiences. Join us and grow your career with a team that cares.</p>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/AboutUs.html">About Us</a></li>
+          <li><a href="/Career.html">Career</a></li>
+          <li><a href="/LeadershipCircle.html">Leadership</a></li>
+          <li><a href="/becomeAPartner.html">Become a Partner</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li>Web Development</li>
+          <li>Mobile Apps</li>
+          <li>UI/UX Design</li>
+          <li>Digital Marketing</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>hello@rightbyte.com</li>
+          <li>+91 00000 00000</li>
+          <li>India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Rightbyte. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  const feedbacks = [
+    { title: "Great Work Place !!!!", body: "Rightbyte prioritizes employee well-being by promoting a healthy work-life balance and offering various employee involvement opportunities. Overall, it has been a truly inspirational experience to work here.", name: "Aryan", role: "Android Developer", img: "https://randomuser.me/api/portraits/men/32.jpg" },
+    { title: "Super Helpful !!!!", body: "One incredible company to help you advance your profession is Rightbyte. I've always been motivated by its work culture. Your work preferences are respected and employee engagement is ensured at all levels.", name: "Neha", role: "Web Designer", img: "https://randomuser.me/api/portraits/women/44.jpg" },
+    { title: "Great Work Culture !!!!", body: "Rightbyte is a great place with a flat hierarchy that provides employees ample opportunities to grow. Leaders are encouraging and always available for sessions.", name: "Ajay", role: "Software Engineer", img: "https://randomuser.me/api/portraits/men/45.jpg" },
+    { title: "Learning Never Stops !!!!", body: "Mentorship, weekly knowledge shares and access to senior engineers make Rightbyte an amazing place for anyone who loves to keep growing.", name: "Priya", role: "QA Engineer", img: "https://randomuser.me/api/portraits/women/68.jpg" },
+    { title: "Best Team Ever !!!!", body: "The team here truly feels like family. Everyone helps each other, and the leadership is always approachable and supportive.", name: "Rohan", role: "Full Stack Developer", img: "https://randomuser.me/api/portraits/men/76.jpg" },
+  ];
+
+  const track = document.getElementById('track');
+  let index = 0;
+
+  function render() {
+    track.innerHTML = '';
+    const visible = window.innerWidth > 900 ? 2 : 1;
+    for (let i = 0; i < visible; i++) {
+      const f = feedbacks[(index + i) % feedbacks.length];
+      const el = document.createElement('div');
+      el.className = 'test-card';
+      el.innerHTML = `
+        <h3>${f.title}</h3>
+        <p>${f.body}</p>
+        <div class="test-person">
+          <img src="${f.img}" alt="${f.name}" />
+          <div><strong>${f.name}</strong><span>${f.role}</span></div>
+        </div>
+      `;
+      track.appendChild(el);
+    }
+  }
+
+  document.getElementById('prev').onclick = () => { index = (index - 1 + feedbacks.length) % feedbacks.length; render(); };
+  document.getElementById('next').onclick = () => { index = (index + 1) % feedbacks.length; render(); };
+  window.addEventListener('resize', render);
+  render();
+</script>
+
+</body>
+</html>

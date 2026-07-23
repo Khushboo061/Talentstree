@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Talentstree — Testimonials</title>
+    <meta name="description"
+        content="Talentstree builds elite software, mobile, cloud and AI products for ambitious teams worldwide." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<style>
+
+  /* Hero */
+  .hero-testimonals{padding:90px 0;background:#efefef;position:relative;overflow:hidden}
+  .hero-testimonals::before{content:"";position:absolute;top:-160px;right:-160px;width:520px;height:520px;border-radius:50%;border:40px solid #e2e2e2;z-index:0}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+  .pill{display:inline-block;background:#0a0a0a;color:#fff;padding:12px 26px;border-radius:40px;font-weight:700;font-size:14px;margin-bottom:28px}
+  .hero-testimonals h1{font-size:64px;font-weight:800;line-height:1.1;color:#0a0a0a;margin-bottom:26px}
+  .hero-testimonals p{color:#444;font-size:16px;margin-bottom:34px;max-width:560px}
+  .btn-dark{display:inline-block;background:#0a0a0a;color:#fff;padding:16px 38px;border-radius:40px;font-weight:600;transition:transform .2s}
+  .btn-dark:hover{transform:translateY(-2px)}
+  .hero-img{position:relative;text-align:center}
+  .hero-img img{margin:0 auto;max-height:520px;object-fit:contain}
+
+  /* Feedback */
+  .feedback{padding:90px 0;background:#f5f5f5}
+  .fb-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:50px;gap:30px;flex-wrap:wrap}
+  .fb-head h2{font-size:44px;font-weight:800;color:#0a0a0a;line-height:1.2;max-width:800px}
+  .fb-controls{display:flex;gap:14px}
+  .fb-controls button{width:56px;height:56px;border-radius:50%;background:#fff;border:none;box-shadow:0 4px 14px rgba(0,0,0,.08);cursor:pointer;font-size:22px;transition:transform .2s}
+  .fb-controls button:hover{transform:translateY(-2px);background:#0a0a0a;color:#fff}
+  .fb-track-wrap{overflow:hidden}
+  .fb-track{display:flex;gap:30px;transition:transform .5s ease}
+  .fb-card{flex:0 0 calc(50% - 15px);background:#fff;border-radius:24px;padding:44px;box-shadow:0 6px 24px rgba(0,0,0,.05)}
+  .fb-card > p{color:#333;font-size:15.5px;margin-bottom:34px;min-height:180px}
+  .fb-person{display:flex;align-items:center;gap:16px}
+  .fb-person img{width:60px;height:60px;border-radius:50%;object-fit:cover}
+  .fb-person h4{font-size:18px;font-weight:700}
+  .fb-person span{color:#888;font-size:14px}
+
+  /* Awards */
+  .awards{padding:90px 0;background:#fff;text-align:center}
+  .awards .pill{background:#0a0a0a}
+  .awards h2{font-size:42px;font-weight:800;color:#0a0a0a;margin:24px auto 60px;max-width:900px;line-height:1.25}
+  .awards-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:40px;align-items:center;justify-items:center}
+  .awards-grid img{max-height:120px;filter:grayscale(0);opacity:.95;transition:transform .3s}
+  .awards-grid img:hover{transform:scale(1.05)}
+
+</style>
+</head>
+<body>
+
+  <div id="header"></div>
+<!-- Hero -->
+<section class="hero-testimonals">
+  <div class="container hero-grid">
+    <div>
+      <span class="pill">Testimonials</span>
+      <h1>We Deliver What is NEEDED</h1>
+      <p>The Ongoing Support from our clients strengthens our confidence in our ability to provide only the best and most cutting-edge solutions.</p>
+      <a class="btn-dark" href="/contact-us.html">Talk To Our Consultants</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=900" alt="Client feedback illustration" style="border-radius:24px;" />
+    </div>
+  </div>
+</section>
+
+<!-- Client Feedback Carousel -->
+<section class="feedback">
+  <div class="container">
+    <div class="fb-head">
+      <div>
+        <span class="pill">Clients Feedback</span>
+        <h2 style="margin-top:24px;">Sharing Our Success, Through Our Clients</h2>
+      </div>
+      <div class="fb-controls">
+        <button id="prevBtn" aria-label="Previous">←</button>
+        <button id="nextBtn" aria-label="Next">→</button>
+      </div>
+    </div>
+    <div class="fb-track-wrap">
+      <div class="fb-track" id="fbTrack">
+        <div class="fb-card">
+          <p>I found Talentstree to be my lifesaver. The company's software developers are proficient in technology and have experience creating apps. They completed my project on schedule and without any mistakes. Regards, Talentstree.</p>
+          <div class="fb-person">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200" alt="Linda Mathews"/>
+            <div><h4>Linda Mathews</h4><span>Director</span></div>
+          </div>
+        </div>
+        <div class="fb-card">
+          <p>Talentstree is the best software consulting and development company I have ever worked with. They identify long-term, budget-friendly, efficient, and rapid solutions for whatever they undertake. They do not only care about my business but also the health and prosperity of my business's future. Absolute win with Talentstree!</p>
+          <div class="fb-person">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" alt="Anna Parker"/>
+            <div><h4>Anna Parker</h4><span>MD</span></div>
+          </div>
+        </div>
+        <div class="fb-card">
+          <p>Throughout our engagement, which lasted more than a year, working with the Talentstree team was a delight. We found their expertise and depth of knowledge to be first-rate. Their willingness to go the extra mile is quite trustworthy. Thank you and best of luck.</p>
+          <div class="fb-person">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Marcus Doe"/>
+            <div><h4>Marcus Doe</h4><span>CEO</span></div>
+          </div>
+        </div>
+        <div class="fb-card">
+          <p>I was seeking a development partner for my e-commerce business, and I found the right one. If I needed anything else, I would gladly reach out to Talentstree again. Their process and delivery exceeded my expectations.</p>
+          <div class="fb-person">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200" alt="Sara Bennett"/>
+            <div><h4>Sara Bennett</h4><span>Founder</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certificate and Recognition -->
+<section class="awards">
+  <div class="container">
+    <span class="pill">Certificate and Recognition</span>
+    <h2>Our International Awards and Accolades Recognize<br/>Our Journey of Excellence</h2>
+    <div class="awards-grid">
+      <svg viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg" style="width:130px;height:auto;">
+        <circle cx="60" cy="55" r="50" fill="#0d2b45" stroke="#f5a623" stroke-width="4"/>
+        <text x="60" y="50" text-anchor="middle" fill="#f5a623" font-family="Poppins" font-weight="800" font-size="16">Good</text>
+        <text x="60" y="70" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="800" font-size="16">Firms</text>
+        <rect x="10" y="102" width="100" height="20" fill="#f5a623"/>
+        <text x="60" y="116" text-anchor="middle" fill="#0d2b45" font-family="Poppins" font-weight="700" font-size="9">Top Mobile Dev</text>
+      </svg>
+      <svg viewBox="0 0 220 120" xmlns="http://www.w3.org/2000/svg" style="width:200px;height:auto;">
+        <rect x="0" y="0" width="90" height="100" fill="#1e4a8a"/>
+        <text x="45" y="65" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="800" font-size="34">ISO</text>
+        <text x="100" y="35" fill="#1e4a8a" font-family="Poppins" font-weight="600" font-size="13">International</text>
+        <text x="100" y="55" fill="#1e4a8a" font-family="Poppins" font-weight="600" font-size="13">Organization for</text>
+        <text x="100" y="75" fill="#1e4a8a" font-family="Poppins" font-weight="600" font-size="13">Standardization</text>
+      </svg>
+      <svg viewBox="0 0 240 100" xmlns="http://www.w3.org/2000/svg" style="width:220px;height:auto;">
+        <text x="120" y="45" text-anchor="middle" fill="#000" font-family="Poppins" font-weight="800" font-size="30" font-style="italic">Microsoft</text>
+        <text x="120" y="78" text-anchor="middle" fill="#1e4a8a" font-family="Poppins" font-weight="500" font-size="20" letter-spacing="4">CERTIFIED</text>
+      </svg>
+      <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" style="width:130px;height:auto;">
+        <polygon points="70,10 125,42 125,98 70,130 15,98 15,42" fill="#1a1a1a"/>
+        <text x="70" y="45" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="700" font-size="11">TOP</text>
+        <text x="70" y="60" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="700" font-size="11">DEVELOPMENT</text>
+        <text x="70" y="85" text-anchor="middle" fill="#e63946" font-family="Poppins" font-weight="800" font-size="20">Clutch</text>
+        <text x="70" y="105" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="600" font-size="9">COMPANIES</text>
+        <text x="70" y="118" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="600" font-size="9">2020</text>
+      </svg>
+      <svg viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg" style="width:130px;height:auto;">
+        <circle cx="60" cy="55" r="50" fill="#0d2b45" stroke="#f5a623" stroke-width="4"/>
+        <text x="60" y="50" text-anchor="middle" fill="#f5a623" font-family="Poppins" font-weight="800" font-size="16">Good</text>
+        <text x="60" y="70" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="800" font-size="16">Firms</text>
+        <rect x="10" y="102" width="100" height="20" fill="#f5a623"/>
+        <text x="60" y="116" text-anchor="middle" fill="#0d2b45" font-family="Poppins" font-weight="700" font-size="9">Top Mobile Dev</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+ <div id="section"></div>
+    <div id="footer"></div>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>

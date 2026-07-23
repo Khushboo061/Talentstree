@@ -1,0 +1,2877 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Talentstree — Software Engineering & Digital Innovation</title>
+  <meta name="description"
+    content="Talentstree builds elite software, mobile, cloud and AI products for ambitious teams worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #000000;
+      /* pure black */
+      --bg-2: #0a0a0a;
+      --panel: #141414;
+      --panel-2: #1c1c1c;
+      --line: #2a2a2a;
+      --muted: #9a9a9a;
+      /* neutral grey */
+      --text: #ffffff;
+      --white: #ffffff;
+      --beige: #ffffff;
+      --beige-2: #e6e6e6;
+      --beige-soft: #ffffff;
+      --glow: radial-gradient(1200px 500px at 50% -10%, rgba(255, 255, 255, .12), transparent 60%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html,
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Manrope', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    img {
+      max-width: 100%;
+      display: block
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      font-weight: 700
+    }
+
+    .beige h1,
+    .beige h2,
+    .beige h3,
+    .beige h4 {
+      color: #000
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 4px
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--line);
+      transition: all .25s ease;
+      cursor: pointer;
+      font-family: inherit
+    }
+
+    .btn-primary {
+      background: #ffffff;
+      color: #000000;
+      border-color: transparent;
+      box-shadow: 0 10px 30px -10px rgba(255, 255, 255, .35)
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px -12px rgba(255, 255, 255, .5)
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--white)
+    }
+
+    .btn-ghost:hover {
+      background: var(--panel-2)
+    }
+
+    .btn-light {
+      background: #fff;
+      color: #000;
+      border-color: transparent
+    }
+
+    .btn-light:hover {
+      background: #e6e6e6
+    }
+
+    /* CIRCUIT TEXTURE */
+    .circuit-bg {
+      position: relative;
+      background: #000;
+      overflow: hidden
+    }
+
+    .circuit-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .32;
+      pointer-events: none
+    }
+
+    .circuit-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(800px 400px at 20% 20%, rgba(255, 255, 255, .06), transparent 60%), radial-gradient(700px 400px at 80% 80%, rgba(255, 255, 255, .04), transparent 60%);
+      pointer-events: none
+    }
+
+    .circuit-bg>* {
+      position: relative;
+      z-index: 1
+    }
+
+    /* NAV */
+    header.nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      transition: background 0.3s ease;
+    }
+
+    /*header.nav{position:fixed; top:0;z-index:80;background:rgba(0,0,0,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}*/
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Bricolage Grotesque';
+      font-weight: 1000;
+      font-size: 50px;
+      color: #fff;
+      letter-spacing: .02em
+    }
+
+    .logo img {
+      height: 85px;
+      width: 200px;
+      object-fit: contain
+    }
+
+    nav.primary {
+      display: flex;
+      gap: 2px;
+      align-items: center
+    }
+
+    .nav-item {
+      position: static
+    }
+
+    .nav-link {
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      background: none;
+      border: none
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      background: var(--panel-2)
+    }
+
+    .caret {
+      width: 9px;
+      height: 9px;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg);
+      margin-top: -3px;
+      opacity: .7
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px
+    }
+
+    .btn-primary {
+      background: #fff;
+      color: #000
+    }
+
+    /* Bridge so hover doesn't drop when moving from nav-link → mega */
+    .nav-item::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 56px;
+      height: 16px;
+      display: none
+    }
+
+    .nav-item:hover::after,
+    .nav-item:focus-within::after {
+      display: block
+    }
+
+    /* Navigation */
+    nav.primary {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-left: 0;
+    }
+
+    .nav-item {
+      position: static
+    }
+
+    .nav-link {
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      background: none;
+      border: none
+    }
+
+    .nav-link:hover {
+      color: #fff;
+      background: var(--panel-2)
+    }
+
+    .caret {
+      width: 9px;
+      height: 9px;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg);
+      margin-top: -3px;
+      opacity: .7
+    }
+
+    /* MEGA MENU — full screen width, white background */
+    .mega {
+      position: fixed;
+      top: 72px;
+      left: 0;
+      right: 0;
+      width: 100vw;
+      background: #ffffff;
+      border-top: 1px solid #e5e5e5;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 36px 0;
+      box-shadow: 0 40px 80px -20px rgba(0, 0, 0, .4);
+      border-radius: 0 0 60px 60px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(6px);
+      transition: opacity .2s ease, transform .2s ease, visibility .2s;
+      pointer-events: none;
+    }
+
+    .nav-item:hover>.mega,
+    .nav-item:focus-within>.mega {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto
+    }
+
+    .mega-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 28px;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px
+    }
+
+    @media (max-width:1240px) {
+      .mega-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media (max-width:720px) {
+      .mega {
+        padding: 20px 0
+      }
+
+      .mega-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 0 16px
+      }
+
+      .mega .promo {
+        min-height: 160px
+      }
+    }
+
+    .mega h4 {
+      font-size: 16px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #000;
+      margin-bottom: 14px;
+      font-weight: 1200;
+      font-family: 'Manrope'
+    }
+
+    .mega ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2px
+    }
+
+    .mega li a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 14px;
+      color: #000;
+      font-weight: 800;
+      font:bold
+    }
+
+    .mega li a:hover {
+      background: #f2f2f2;
+      color: #000
+    }
+
+    .mega .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 99px;
+      background: #000;
+      opacity: .5
+    }
+
+    .mega .promo {
+      grid-column: span 1;
+      background-image: url('./images/circuit-bg.png');
+      background-size: cover;
+      background-position: center;
+      border: 1px solid #111;
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 200px;
+      position: relative;
+      overflow: hidden;
+      background-color: #000
+    }
+
+    .mega .promo::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, .4), rgba(0, 0, 0, .9))
+    }
+
+    .mega .promo>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .mega .promo strong {
+      color: #fff;
+      font-family: 'Bricolage Grotesque';
+      font-size: 18px;
+      display: block;
+      margin-bottom: 6px
+    }
+
+    .mega .promo span {
+      color: #e6e6e6;
+      font-size: 13px
+    }
+
+    /* HERO — hero image as section background */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 180px 0 110px;
+      background-image: linear-gradient(180deg, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .75) 55%, rgba(0, 0, 0, .95) 100%), url('/images/novastack-hero.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .25;
+      pointer-events: none
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--glow);
+      pointer-events: none
+    }
+
+    .hero .container {
+      position: relative;
+      z-index: 2
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 14px;
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #fff;
+      background: rgba(255, 255, 255, .05)
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 6vw, 80px);
+      line-height: 1.02;
+      margin: 22px 0 20px;
+      color: #ffffff
+    }
+
+    .hero p.sub {
+      max-width: 640px;
+      margin: 0 auto 32px;
+      color: #e6e6e6;
+      font-size: 17px;
+      line-height: 1.6
+    }
+
+    .hero-center {
+      text-align: center
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap
+    }
+
+    /* MARQUEE */
+    .clients {
+      padding: 36px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: #0a0a0a
+    }
+
+    .clients p {
+      text-align: center;
+      color: #ffffff;
+      font-size: 11px;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      margin-bottom: 22px
+    }
+
+    .logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 44px;
+      align-items: center
+    }
+
+    .logos span {
+      color: #ffffff;
+      font-family: 'Bricolage Grotesque';
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: .02em;
+      opacity: .95
+    }
+
+    /* SECTIONS */
+    section.block {
+      padding: 100px 0;
+      position: relative
+    }
+
+    .section-head {
+      max-width: 820px;
+      margin: 0 auto 56px
+    }
+
+    .section-head.center {
+      text-align: center
+    }
+
+    .section-head h2 {
+      font-size: clamp(30px, 3.6vw, 46px);
+      line-height: 1.1;
+      margin-bottom: 14px
+    }
+
+    .section-head p {
+      color: #cccccc;
+      font-size: 16px;
+      line-height: 1.6
+    }
+
+    .eyebrow-sm {
+      color: #ffffff;
+      font-size: 12px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px
+    }
+
+    .eyebrow-sm::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: #ffffff
+    }
+
+    /* BEIGE SECTION (light contrast) */
+    .beige {
+      background: #ffffff;
+      color: #111111
+    }
+
+    .beige h2,
+    .beige h3,
+    .beige h4 {
+      color: #000000
+    }
+
+    .beige p {
+      color: #444444
+    }
+
+    .beige .eyebrow-sm {
+      color: #000000
+    }
+
+    .beige .eyebrow-sm::before {
+      background: #000000
+    }
+
+    /* OFFERS — two-column layout */
+    .offers-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 60px;
+      align-items: start
+    }
+
+    .stats-row {
+      display: flex;
+      gap: 14px;
+      margin: 32px 0 28px;
+      flex-wrap: wrap
+    }
+
+    .stat-box {
+      background: rgba(0, 0, 0, .06);
+      border-radius: 16px;
+      padding: 20px 24px;
+      min-width: 120px
+    }
+
+    .beige .stat-box {
+      background: #f2f2f2;
+      border: 1px solid #e5e5e5
+    }
+
+    .stat-box h3 {
+      font-size: 32px;
+      line-height: 1;
+      margin-bottom: 6px
+    }
+
+    .stat-box span {
+      font-size: 13px;
+      color: #555
+    }
+
+    .offers-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px
+    }
+
+    .offer-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .15);
+      transition: transform .3s ease
+    }
+
+    .offer-card:hover {
+      transform: translateY(-4px)
+    }
+
+    .offer-card .img {
+      position: relative;
+      aspect-ratio: 16/7;
+      overflow: hidden
+    }
+
+    .offer-card .img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .offer-card .img::before {
+      content: attr(data-tag);
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      color: #fff;
+      font-size: 10px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      background: rgba(0, 0, 0, .55);
+      padding: 5px 8px;
+      border-radius: 5px;
+      z-index: 1
+    }
+
+    .offer-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .15);
+      border: 1px solid #eee
+    }
+
+    .offer-card .body {
+      padding: 16px 18px
+    }
+
+    .offer-card .tag {
+      display: inline-block;
+      background: #f2f2f2;
+      color: #333;
+      font-size: 11px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 12px
+    }
+
+    .offer-card h4 {
+      font-size: 16px;
+      margin-bottom: 6px;
+      color: #000
+    }
+
+    .offer-card p {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #555
+    }
+
+    /* HIRE SECTION (dark w/ circuit) */
+    .hire-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center
+    }
+
+    .hire-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 24px 0 32px
+    }
+
+    .hire-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: #e6e6e6;
+      font-size: 14.5px
+    }
+
+    .hire-list li::before {
+      content: "";
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1.5px solid #ffffff;
+      flex-shrink: 0;
+      margin-top: 3px
+    }
+
+    .hire-collage {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 16px;
+      height: 480px
+    }
+
+    .hire-collage>div {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #111
+    }
+
+    .hire-collage>div:first-child {
+      grid-row: span 2;
+      background: linear-gradient(135deg, #1a1a1c, #0a0a0a);
+      position: relative
+    }
+
+    .hire-collage>div:first-child::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .5
+    }
+
+    .hire-collage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    /* INDUSTRIES */
+    .ind-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 24px
+    }
+
+    .ind-btn {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: #000;
+      transition: all .2s ease
+    }
+
+    .ind-btn:hover {
+      border-color: #000
+    }
+
+    .ind-btn.active {
+      background: #000;
+      color: #fff;
+      border-color: #000
+    }
+
+    .ind-btn .ico {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: #f2f2f2;
+      display: grid;
+      place-items: center;
+      font-size: 14px
+    }
+
+    .ind-btn .arr {
+      opacity: .6;
+      font-size: 12px
+    }
+
+    .ind-panel {
+      background: #000;
+      color: #fff;
+      border-radius: 20px;
+      padding: 32px;
+      display: none;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      align-items: start;
+      position: relative;
+      overflow: hidden
+    }
+
+    .ind-panel.active {
+      display: grid
+    }
+
+    .ind-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .28;
+      pointer-events: none
+    }
+
+    .ind-panel>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .ind-panel .ico-lg {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #fff;
+      color: #000;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+      margin-bottom: 12px
+    }
+
+    .ind-panel .eyebrow-sm {
+      color: #ffffff
+    }
+
+    .ind-panel h4 {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #fff
+    }
+
+    .ind-panel p {
+      color: #dddddd;
+      font-size: 14px;
+      line-height: 1.6
+    }
+
+    .ind-panel ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .ind-panel ul li {
+      color: #eeeeee;
+      font-size: 14.5px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start
+    }
+
+    .ind-panel ul li::before {
+      content: "•";
+      color: #ffffff;
+      font-weight: 700
+    }
+
+    /* PROCESS */
+    .proc-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 50px;
+      align-items: center
+    }
+
+    .proc-img {
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 4/5;
+      background: #eee
+    }
+
+    .proc-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .proc-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 20px
+    }
+
+    .proc-step {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      transition: border-color .2s
+    }
+
+    .proc-step.active,
+    .proc-step:hover {
+      border-color: #000
+    }
+
+    .proc-step .num {
+      width: 32px;
+      height: 32px;
+      background: #f2f2f2;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      color: #000;
+      font-weight: 700;
+      font-size: 13px;
+      flex-shrink: 0
+    }
+
+    .proc-step h4 {
+      font-size: 15.5px;
+      margin-bottom: 6px;
+      color: #000
+    }
+
+    .proc-step p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #555
+    }
+
+    /* ENGAGEMENT */
+    .eng-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 32px
+    }
+
+    .eng-card {
+      background: linear-gradient(180deg, #111, #050505);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      transition: all .3s ease
+    }
+
+    .eng-card:hover {
+      border-color: #ffffff;
+      transform: translateY(-3px)
+    }
+
+    .eng-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: #ffffff;
+      display: grid;
+      place-items: center;
+      color: #000;
+      font-weight: 700;
+      margin-bottom: 16px
+    }
+
+    .eng-card h4 {
+      font-size: 17px;
+      margin-bottom: 10px;
+      color: #fff
+    }
+
+    .eng-card p {
+      color: #cccccc;
+      font-size: 13.5px;
+      line-height: 1.55
+    }
+
+    /* TECH STACK TOGGLES */
+    .stack-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 24px 0 20px
+    }
+
+    .stack-tab {
+      padding: 8px 16px;
+      border: 1px solid #e5e5e5;
+      border-radius: 99px;
+      background: #fff;
+      color: #000;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit
+    }
+
+    .stack-tab.active {
+      background: #000;
+      color: #fff;
+      border-color: #000
+    }
+
+    .stack-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px
+    }
+
+    .stack-chip {
+      padding: 10px 18px;
+      border: 1px solid #e5e5e5;
+      border-radius: 99px;
+      background: #fff;
+      color: #000;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: all .2s;
+      cursor: pointer;
+      display: none
+    }
+
+    .stack-chip.show {
+      display: inline-flex
+    }
+
+    .stack-chip:hover {
+      border-color: #000;
+      background: #f2f2f2
+    }
+
+    /* WHY CHOOSE */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 40px
+    }
+
+    .why-card {
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px -20px rgba(0, 0, 0, .12)
+    }
+
+    .why-card .img {
+      aspect-ratio: 16/10;
+      overflow: hidden
+    }
+
+    .why-card .img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .why-card .body {
+      padding: 22px
+    }
+
+    .why-card .tag {
+      display: inline-block;
+      background: #f2f2f2;
+      color: #333;
+      font-size: 11px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 12px
+    }
+
+    .why-card h4 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      color: #000
+    }
+
+    .why-card p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #555
+    }
+
+    /* TESTIMONIALS */
+    .quotes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 40px
+    }
+
+    .quote {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: linear-gradient(180deg, #0f0f0f, #050505)
+    }
+
+    .quote .stars {
+      color: #ffffff;
+      letter-spacing: 3px;
+      margin-bottom: 14px;
+      font-size: 13px
+    }
+
+    .quote .qmark {
+      color: #ffffff;
+      font-size: 26px;
+      font-family: serif;
+      line-height: .5;
+      margin-bottom: 8px
+    }
+
+    .quote p {
+      color: #dddddd;
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin-bottom: 22px;
+      font-style: italic
+    }
+
+    .quote .who {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 99px;
+      background: #ffffff;
+      display: grid;
+      place-items: center;
+      color: #000;
+      font-weight: 700;
+      font-family: 'Bricolage Grotesque';
+      font-size: 14px
+    }
+
+    .who strong {
+      color: #fff;
+      font-size: 14px;
+      display: block
+    }
+
+    .who small {
+      display: block;
+      color: #bbbbbb;
+      font-size: 12px
+    }
+
+    /* BLOG */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 40px
+    }
+
+    .blog-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px -18px rgba(0, 0, 0, .15)
+    }
+
+    .blog-card .img {
+      aspect-ratio: 16/10;
+      overflow: hidden
+    }
+
+    .blog-card .img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .blog-card .body {
+      padding: 20px
+    }
+
+    .blog-card .tag {
+      display: inline-block;
+      background: #f2f2f2;
+      color: #333;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 12px
+    }
+
+    .blog-card h4 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #000;
+      line-height: 1.35
+    }
+
+    .blog-card .meta {
+      color: #888;
+      font-size: 12px;
+      display: flex;
+      gap: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #eee
+    }
+
+    /* FAQ */
+    .faq-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.4fr;
+      gap: 60px;
+      align-items: start
+    }
+
+    details.faq {
+      border: 1px solid #e5e5e5;
+      border-radius: 12px;
+      padding: 16px 20px;
+      background: #fff;
+      margin-bottom: 10px
+    }
+
+    details.faq[open] {
+      border-color: #000
+    }
+
+    details.faq summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #000;
+      font-weight: 600;
+      font-size: 14.5px;
+      gap: 12px
+    }
+
+    details.faq summary::-webkit-details-marker {
+      display: none
+    }
+
+    details.faq p {
+      margin-top: 12px;
+      color: #555;
+      font-size: 13.5px;
+      line-height: 1.6
+    }
+
+    details.faq summary::after {
+      content: "+";
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #f2f2f2;
+      color: #000;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      flex-shrink: 0
+    }
+
+    details.faq[open] summary::after {
+      content: "×";
+      background: #000;
+      color: #fff
+    }
+
+    /* CONTACT CARD */
+    .contact-card {
+      background: linear-gradient(180deg, #111, #050505);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+      margin-top: 28px
+    }
+
+    .contact-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .25
+    }
+
+    .contact-card>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .contact-card h4 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: #fff
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, .15);
+      font-size: 14px;
+      color: #eeeeee
+    }
+
+    .contact-row:last-child {
+      border-bottom: none
+    }
+
+    .contact-row .lbl {
+      color: #ffffff;
+      font-size: 12px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      min-width: 74px;
+      font-weight: 600
+    }
+
+    .contact-row .val {
+      font-family: 'Bricolage Grotesque';
+      font-weight: 600;
+      color: #fff
+    }
+
+    /* JOIN HANDS / CONTACT FORM */
+    .join {
+      background: #000;
+      color: #fff;
+      position: relative;
+      overflow: hidden
+    }
+
+    .join::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .25;
+      pointer-events: none
+    }
+
+    .join .container {
+      position: relative;
+      z-index: 1
+    }
+
+    .join-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 60px;
+      align-items: stretch
+    }
+
+    .join-left h2 {
+      font-size: clamp(36px, 4.4vw, 58px);
+      line-height: 1.05;
+      margin: 14px 0 20px;
+      color: #fff
+    }
+
+    .join-left .eyebrow-line {
+      display: inline-block;
+      font-size: 14px;
+      color: #fff;
+      font-weight: 600;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #ffffff;
+      letter-spacing: .02em
+    }
+
+    .join-left p.lead {
+      color: #dddddd;
+      font-size: 15.5px;
+      line-height: 1.7;
+      max-width: 520px;
+      margin-bottom: 32px
+    }
+
+    .join-contacts {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 34px
+    }
+
+    .join-contact {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #eeeeee;
+      font-size: 15px
+    }
+
+    .join-contact .ic {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 14px;
+      flex-shrink: 0
+    }
+
+    .join-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      background: #111;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      max-width: 520px
+    }
+
+    .join-stat {
+      padding: 22px;
+      background: #0a0a0a;
+      text-align: left
+    }
+
+    .join-stat h3 {
+      font-size: 34px;
+      color: #fff;
+      margin-bottom: 4px
+    }
+
+    .join-stat span {
+      color: #bbbbbb;
+      font-size: 13px
+    }
+
+    .join-right {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: url('./images/novastack-team2.jpg') center/cover;
+      min-height: 560px;
+      padding: 36px
+    }
+
+    .join-right::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, .55), rgba(0, 0, 0, .85))
+    }
+
+    .join-form {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 440px;
+      margin-left: auto
+    }
+
+    .join-form label {
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px
+    }
+
+    .join-form input,
+    .join-form textarea {
+      width: 100%;
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, .35);
+      border-radius: 999px;
+      padding: 14px 22px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color .2s
+    }
+
+    .join-form textarea {
+      border-radius: 20px;
+      resize: vertical;
+      min-height: 110px
+    }
+
+    .join-form input::placeholder,
+    .join-form textarea::placeholder {
+      color: #aaaaaa
+    }
+
+    .join-form input:focus,
+    .join-form textarea:focus {
+      border-color: #ffffff
+    }
+
+    .join-form button {
+      background: #fff;
+      color: #000;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-family: inherit;
+      font-size: 14px;
+      cursor: pointer;
+      align-self: flex-start;
+      transition: transform .2s
+    }
+
+    .join-form button:hover {
+      transform: translateY(-1px)
+    }
+
+    @media (max-width:960px) {
+      .join-wrap {
+        grid-template-columns: 1fr
+      }
+
+      .join-right {
+        min-height: auto
+      }
+
+      .join-form {
+        margin-left: 0
+      }
+    }
+
+    /* FOOTER */
+    footer {
+      background: #000000;
+      border-top: 0.5px solid var(--line);
+      padding: 40px 0 15px;
+      position: relative;
+      overflow: hidden
+    }
+
+    footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('./images/circuit-bg.png') center/cover;
+      opacity: .18
+    }
+
+    footer .container {
+      position: relative;
+      z-index: 1
+    }
+
+    .foot-top {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+      gap: 36px;
+      margin-bottom: 20px;
+      align-items: start
+    }
+
+    .foot-top h5 {
+      color: #fff;
+      font-family: 'Bricolage Grotesque';
+      font-size: 20px;
+      margin: 0 0 16px;
+      line-height: 1.2
+    }
+
+    .foot-brand {
+      display: flex;
+      align-items: center;
+      gap: 0px;
+      margin: 0 0 4px;
+      line-height: 1
+    }
+
+    .foot-brand img {
+      height: 40px;
+      width: auto
+    }
+
+    .cert-row {
+      display: flex;
+      align-items: center;
+      gap: 0px;
+      flex-wrap: wrap
+    }
+
+    .cert-row img {
+      height: 35px;
+      width: 50px;
+      opacity: .95;
+      filter: grayscale(1) brightness(1.1)
+    }
+
+    .foot-top ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .foot-top a {
+      color: #cccccc;
+      font-size: 13px
+    }
+
+    .foot-top a:hover {
+      color: #ffffff
+    }
+
+    .foot-social {
+      display: flex;
+      gap: 10px;
+      margin: 16px 0 20px
+    }
+
+    .foot-social a {
+      width: 40px;
+      height: 40px;
+      border-radius: 99px;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      font-size: 20px;
+      font-family: 'Bricolage Grotesque';
+      font-weight: 800
+    }
+
+    .foot-social a:hover {
+      background: #ffffff;
+      color: #000;
+      border-color: transparent
+    }
+
+    .foot-locs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      padding: 24px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 24px
+    }
+
+    .foot-loc {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: center;
+      align-items: center
+    }
+
+    .foot-loc .flag-ico {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 50%;
+      padding: 8px;
+      box-shadow: 0 6px 18px rgba(255, 255, 255, .1);
+      margin-bottom: 4px
+    }
+
+    .foot-loc strong {
+      color: #ffffff;
+      font-size: 14px;
+      letter-spacing: .2em;
+      text-transform: uppercase
+    }
+
+    .foot-loc span {
+      color: #cccccc;
+      font-size: 13px;
+      line-height: 1.5
+    }
+
+    .newsletter {
+      display: flex;
+      gap: 10px;
+      background: #0a0a0a;
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 6px;
+      max-width: 420px;
+      margin-top: 16px
+    }
+
+    .newsletter input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      padding: 10px 16px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 13px;
+      outline: none
+    }
+
+    .newsletter button {
+      border: none;
+      background: #ffffff;
+      color: #000;
+      padding: 10px 20px;
+      border-radius: 99px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 13px
+    }
+
+    .foot-bottom {
+      padding-top: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #888;
+      font-size: 14px;
+      flex-wrap: wrap;
+      gap: 5px
+    }
+
+    @media (max-width:960px) {
+      nav.primary {
+        display: none
+      }
+
+      .hire-wrap,
+      .offers-wrap,
+      .proc-wrap,
+      .faq-wrap {
+        grid-template-columns: 1fr
+      }
+
+      .offers-grid,
+      .eng-grid,
+      .ind-grid,
+      .why-grid,
+      .quotes,
+      .blog-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px
+      }
+
+      .foot-top,
+      .foot-locs {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .ind-panel {
+        grid-template-columns: 1fr
+      }
+
+      .hire-collage {
+        grid-template-columns: 1fr;
+        height: auto
+      }
+
+      .hire-collage>div:first-child {
+        grid-row: auto;
+        min-height: 220px
+      }
+
+      .hire-collage>div {
+        min-height: 160px
+      }
+    }
+
+    @media (max-width:640px) {
+
+      .offers-grid,
+      .eng-grid,
+      .ind-grid,
+      .why-grid,
+      .quotes,
+      .blog-grid,
+      .foot-top,
+      .foot-locs {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="Index.html"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree" /></a>
+      <nav class="primary">
+        <div class="nav-item"><a class="nav-link" href="#">Home</a></div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Company <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Who We Are</h4>
+                <ul>
+                  <li><a href="about-Us.html"><span class="dot"></span>About Us</a></li>
+                  <li><a href="#"><span class="dot"></span>Portfolio</a></li>
+                  <li><a href="Our_Methology.html"><span class="dot"></span>Our Methodology</a></li>
+                  <li><a href="#"><span class="dot"></span>Testimonial</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Partnerships</h4>
+                <ul>
+                  <li><a href="becomeAPartner.html"><span class="dot"></span>Become A Partner</a></li>
+                  <li><a href="#"><span class="dot"></span>Referral Network</a></li>
+                  <li><a href="#"><span class="dot"></span>Team Extension</a></li>
+                  <li><a href="#"><span class="dot"></span>Client Voices</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Working With Us</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Open Roles</a></li>
+                  <li><a href="#"><span class="dot"></span>Delivery Playbook</a></li>
+                  <li><a href="#"><span class="dot"></span>Case Studies</a></li>
+                  <li><a href="#"><span class="dot"></span>Talk to Us</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Building at scale</strong><span>See how we ship production-grade platforms in 90
+                    days.</span></div>
+                <a class="btn btn-primary" href="#">Read the story →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Services <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Web Platforms</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Laravel Builds</a></li>
+                  <li><a href="#"><span class="dot"></span>Django &amp; Python</a></li>
+                  <li><a href="#"><span class="dot"></span>Node.js Systems</a></li>
+                  <li><a href="#"><span class="dot"></span>Rails Craft</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Mobile Craft</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Native Android</a></li>
+                  <li><a href="#"><span class="dot"></span>iOS Studio</a></li>
+                  <li><a href="#"><span class="dot"></span>React Native</a></li>
+                  <li><a href="#"><span class="dot"></span>Flutter Motion</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Frontend &amp; Design</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Experience Design</a></li>
+                  <li><a href="#"><span class="dot"></span>Vue Interfaces</a></li>
+                  <li><a href="#"><span class="dot"></span>Angular Systems</a></li>
+                  <li><a href="#"><span class="dot"></span>React Foundations</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Ship 2× faster</strong><span>Full-stack squads plugged into your roadmap in a week.</span>
+                </div>
+                <a class="btn btn-primary" href="#">Explore squads →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Industries <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Commerce</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Retail &amp; Ecommerce</a></li>
+                  <li><a href="#"><span class="dot"></span>Marketplaces</a></li>
+                  <li><a href="#"><span class="dot"></span>Supply &amp; Logistics</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>People &amp; Places</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Learning Platforms</a></li>
+                  <li><a href="#"><span class="dot"></span>Real Estate Tech</a></li>
+                  <li><a href="#"><span class="dot"></span>Travel &amp; Hospitality</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Business Systems</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Healthcare Tech</a></li>
+                  <li><a href="#"><span class="dot"></span>HRIS Suites</a></li>
+                  <li><a href="#"><span class="dot"></span>Cybersecurity</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Industry playbooks</strong><span>Battle-tested blueprints for regulated verticals.</span>
+                </div>
+                <a class="btn btn-primary" href="#">Download →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Digital Marketing <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Search</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Organic SEO</a></li>
+                  <li><a href="#"><span class="dot"></span>Technical Audits</a></li>
+                  <li><a href="#"><span class="dot"></span>Content Ops</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Performance</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Paid Media (PPC)</a></li>
+                  <li><a href="#"><span class="dot"></span>Growth Analytics</a></li>
+                  <li><a href="#"><span class="dot"></span>Conversion Design</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Brand</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Social Presence</a></li>
+                  <li><a href="#"><span class="dot"></span>Creative Studio</a></li>
+                  <li><a href="#"><span class="dot"></span>Reputation</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Full-funnel growth</strong><span>From first click to loyal customer, engineered.</span>
+                </div>
+                <a class="btn btn-primary" href="#">Book audit →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <button class="nav-link" type="button">Hire Developer <i class="caret"></i></button>
+          <div class="mega">
+            <div class="mega-grid">
+              <div>
+                <h4>Backend</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>PHP Engineers</a></li>
+                  <li><a href="#"><span class="dot"></span>Laravel Experts</a></li>
+                  <li><a href="#"><span class="dot"></span>Java Architects</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Mobile</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>Android Devs</a></li>
+                  <li><a href="#"><span class="dot"></span>iOS Devs</a></li>
+                  <li><a href="#"><span class="dot"></span>Cross-platform</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Frontend &amp; Design</h4>
+                <ul>
+                  <li><a href="#"><span class="dot"></span>UI/UX Designers</a></li>
+                  <li><a href="#"><span class="dot"></span>Frontend Devs</a></li>
+                  <li><a href="#"><span class="dot"></span>Web App Engineers</a></li>
+                </ul>
+              </div>
+              <div class="promo">
+                <div><strong>Talent in 72h</strong><span>Vetted engineers integrated with your workflow.</span></div>
+                <a class="btn btn-primary" href="#">Hire now →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-link" href="#blog">Blog</a></div>
+      </nav>
+      <a class="btn btn-primary" href="Contact-Us.html">Contact Us</a>
+    </div>
+  </header>
+
+  <div id="header"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-center">
+      <span class="eyebrow">◆ Talentstree Software Studio</span>
+      <h1>Software Engineering &amp;<br />Digital Innovation.</h1>
+      <p class="sub">Talentstree partners with founders and enterprises to design, build and scale premium digital
+        products — from AI-native apps to industry-grade platforms.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="Contact-Us.html">Contact Us →</a>
+        <a class="btn btn-ghost" href="#offers">Explore Capabilities</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="clients">
+    <div class="container">
+      <p>Our Trusted Certifications &amp; Alliances</p>
+      <div class="logos">
+        <span>INFOSYS</span><span>NASSCOM</span><span>FICCI</span><span>PATA</span>
+        <span>ISO 9001</span><span>AWS PARTNER</span><span>GOOGLE CLOUD</span><span>MICROSOFT</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS -->
+  <section class="block beige" id="offers">
+    <div class="container">
+      <div class="offers-wrap">
+        <div>
+          <span class="eyebrow-sm">Explore Our Offerings</span>
+          <h2>Explore Our Offers For A Smooth Project Launch</h2>
+          <p style="margin-top:14px;max-width:440px">Talentstree specialises in web and mobile application development.
+            We craft scalable digital products that accelerate growth, reduce costs, and delight end users.</p>
+          <div class="stats-row">
+            <div class="stat-box">
+              <h3>1K+</h3><span>Happy Clients</span>
+            </div>
+            <div class="stat-box">
+              <h3>150+</h3><span>Team Members</span>
+            </div>
+            <div class="stat-box">
+              <h3>50+</h3><span>Awards Won</span>
+            </div>
+          </div>
+          <a class="btn" style="background:#0d0d0e;color:#fff;border-color:transparent" href="#">View All Services →</a>
+        </div>
+        <div class="offers-grid">
+          <div class="offer-card">
+            <div class="img" data-tag="Full-Stack"><img src="./images/novastack-offer1.png" alt="Full-stack developer"
+                loading="lazy" /></div>
+            <div class="body"><span class="tag">Web Development</span>
+              <h4>Full-Stack Developer</h4>
+              <p>End-to-end engineers building production-ready web apps.</p>
+            </div>
+          </div>
+          <div class="offer-card">
+            <div class="img" data-tag="AI / ML"><img src="./images/novastack-team.jpg" alt="AI ML specialist"
+                loading="lazy" /></div>
+            <div class="body"><span class="tag">Artificial Intelligence</span>
+              <h4>AI / ML Specialist</h4>
+              <p>Intelligent systems, LLM apps and ML pipelines.</p>
+            </div>
+          </div>
+          <div class="offer-card">
+            <div class="img" data-tag="Cloud &amp; DevOps"><img src="./images/novastack-team2.jpg" alt="Cloud architect"
+                loading="lazy" /></div>
+            <div class="body"><span class="tag">Cloud Architecture</span>
+              <h4>Cloud Architect</h4>
+              <p>Secure, scalable AWS, GCP &amp; Azure infrastructure.</p>
+            </div>
+          </div>
+          <div class="offer-card">
+            <div class="img" data-tag="Mobile"><img src="./images/novastack-offer2.png" alt="Mobile engineer"
+                loading="lazy" /></div>
+            <div class="body"><span class="tag">Mobile Apps</span>
+              <h4>Mobile Engineer</h4>
+              <p>Native &amp; cross-platform iOS and Android specialists.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIRE -->
+  <section class="block circuit-bg">
+    <div class="container">
+      <div class="hire-wrap">
+        <div>
+          <span class="eyebrow-sm">On-Demand Talent</span>
+          <h2>Hire a Software Developer Now!</h2>
+          <p style="margin-top:14px;color:#a8a49b">Access a curated pool of vetted engineers, architects, and digital
+            specialists ready to integrate into your workflow from day one. No lengthy hiring cycles, no overhead.</p>
+          <ul class="hire-list">
+            <li>Pre-screened developers across 25+ technology specializations</li>
+            <li>Flexible engagement: hourly, part-time, or full-time dedicated teams</li>
+            <li>Onboard in 48 hours with a structured knowledge-transfer process</li>
+            <li>Weekly reports, stand-ups, and transparent code reviews included</li>
+          </ul>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn-light" href="#contact">Hire a Developer →</a>
+            <a class="btn btn-ghost" href="#offers">View Services</a>
+          </div>
+        </div>
+        <div class="hire-collage">
+          <div><img src="./images/novastack-hero.jpg" alt="Coding at night" loading="lazy" /></div>
+          <div><img src="./images/novastack-offer1.png" alt="Laptop workspace" loading="lazy" /></div>
+          <div><img src="./images/novastack-team2.jpg" alt="Team collaboration" loading="lazy" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="block beige">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:40px">
+        <div>
+          <span class="eyebrow-sm">Domain Expertise</span>
+          <h2>Expertise In Multi-Industry For Different Business Domains</h2>
+        </div>
+        <p>We bring deep domain knowledge and technical excellence to every sector. Click any industry to explore our
+          capabilities.</p>
+      </div>
+      <div class="ind-grid" id="ind-grid">
+        <button class="ind-btn active" data-ind="health"><span><span class="ico">🏥</span> Healthcare &amp;
+            MedTech</span><span class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="ecom"><span><span class="ico">🛒</span> E-Commerce &amp; Retail</span><span
+            class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="edu"><span><span class="ico">📚</span> EdTech &amp; eLearning</span><span
+            class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="log"><span><span class="ico">🚚</span> Logistics &amp; Supply
+            Chain</span><span class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="real"><span><span class="ico">🏢</span> Real Estate &amp; PropTech</span><span
+            class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="game"><span><span class="ico">🎮</span> Gaming &amp; Entertainment</span><span
+            class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="cyber"><span><span class="ico">🛡️</span> Cybersecurity</span><span
+            class="arr">▾</span></button>
+        <button class="ind-btn" data-ind="travel"><span><span class="ico">✈️</span> Travel &amp; Hospitality</span><span
+            class="arr">▾</span></button>
+      </div>
+
+      <div class="ind-panel active" data-panel="health">
+        <div>
+          <div class="ico-lg">🏥</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>Healthcare &amp; MedTech</h4>
+          <p>We build HIPAA-compliant digital health platforms that improve patient outcomes and streamline clinical
+            workflows.</p>
+        </div>
+        <ul>
+          <li>EHR/EMR system development and integration</li>
+          <li>Telemedicine &amp; remote patient monitoring apps</li>
+          <li>HIPAA-compliant cloud infrastructure design</li>
+          <li>Medical device software &amp; IoT health platforms</li>
+          <li>AI-assisted diagnostics and imaging tools</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="ecom">
+        <div>
+          <div class="ico-lg">🛒</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>E-Commerce &amp; Retail</h4>
+          <p>Composable storefronts and headless commerce systems that scale from launch day to Black Friday.</p>
+        </div>
+        <ul>
+          <li>Headless commerce &amp; composable storefronts</li>
+          <li>Marketplace orchestration &amp; vendor onboarding</li>
+          <li>Inventory, order &amp; fulfillment platforms</li>
+          <li>Personalization engines with measurable AOV lift</li>
+          <li>Shopify, Magento &amp; custom stack expertise</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="edu">
+        <div>
+          <div class="ico-lg">📚</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>EdTech &amp; eLearning</h4>
+          <p>Modern learning platforms designed around outcomes, engagement and measurable progress.</p>
+        </div>
+        <ul>
+          <li>LMS &amp; adaptive learning platforms</li>
+          <li>Live-class infrastructure with WebRTC</li>
+          <li>AI tutors and content generation</li>
+          <li>Assessment engines &amp; proctoring</li>
+          <li>Mobile-first learning experiences</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="log">
+        <div>
+          <div class="ico-lg">🚚</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>Logistics &amp; Supply Chain</h4>
+          <p>Real-time visibility and orchestration systems for modern supply networks.</p>
+        </div>
+        <ul>
+          <li>Fleet &amp; last-mile delivery platforms</li>
+          <li>Warehouse management &amp; automation</li>
+          <li>Route optimization &amp; live tracking</li>
+          <li>Freight marketplace platforms</li>
+          <li>ERP integrations &amp; EDI pipelines</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="real">
+        <div>
+          <div class="ico-lg">🏢</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>Real Estate &amp; PropTech</h4>
+          <p>Immersive property discovery and transaction platforms for a modern market.</p>
+        </div>
+        <ul>
+          <li>Listings marketplaces with rich media</li>
+          <li>Virtual tours &amp; 3D floor plans</li>
+          <li>Property management systems</li>
+          <li>Mortgage &amp; escrow workflow tools</li>
+          <li>Smart-building IoT integrations</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="game">
+        <div>
+          <div class="ico-lg">🎮</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>Gaming &amp; Entertainment</h4>
+          <p>Backend, live-ops and companion experiences for studios that ship at scale.</p>
+        </div>
+        <ul>
+          <li>Live-ops &amp; multiplayer backends</li>
+          <li>Anti-cheat &amp; fraud systems</li>
+          <li>Streaming &amp; VOD platforms</li>
+          <li>Fan engagement &amp; community apps</li>
+          <li>In-game economy design</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="cyber">
+        <div>
+          <div class="ico-lg">🛡️</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>Cybersecurity</h4>
+          <p>Threat detection, zero-trust architectures and compliance-grade tooling built to last.</p>
+        </div>
+        <ul>
+          <li>SIEM &amp; SOAR platform engineering</li>
+          <li>Zero-trust access &amp; identity systems</li>
+          <li>Threat intelligence dashboards</li>
+          <li>Compliance automation (SOC 2, ISO 27001)</li>
+          <li>Secure DevOps &amp; SBOM pipelines</li>
+        </ul>
+      </div>
+      <div class="ind-panel" data-panel="travel">
+        <div>
+          <div class="ico-lg">✈️</div><span class="eyebrow-sm">Industry Expertise</span>
+          <h4>Travel &amp; Hospitality</h4>
+          <p>Booking, loyalty and guest-experience platforms trusted by global operators.</p>
+        </div>
+        <ul>
+          <li>OTA &amp; booking engines with GDS integration</li>
+          <li>Hotel PMS &amp; channel management</li>
+          <li>Loyalty &amp; personalization platforms</li>
+          <li>Concierge &amp; guest-messaging apps</li>
+          <li>Dynamic pricing &amp; revenue systems</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block beige" style="padding-top:0">
+    <div class="container">
+      <div class="proc-wrap">
+        <div class="proc-img"><img src="./images/novastack-developer.jpg" alt="Novastack developer" loading="lazy" />
+        </div>
+        <div>
+          <span class="eyebrow-sm">Our Hiring Process</span>
+          <h2>The Procedures We Use to Hire Developers</h2>
+          <p style="margin-top:14px">We follow a rigorous, transparent hiring framework to ensure you get engineers who
+            truly fit — technically, culturally, and strategically.</p>
+          <div class="proc-steps">
+            <div class="proc-step"><span class="num">01</span>
+              <div>
+                <h4>Define Your Requirements</h4>
+                <p>We work closely with you to understand your technical stack, team culture, and role scope — ensuring
+                  alignment from the very first conversation.</p>
+              </div>
+            </div>
+            <div class="proc-step"><span class="num">02</span>
+              <div>
+                <h4>Multi-Stage Candidate Screening</h4>
+                <p>Our talent team conducts technical interviews, coding assessments, and soft-skill evaluations before
+                  any candidates are presented to you.</p>
+              </div>
+            </div>
+            <div class="proc-step active"><span class="num">03</span>
+              <div>
+                <h4>Client Interviews &amp; Selection</h4>
+                <p>You meet shortlisted candidates directly, with full flexibility to run your own technical rounds or
+                  structured Q&amp;A sessions.</p>
+              </div>
+            </div>
+            <div class="proc-step"><span class="num">04</span>
+              <div>
+                <h4>Sign off and Begin Work</h4>
+                <p>We facilitate seamless onboarding with documentation, knowledge transfer, and a dedicated account
+                  manager for the entire engagement.</p>
+              </div>
+            </div>
+          </div>
+          <a class="btn" style="background:#0d0d0e;color:#fff;border-color:transparent;margin-top:22px"
+            href="#contact">Start Hiring Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENT -->
+  <section class="block circuit-bg">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow-sm" style="justify-content:center">Our Engagement Model</span>
+        <h2>Understanding and Adapting to Your Needs Through Our Engagement Model</h2>
+        <p>From fixed-scope projects to fully embedded teams — we adapt our delivery model to match your goals,
+          timeline, and budget with zero compromise.</p>
+      </div>
+      <div class="eng-grid">
+        <div class="eng-card">
+          <div class="eng-icon">◐</div>
+          <h4>Fixed-Price Projects</h4>
+          <p>Ideal for well-defined deliverables. Predictable budget, set milestones, and a committed delivery date with
+            no scope creep.</p>
+        </div>
+        <div class="eng-card">
+          <div class="eng-icon">◈</div>
+          <h4>Time &amp; Materials</h4>
+          <p>Perfect for evolving requirements. Pay only for what's built — with full transparency into hours logged and
+            progress made every sprint.</p>
+        </div>
+        <div class="eng-card">
+          <div class="eng-icon">◆</div>
+          <h4>Dedicated Team</h4>
+          <p>Scale your team on demand. Our engineers embed into your workflow, tools, and culture — working as a true
+            extension of your organization.</p>
+        </div>
+        <div class="eng-card">
+          <div class="eng-icon">◇</div>
+          <h4>Staff Augmentation</h4>
+          <p>Add specialized expertise to your existing team instantly. Plug skill gaps without the overhead or risk of
+            a full-time hire.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="block beige">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:20px">
+        <div>
+          <span class="eyebrow-sm">Technology Stack</span>
+          <h2>Using Such a Robust Tech Stack is our Biggest Advantage</h2>
+          <p style="margin-top:14px">We work with the most proven, battle-tested technologies — and continuously invest
+            in emerging tools to keep your products at the industry's cutting edge.</p>
+        </div>
+        <div style="text-align:right"><a class="btn" style="background:#fff;color:#0d0d0e;border:1px solid #eae4d4"
+            href="#contact">Discuss Your Stack →</a></div>
+      </div>
+
+      <div class="stack-tabs" id="stack-tabs">
+        <button class="stack-tab active" data-cat="all">All</button>
+        <button class="stack-tab" data-cat="frontend">Frontend</button>
+        <button class="stack-tab" data-cat="backend">Backend</button>
+        <button class="stack-tab" data-cat="mobile">Mobile</button>
+        <button class="stack-tab" data-cat="cloud">Cloud &amp; DevOps</button>
+        <button class="stack-tab" data-cat="ai">Data &amp; AI</button>
+        <button class="stack-tab" data-cat="cms">CMS &amp; Commerce</button>
+      </div>
+      <div class="stack-chips" id="stack-chips">
+        <span class="stack-chip show" data-cat="frontend">React.js</span>
+        <span class="stack-chip show" data-cat="frontend">Next.js</span>
+        <span class="stack-chip show" data-cat="frontend">Vue.js</span>
+        <span class="stack-chip show" data-cat="frontend">Angular</span>
+        <span class="stack-chip show" data-cat="frontend">TypeScript</span>
+        <span class="stack-chip show" data-cat="frontend">Tailwind CSS</span>
+        <span class="stack-chip show" data-cat="frontend">Svelte</span>
+        <span class="stack-chip show" data-cat="backend">Node.js</span>
+        <span class="stack-chip show" data-cat="backend">Python / Django</span>
+        <span class="stack-chip show" data-cat="backend">Go</span>
+        <span class="stack-chip show" data-cat="backend">Java / Spring Boot</span>
+        <span class="stack-chip show" data-cat="backend">PHP / Laravel</span>
+        <span class="stack-chip show" data-cat="backend">GraphQL</span>
+        <span class="stack-chip show" data-cat="backend">REST APIs</span>
+        <span class="stack-chip show" data-cat="mobile">React Native</span>
+        <span class="stack-chip show" data-cat="mobile">Flutter</span>
+        <span class="stack-chip show" data-cat="mobile">Swift / iOS</span>
+        <span class="stack-chip show" data-cat="mobile">Kotlin / Android</span>
+        <span class="stack-chip show" data-cat="cloud">AWS</span>
+        <span class="stack-chip show" data-cat="cloud">Google Cloud</span>
+        <span class="stack-chip show" data-cat="cloud">Microsoft Azure</span>
+        <span class="stack-chip show" data-cat="cloud">Docker / Kubernetes</span>
+        <span class="stack-chip show" data-cat="cloud">CI/CD Pipelines</span>
+        <span class="stack-chip show" data-cat="cloud">Terraform</span>
+        <span class="stack-chip show" data-cat="ai">TensorFlow</span>
+        <span class="stack-chip show" data-cat="ai">PyTorch</span>
+        <span class="stack-chip show" data-cat="ai">OpenAI / LLMs</span>
+        <span class="stack-chip show" data-cat="ai">PostgreSQL</span>
+        <span class="stack-chip show" data-cat="ai">MongoDB</span>
+        <span class="stack-chip show" data-cat="ai">Redis</span>
+        <span class="stack-chip show" data-cat="cms">WordPress</span>
+        <span class="stack-chip show" data-cat="cms">Shopify</span>
+        <span class="stack-chip show" data-cat="cms">Strapi</span>
+        <span class="stack-chip show" data-cat="cms">Contentful</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="block beige" style="padding-top:0">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end">
+        <div>
+          <span class="eyebrow-sm">Why Choose Talentstree</span>
+          <h2>Don't Be Good Enough, Be Better</h2>
+          <p style="margin-top:14px">We don't just write code — we architect outcomes. Every engagement is driven by
+            accountability, transparency, and a relentless focus on measurable results.</p>
+        </div>
+        <div style="text-align:right"><a class="btn" style="background:#fff;color:#0d0d0e;border:1px solid #eae4d4"
+            href="#">See All Capabilities →</a></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="img"><img src="./images/novastack-offer1.png" alt="Dashboard" loading="lazy" /></div>
+          <div class="body"><span class="tag">Customer Satisfaction</span>
+            <h4>4.9-Star Rated Across 1,000+ Delivered Projects</h4>
+            <p>Our clients consistently report above-expectation results, on-time delivery, and communication standards
+              that put most agencies to shame.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="img"><img src="./images/novastack-team2.jpg" alt="Team" loading="lazy" /></div>
+          <div class="body"><span class="tag">Experienced Team</span>
+            <h4>Senior Engineers With Deep Industry Expertise</h4>
+            <p>Our teams hold a higher standard — peer reviews, automated testing, and continuous learning are
+              non-negotiable defaults on every project we deliver.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="img"><img src="./images/novastack-offer2.png" alt="Right tech" loading="lazy" /></div>
+          <div class="body"><span class="tag">Right Technology</span>
+            <h4>Best-Fit Technology Chosen For Your Unique Goals</h4>
+            <p>We don't push trendy stacks — we select the right tools based on your scale, performance requirements,
+              team strengths, and long-term roadmap.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="block circuit-bg">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow-sm" style="justify-content:center">Client Reviews</span>
+        <h2>Hear What Our Clients Say About Us!</h2>
+        <p>We measure success by the outcomes we create for our partners — here's what they have to say about working
+          with Novastack.</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <div class="qmark">“</div>
+          <p>Novastack transformed our legacy billing system into a modern, cloud-native platform. Their engineers were
+            communicative, technically sharp, and delivered ahead of schedule. Absolutely outstanding.</p>
+          <div class="who">
+            <div class="avatar">RK</div>
+            <div><strong>Rohit Kapoor</strong><small>CTO, FinScale Inc.</small></div>
+          </div>
+        </div>
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <div class="qmark">“</div>
+          <p>We hired three dedicated developers through Novastack and the experience was completely seamless. The
+            quality of candidates was exceptional and onboarding took less than two working days.</p>
+          <div class="who">
+            <div class="avatar">SB</div>
+            <div><strong>Sarah Brennan</strong><small>Head of Product, LaunchPad SaaS</small></div>
+          </div>
+        </div>
+        <div class="quote">
+          <div class="stars">★★★★★</div>
+          <div class="qmark">“</div>
+          <p>Their digital marketing team helped us grow organic traffic by 340% in six months. The reporting was
+            transparent and the strategy was clearly grounded in data — not empty promises.</p>
+          <div class="who">
+            <div class="avatar">AM</div>
+            <div><strong>Aisha Mohammed</strong><small>Marketing Director, Orbis Retail</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="block beige" id="blog">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end">
+        <div>
+          <span class="eyebrow-sm">From Our Blog</span>
+          <h2>Discover the Latest Technology Trends in the IT Industry</h2>
+          <p style="margin-top:14px">Curated thinking on software engineering, digital strategy, and the trends
+            reshaping how businesses build and grow.</p>
+        </div>
+        <div style="text-align:right"><a class="btn" style="background:#fff;color:#0d0d0e;border:1px solid #eae4d4"
+            href="#">View All Articles →</a></div>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="img"><img src="./images/Blog.png" alt="AI ML" loading="lazy" /></div>
+          <div class="body"><span class="tag">AI &amp; Machine Learning</span>
+            <h4>How LLMs Are Reshaping the Software Development Lifecycle in 2025</h4>
+            <div class="meta"><span>📅 Jun 18, 2025</span><span>⏱ 6 min read</span></div>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="img"><img src="./images/Blog AIMl.png" alt="Cloud" loading="lazy" /></div>
+          <div class="body"><span class="tag">Cloud Architecture</span>
+            <h4>Multi-Cloud Strategy: When It's Worth It and When It's Overkill</h4>
+            <div class="meta"><span>📅 Jun 10, 2025</span><span>⏱ 8 min read</span></div>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="img"><img src="./images/novastack-offer2.png" alt="Marketing" loading="lazy" /></div>
+          <div class="body"><span class="tag">Digital Marketing</span>
+            <h4>Why First-Party Data Is Your Most Valuable Asset in the Post-Cookie Era</h4>
+            <div class="meta"><span>📅 Jun 3, 2025</span><span>⏱ 5 min read</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + CONTACT -->
+  <section class="block beige" style="padding-top:0" id="contact">
+    <div class="container">
+      <div class="faq-wrap">
+        <div>
+          <span class="eyebrow-sm">Common Questions</span>
+          <h2>Frequently Asked Questions</h2>
+          <p style="margin-top:14px">Everything you need to know before starting with Novastack.<br />Can't find your
+            answer? <a href="#" style="color:#1a1815;text-decoration:underline">Reach out to us.</a></p>
+          <a class="btn" style="background:#0d0d0e;color:#fff;border-color:transparent;margin-top:20px" href="#">Ask Us
+            Anything →</a>
+        </div>
+        <div>
+          <details class="faq" open>
+            <summary>What are the different types of software development we work on?<span></span></summary>
+            <p>We cover web applications, mobile apps (iOS &amp; Android), cloud-native systems, SaaS platforms, ERP/CRM
+              systems, API integrations, and AI-powered products. We support both greenfield projects and legacy
+              modernization.</p>
+          </details>
+          <details class="faq">
+            <summary>What is Offshore Custom Software Development Services?</summary>
+            <p>Offshore custom software development means partnering with a distributed engineering team that builds
+              tailored software for your business at a lower cost — without compromising on quality or timeline.</p>
+          </details>
+          <details class="faq">
+            <summary>How does Novastack help in Custom Software Development?</summary>
+            <p>We provide senior engineers, product designers, and dedicated project managers who plug directly into
+              your workflow. From discovery to launch, we manage delivery end-to-end.</p>
+          </details>
+          <details class="faq">
+            <summary>Do you offer digital marketing and SEO services?</summary>
+            <p>Yes. Our in-house growth team runs SEO audits, paid media, conversion design, and content ops as a
+              complement to product engagement — or as a standalone service.</p>
+          </details>
+          <details class="faq">
+            <summary>How do you protect our data and IP?</summary>
+            <p>NDAs are standard. We enforce SOC 2-aligned practices, isolated environments per client, and all IP is
+              assigned to you as work-for-hire from day one.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN HANDS / READY TO BEGIN -->
+  <section class="block join" id="ready">
+    <div class="container">
+      <div class="join-wrap">
+        <div class="join-left">
+          <span class="eyebrow-line">Let's Join Hands</span>
+          <h2>Ready to Begin?</h2>
+          <p class="lead">Do you require more details regarding the partnership? Get in touch with us to discuss a free
+            consultation and possible collaboration.</p>
+          <div class="join-contacts">
+            <div class="join-contact"><span class="ic">S</span><span><strong style="color:#fff">live:</strong>
+                namit_123</span></div>
+            <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">IND —</strong> +91
+                98765 43210</span></div>
+            <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">USA —</strong> +1 723
+                456 787</span></div>
+            <div class="join-contact"><span class="ic">📞</span><span><strong style="color:#fff">UK —</strong> +44 20
+                8144 4732</span></div>
+          </div>
+          <div class="join-stats">
+            <div class="join-stat">
+              <h3>1K</h3><span>Projects</span>
+            </div>
+            <div class="join-stat">
+              <h3>150+</h3><span>Clients</span>
+            </div>
+            <div class="join-stat">
+              <h3>50+</h3><span>Top Brands</span>
+            </div>
+          </div>
+        </div>
+        <div class="join-right">
+          <form class="join-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Sent ✓'">
+            <div>
+              <label>Your Name</label>
+              <input type="text" placeholder="Name" required />
+            </div>
+            <div>
+              <label>Email</label>
+              <input type="email" placeholder="E-mail Address" required />
+            </div>
+            <div>
+              <label>Phone Number</label>
+              <input type="tel" placeholder="Contact Number" />
+            </div>
+            <div>
+              <label>How can we help?</label>
+              <textarea placeholder="Message"></textarea>
+            </div>
+            <button type="submit">Get Connect</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <div id="contact"></div> -->
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="foot-top">
+        <div>
+          <div class="foot-brand"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree" /></div>
+          <p style="color:#cccccc;font-size:14px;line-height:1.6;max-width:280px">A modern software studio building
+            elite digital products for teams that refuse to settle.</p>
+          <div class="foot-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">X</a>
+          </div>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">✉ info@talentstree.com</p>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">✉ hr@talentstree.com</p>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">✉ sales@talentstree.com</p>
+          <p style="color:#ffffff;font-size:14px;margin-top:4px">🌐 www.talentstree.com</p>
+        </div>
+        <div>
+          <h5>Industries</h5>
+          <ul>
+            <li><a href="#">Real Estate Solutions</a></li>
+            <li><a href="#">Social Media Solutions</a></li>
+            <li><a href="#">Travel &amp; Tour</a></li>
+            <li><a href="#">Hotel And Hospitality</a></li>
+            <li><a href="#">Supply Chain Management</a></li>
+            <li><a href="#">Healthcare Solutions</a></li>
+            <li><a href="#">HRIS Solutions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Hire Developer</h5>
+          <ul>
+            <li><a href="#">Hire UI/UX Designers</a></li>
+            <li><a href="#">Hire Frontend Developers</a></li>
+            <li><a href="#">Hire Java Developers</a></li>
+            <li><a href="#">Hire Android Developers</a></li>
+            <li><a href="#">Hire iOS Developers</a></li>
+            <li><a href="#">Hire Web App Developers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#">Frontend Development</a></li>
+            <li><a href="#">PHP Development</a></li>
+            <li><a href="#">Node JS Development</a></li>
+            <li><a href="#">WordPress Development</a></li>
+            <li><a href="#">Android Development</a></li>
+            <li><a href="#">React Native Development</a></li>
+            <li><a href="#">UI/UX Development</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Company</h5>
+          <ul>
+            <li><a href="About-Us.html">About Us</a></li>
+            <li><a href="Affiliate-Program.html">Affiliate Program</a></li>
+            <li><a href="Staff Augmentation.html">Staff Augmentation</a></li>
+            <li><a href="Career.html">Careers</a></li>
+            <li><a href="Testimonials.html">Testimonial</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="Our_Methology.html">Our Methodology</a></li>
+            <li><a href="Contact-Us.html">Contact Us</a></li>
+            <li><a href="Privacy-Policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-bottom:24px">
+        <h5 style="color:#fff;font-family:'Bricolage Grotesque';font-size:16px;margin-bottom:6px">Subscribe To Our
+          Newsletter</h5>
+        <p style="color:#a8a49b;font-size:13px">Get product engineering insights delivered monthly.</p>
+        <form class="newsletter"
+          onsubmit="event.preventDefault();this.querySelector('button').textContent='Subscribed ✓'">
+          <input type="email" placeholder="Enter your email ID" required />
+          <button type="submit">Subscribe →</button>
+        </form>
+      </div>
+
+      <div class="foot-locs" style="grid-template-columns:repeat(4,1fr)">
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-india.png"
+            alt="India" /><strong>India</strong><span>1st floor - 50th Lord Adinath Colony, Indore,<br />Madhya Pradesh
+            453555<br />📞 +91 98765 43210</span></div>
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-london.png"
+            alt="London" /><strong>London</strong><span>59 Hamilton Road,<br />Feltham, TW13 4PR, UK<br />📞 +44 20 8144
+            4732</span></div>
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-usa.png"
+            alt="America" /><strong>America</strong><span>228 Park Ave S,<br />New York, NY 10003<br />📞 +1 723 456
+            787</span></div>
+        <div class="foot-loc"><img class="flag-ico" src="./src/assets/flag-italy.png"
+            alt="Italy" /><strong>Italy</strong><span>Via del Corso 112,<br />00186 Roma RM, Italy<br />📞 +39 06 8412
+            3390</span></div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© 2026 Talentstree Software. All rights reserved.</span>
+        <div class="cert-row" aria-label="Certifications and partners">
+          <img src="./src/assets/cert-iso.png" alt="ISO 9001 Certified" />
+          <img src="./src/assets/cert-aws.png" alt="AWS Partner Network" />
+                 <img src="./src/assets/cert-microsoft.png" alt="Microsoft Certified" />
+                 <img src="./src/assets/cert-clutch.png" alt="Clutch" />
+                 <img src="./src/assets/cert-goodfirms.png" alt="GoodFirms" />
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- <div id="footer"></div> -->
+
+  <script>
+
+    async function load(id, file) {
+      const response = await fetch(file);
+      document.getElementById(id).innerHTML = await response.text();
+    }
+
+    load("header", "Header.html");
+    load("contact", "Contact-Us.html");
+    load("footer", "Footer.html");
+
+
+    // Industries toggle
+    const indButtons = document.querySelectorAll('.ind-btn');
+    const indPanels = document.querySelectorAll('.ind-panel');
+    indButtons.forEach(btn => btn.addEventListener('click', () => {
+      indButtons.forEach(b => b.classList.remove('active'));
+      indPanels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      const target = btn.getAttribute('data-ind');
+      const panel = document.querySelector('.ind-panel[data-panel="' + target + '"]');
+      if (panel) panel.classList.add('active');
+    }));
+
+    // Tech stack tabs
+    const stackTabs = document.querySelectorAll('.stack-tab');
+    const stackChips = document.querySelectorAll('.stack-chip');
+    stackTabs.forEach(tab => tab.addEventListener('click', () => {
+      stackTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const cat = tab.getAttribute('data-cat');
+      stackChips.forEach(chip => {
+        if (cat === 'all' || chip.getAttribute('data-cat') === cat) {
+          chip.classList.add('show');
+        } else {
+          chip.classList.remove('show');
+        }
+      });
+    }));
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us — Rightbyte Technologies</title>
+<meta name="description" content="Meet the expert team at Rightbyte Technologies — a full-cycle software and app development company." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#000000;              /* pure black */
+    --bg-2:#0a0a0a;
+    --panel:#141414;
+    --panel-2:#1c1c1c;
+    --line:#2a2a2a;
+    --muted:#9a9a9a;           /* neutral grey */
+    --text:#ffffff;
+    --white:#ffffff;
+    --beige:#ffffff;
+    --beige-2:#e6e6e6;
+    --beige-soft:#ffffff;
+    --glow:radial-gradient(1200px 500px at 50% -10%, rgba(255,255,255,.12), transparent 60%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--text);font-family:'Manrope',sans-serif;-webkit-font-smoothing:antialiased;scroll-behavior:smooth;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  h1,h2,h3,h4{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em;color:var(--white);font-weight:700}
+  .beige h1,.beige h2,.beige h3,.beige h4{color:#000}
+  .container{max-width:1400px;margin:0 auto;padding:0 4px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--line);transition:all .25s ease;cursor:pointer;font-family:inherit}
+  .btn-primary{background:#ffffff;color:#000000;border-color:transparent;box-shadow:0 10px 30px -10px rgba(255,255,255,.35)}
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 18px 40px -12px rgba(255,255,255,.5)}
+  .btn-ghost{background:transparent;color:var(--white)}
+  .btn-ghost:hover{background:var(--panel-2)}
+  .btn-light{background:#fff;color:#000;border-color:transparent}
+  .btn-light:hover{background:#e6e6e6}
+
+  /* CIRCUIT TEXTURE */
+  .circuit-bg{position:relative;background:#000;overflow:hidden}
+  .circuit-bg::before{content:"";position:absolute;inset:0;background:url('./images/circuit-bg.png') center/cover;opacity:.32;pointer-events:none}
+  .circuit-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(800px 400px at 20% 20%, rgba(255,255,255,.06), transparent 60%),radial-gradient(700px 400px at 80% 80%, rgba(255,255,255,.04), transparent 60%);pointer-events:none}
+  .circuit-bg > *{position:relative;z-index:1}
+
+   /* NAV */
+    header.nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: #000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      transition: background 0.3s ease;
+    }
+
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque';font-weight:1000;font-size:50px;color:#fff;letter-spacing:.02em}
+  .logo img{height:85px;width:200px;object-fit:contain}
+  nav.primary{display:flex;gap:2px;align-items:center}
+  .nav-item{position:static}
+  .nav-link{padding:10px 14px;border-radius:8px;font-size:14px;font-weight:500;color:#ffffff;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:inherit;background:none;border:none}
+  .nav-link:hover{color:#fff;background:var(--panel-2)}
+  .caret{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;opacity:.7}
+
+
+/* Navigation */
+nav.primary{
+    display:flex;
+    align-items:center;
+    gap:28px;
+    margin-left:0;
+}
+
+  .nav-item{position:static}
+  .nav-link{padding:10px 14px;border-radius:8px;font-size:15px;font-weight:500;color:#ffffff;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-family:inherit;background:none;border:none}
+  .nav-link:hover{color:#fff;background:var(--panel-2)}
+  .caret{width:9px;height:9px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-3px;opacity:.7}
+
+  /* MEGA MENU — full screen width, white background */
+  .mega{
+    position:fixed; top:72px; left:0; right:0; width:100vw;
+    background:#ffffff;
+    border-top:1px solid #e5e5e5; border-bottom:1px solid #e5e5e5;
+    padding:36px 0;
+    box-shadow:0 40px 80px -20px rgba(0,0,0,.4);
+    border-radius: 0 0 60px 60px;
+    opacity:0; visibility:hidden; transform:translateY(6px);
+    transition:opacity .2s ease, transform .2s ease, visibility .2s;
+    pointer-events:none;
+  }
+
+  .nav-item:hover > .mega, .nav-item:focus-within > .mega{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+  .mega-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:1240px;margin:0 auto;padding:0 24px}
+  @media (max-width:1240px){ .mega-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:720px){ .mega{padding:20px 0} .mega-grid{grid-template-columns:1fr;gap:18px;padding:0 16px} .mega .promo{min-height:160px} }
+  .mega h4{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#000;margin-bottom:14px;font-weight:1200;font-family:'Manrope'}
+  .mega ul{list-style:none;display:flex;flex-direction:column;gap:2px}
+  .mega li a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;font-size:14px;color:#000;font-weight:800}
+  .mega li a:hover{background:#f2f2f2;color:#000}
+  .mega .dot{width:6px;height:6px;border-radius:99px;background:#000;opacity:.5}
+  .mega .promo{grid-column:span 1;background-image:url('./images/circuit-bg.png');background-size:cover;background-position:center;border:1px solid #111;border-radius:16px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;min-height:200px;position:relative;overflow:hidden;background-color:#000}
+  .mega .promo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.4),rgba(0,0,0,.9))}
+  .mega .promo > *{position:relative;z-index:1}
+  .mega .promo strong{color:#fff;font-family:'Bricolage Grotesque';font-size:18px;display:block;margin-bottom:6px}
+  .mega .promo span{color:#e6e6e6;font-size:13px}
+
+  /* Hero */
+  .hero { position: relative; padding: 80px 0 100px; overflow: hidden; background: #fff; }
+  .hero::before{content:"";position:absolute;inset:0;background:url('./images/About-Us Hero.png') center/cover; background-size:cover;  z-index:0; pointer-events:none}
+  
+  .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px; align-items: center; }
+  .badge { display: inline-block; background: #0a0a0a; color: #fff; padding: 10px 26px; border-radius: 40px; font-weight: 600; font-size: 14px; margin-bottom: 30px; }
+  .hero h1 { font-size: 56px; font-weight: 800; line-height: 1.1; margin-bottom: 26px; color: #0a0a0a; }
+  .hero p { font-size: 16px; color: #555; max-width: 560px; margin-bottom: 40px; }
+  .btn-dark { display: inline-block; background: #0a0a0a; color: #fff; padding: 16px 36px; border-radius: 40px; font-weight: 600; transition: transform .2s; }
+  .btn-dark:hover { transform: translateY(-2px); }
+  .hero-image { display: flex; justify-content: center; align-items: center; }
+  .rbt-visual { font-size: 200px; font-weight: 900; letter-spacing: -8px; background: linear-gradient(135deg, #333 0%, #888 50%, #333 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; position: relative; }
+
+  /* Stats section */
+  .stats-section { background: linear-gradient(rgba(5,5,10,.82), rgba(5,5,10,.88)), url('./images/circuit-bg.png') center/cover no-repeat; color: #fff; padding: 100px 0; position: relative; overflow: hidden; }
+  .stats-section::before { content: ''; position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 50%, rgba(255,180,50,.18), transparent 50%), radial-gradient(circle at 80% 30%, rgba(255,150,20,.12), transparent 55%); pointer-events: none; }
+  .mission-left { background: linear-gradient(rgba(5,5,10,.85), rgba(5,5,10,.92)), url('./images/circuit-bg.png') center/cover no-repeat !important; }
+  footer { background: linear-gradient(rgba(5,5,10,.9), rgba(5,5,10,.95)), url('./images/circuit-bg.png') center/cover no-repeat !important; }
+  .cta-banner { background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)), url('./images/circuit-bg.png') center/cover no-repeat !important; }
+  .stats-grid { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 40px; align-items: center; position: relative; }
+  .stat-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; grid-column: 1 / span 2; }
+  .stat-card { border: 2px dashed rgba(255,255,255,.4); padding: 30px 36px; border-radius: 8px; }
+  .stat-card .num { font-size: 42px; font-weight: 800; margin-bottom: 6px; }
+  .stat-card .label { font-size: 15px; opacity: .85; }
+  .stats-text h2 { font-size: 48px; font-weight: 800; margin-bottom: 20px; }
+  .stats-text p { font-size: 15px; opacity: .9; line-height: 1.7; }
+
+  /* Trust logos */
+  .trust { padding: 80px 0; text-align: center; }
+  .trust h2 { font-size: 36px; font-weight: 800; margin-bottom: 50px; }
+  .logos { display: flex; justify-content: center; align-items: center; gap: 30px; flex-wrap: wrap; }
+  .logo-pill { padding: 22px 40px; border-radius: 12px; font-weight: 700; color: #fff; min-width: 180px; text-align: center; font-size: 20px; }
+  .logo-pill.c1 { background: #4fb3d9; }
+  .logo-pill.c2 { background: #7b6da8; }
+  .logo-pill.c3 { background: #1a4a8a; }
+  .logo-pill.c4 { background: #0e3559; }
+
+  /* Values */
+  .values { padding: 100px 0; }
+  .values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .values-text h2 { font-size: 40px; font-weight: 800; line-height: 1.2; margin-bottom: 24px; }
+  .values-text p { color: #555; margin-bottom: 18px; font-size: 15px; }
+  .values-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .value-card { background: #fff; box-shadow: 0 4px 24px rgba(0,0,0,.08); border-radius: 14px; padding: 30px 20px; text-align: center; transition: transform .3s; }
+  .value-card:hover { transform: translateY(-6px); }
+  .value-icon { width: 42px; height: 42px; margin: 0 auto 16px; }
+  .value-card h4 { font-size: 16px; font-weight: 600; }
+
+  /* Reinventing */
+  .reinvent { padding: 60px 0 100px; }
+  .reinvent h2 { font-size: 38px; font-weight: 800; margin-bottom: 24px; }
+  .reinvent p { color: #555; margin-bottom: 18px; max-width: 100%; }
+
+  /* Principles tabs */
+  .principles { padding: 80px 0; text-align: center; }
+  .tabs { display: flex; justify-content: space-between; border-bottom: 1px solid #ddd; margin: 50px 0 60px; }
+  .tab { padding: 18px 30px; font-weight: 600; cursor: pointer; transition: all .2s; border-bottom: 3px solid transparent; }
+  .tab.active { background: #0a0a0a; color: #fff; border-bottom-color: #0a0a0a; }
+  .tab-content h3 { font-size: 32px; font-weight: 800; margin-bottom: 20px; }
+  .tab-content p { color: #555; max-width: 900px; margin: 0 auto; }
+
+  /* CTA banner */
+  .cta-banner { position: relative; padding: 90px 20px; text-align: center; color: #fff; background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)), #222; margin: 40px 0; border-radius: 8px; }
+  .cta-banner h2 { font-size: 40px; font-weight: 800; margin-bottom: 30px; }
+  .btn-light { display: inline-block; background: #fff; color: #0a0a0a; padding: 16px 40px; border-radius: 40px; font-weight: 600; }
+
+  /* Mission split */
+  .mission { display: grid; grid-template-columns: 1fr 1fr; min-height: 600px; }
+  .mission-left { background: #0a0a0a; color: #fff; padding: 80px 60px; }
+  .mission-left h3 { font-size: 32px; font-weight: 800; margin-bottom: 40px; }
+  .perk { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; font-size: 18px; }
+  .perk-icon { width: 28px; height: 28px; color: #e63946; }
+  .mission-right { padding: 80px 60px; }
+  .mvv-badge { display: inline-block; background: #0a0a0a; color: #fff; padding: 8px 20px; border-radius: 30px; font-size: 13px; font-weight: 600; margin-bottom: 20px; }
+  .mission-right h2 { font-size: 38px; font-weight: 800; line-height: 1.2; margin-bottom: 40px; }
+  .mvv-block { margin-bottom: 30px; }
+  .mvv-block .mvv-head { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+  .mvv-block p, .mvv-block li { color: #555; font-size: 15px; }
+  .mvv-block ul { padding-left: 20px; margin-top: 8px; }
+  .mvv-block ul li { margin-bottom: 6px; }
+
+  /* Why us */
+  .why-us { padding: 100px 0; text-align: center; }
+  .why-us .subtitle { font-size: 28px; font-weight: 800; max-width: 900px; margin: 0 auto 50px; line-height: 1.3; }
+  .why-us h2 { font-size: 40px; font-weight: 800; margin-bottom: 50px; }
+  .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .why-card { background: #fff; box-shadow: 0 4px 24px rgba(0,0,0,.08); padding: 40px 24px; border-radius: 14px; transition: transform .3s; }
+  .why-card:hover { transform: translateY(-6px); }
+  .why-card .why-icon { font-size: 40px; margin-bottom: 20px; color: #0a0a0a; }
+  .why-card h4 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+  .why-card p { color: #555; font-size: 14px; margin-bottom: 14px; }
+  .read-more { color: #e63946; font-weight: 600; font-size: 14px; }
+
+  /* Infrastructure */
+  .infra { padding: 80px 0; text-align: center; }
+  .infra h2 { font-size: 38px; font-weight: 800; margin: 20px 0; }
+  .infra .lead { color: #555; max-width: 1000px; margin: 0 auto 50px; }
+  .infra-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .infra-img { aspect-ratio: 4/5; border-radius: 12px; background-size: cover; background-position: center; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+
+  /* Life at Rightbyte */
+  .life { padding: 80px 0; text-align: center; }
+  .life h2 { font-size: 32px; font-weight: 800; max-width: 1000px; margin: 30px auto 50px; line-height: 1.3; }
+  .life-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+  .life-img { aspect-ratio: 3/4; border-radius: 14px; background-size: cover; background-position: center; box-shadow: 0 8px 20px rgba(0,0,0,.1); }
+  .life-img.tall { grid-row: span 2; aspect-ratio: 3/8; }
+
+  /* Global offices — WE ARE HERE */
+  .global { padding: 100px 0 60px; text-align: center; background: #fff; }
+  .global h2 { font-size: 38px; font-weight: 800; max-width: 1100px; margin: 20px auto 30px; line-height: 1.3; }
+  .global .lead { color: #555; max-width: 1100px; margin: 0 auto 50px; }
+  .globe-wrap { position: relative; max-width: 1100px; margin: 0 auto; padding: 40px 0 120px; overflow: hidden; }
+  .globe-wrap .rbt-ghost { font-size: 220px; font-weight: 900; letter-spacing: -10px; color: #1a1a1a; background: linear-gradient(180deg, #2a2a2a 0%, #666 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-align: center; position: relative; z-index: 2; line-height: .9; }
+  .globe-map { position: relative; width: 100%; aspect-ratio: 2/1; margin-top: -60px; background: url('https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg') center/contain no-repeat; opacity: .35; filter: grayscale(1); border-radius: 50% / 30%; }
+  .globe-pins { position: absolute; inset: 0; }
+  .globe-pins .pin { position: absolute; background: #0a0a0a; color: #fff; padding: 10px 18px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); font-size: 11px; font-weight: 700; letter-spacing: .5px; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+  .globe-pins .pin span { display: inline-block; transform: rotate(45deg); }
+  .globe-pins .pin.p1 { top: 34%; left: 20%; }
+  .globe-pins .pin.p2 { top: 46%; left: 26%; }
+  .globe-pins .pin.p3 { top: 46%; left: 62%; }
+  .globe-pins .pin.p4 { top: 58%; left: 72%; }
+  .we-are-here { position: absolute; bottom: 0; left: 0; right: 0; font-size: clamp(60px, 12vw, 180px); font-weight: 900; color: transparent; -webkit-text-stroke: 2px rgba(0,0,0,.08); letter-spacing: -4px; text-align: center; line-height: 1; pointer-events: none; }
+
+  /* Testimonials */
+  .testimonials { position: relative; padding: 100px 0; background: linear-gradient(rgba(10,10,15,.88), rgba(10,10,15,.92)), url('/__l5e/assets-v1/1c64b1c2-cbcb-4705-9dd1-e361061c5417/circuit-bg.png') center/cover no-repeat; color: #fff; overflow: hidden; }
+  .test-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: center; position: relative; }
+  .test-left .chip { display: inline-block; background: #fff; color: #0a0a0a; padding: 8px 20px; border-radius: 30px; font-size: 13px; font-weight: 600; margin-bottom: 24px; }
+  .test-left h2 { font-size: 42px; font-weight: 800; line-height: 1.2; }
+  .test-avatars { display: flex; margin-top: 30px; }
+  .test-avatars .av { width: 48px; height: 48px; border-radius: 50%; margin-left: -12px; border: 3px solid #111; background-size: cover; background-position: center; cursor: pointer; transition: transform .2s; }
+  .test-avatars .av:hover { transform: translateY(-4px); }
+  .test-avatars .av:first-child { margin-left: 0; }
+  .test-avatars .av.active { border-color: #e63946; transform: translateY(-4px); }
+  .test-card { background: #fff; color: #0a0a0a; padding: 44px; border-radius: 16px; position: relative; min-height: 260px; }
+  .test-card .avatar { width: 74px; height: 74px; border-radius: 50%; background-size: cover; background-position: center; position: absolute; top: -37px; left: 40px; border: 4px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+  .test-card p { margin: 30px 0 24px; color: #444; font-size: 15px; line-height: 1.7; }
+  .test-card h4 { font-size: 20px; font-weight: 700; }
+  .test-card .role { color: #888; font-size: 14px; }
+  .dots { display: flex; gap: 10px; margin-top: 30px; justify-content: center; }
+  .dots span { width: 10px; height: 10px; border-radius: 50%; background: #555; cursor: pointer; transition: all .2s; }
+  .dots span.active { background: #fff; width: 30px; border-radius: 20px; }
+
+  /* Footer */
+  footer { background: #0a0a0a; color: #fff; padding: 60px 0 30px; text-align: center; }
+  footer .foot-links { display: flex; gap: 32px; justify-content: center; margin-bottom: 30px; flex-wrap: wrap; font-weight: 500; }
+  footer .copy { opacity: .6; font-size: 14px; }
+
+  @media (max-width: 900px) {
+    .nav-links, .hero-image { display: none; }
+    .hero h1 { font-size: 36px; }
+    .hero-grid, .stats-grid, .values-grid, .mission, .test-grid { grid-template-columns: 1fr; }
+    .stat-cards, .values-cards, .why-grid, .infra-grid, .life-grid { grid-template-columns: 1fr 1fr; }
+    .tabs { flex-direction: column; }
+    .stats-text h2, .values-text h2, .mission-right h2, .why-us h2, .global h2, .test-left h2 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#"><img src="./src/assets/Talentstree-logo.png" alt="Talentstree"/></a>
+    <nav class="primary">
+      <div class="nav-item"><a class="nav-link" href="#">Home</a></div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Company <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Who We Are</h4><ul>
+              <li><a href="about-Us.html"><span class="dot"></span>About Us</a></li>
+              <li><a href="leadershipCircle.html"><span class="dot"></span>Leadership Circle</a></li>
+              <li><a href="#"><span class="dot"></span>Culture &amp; Values</a></li>
+              <li><a href="#"><span class="dot"></span>Newsroom</a></li>
+            </ul></div>
+            <div><h4>Partnerships</h4><ul>
+              <li><a href="becomeAPartner.html"><span class="dot"></span>Become a Partner</a></li>
+              <li><a href="#"><span class="dot"></span>Referral Network</a></li>
+              <li><a href="#"><span class="dot"></span>Team Extension</a></li>
+              <li><a href="#"><span class="dot"></span>Client Voices</a></li>
+            </ul></div>
+            <div><h4>Working With Us</h4><ul>
+              <li><a href="#"><span class="dot"></span>Open Roles</a></li>
+              <li><a href="#"><span class="dot"></span>Delivery Playbook</a></li>
+              <li><a href="#"><span class="dot"></span>Case Studies</a></li>
+              <li><a href="#"><span class="dot"></span>Talk to Us</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Building at scale</strong><span>See how we ship production-grade platforms in 90 days.</span></div>
+              <a class="btn btn-primary" href="#">Read the story →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Services <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Web Platforms</h4><ul>
+              <li><a href="#"><span class="dot"></span>Laravel Builds</a></li>
+              <li><a href="#"><span class="dot"></span>Django &amp; Python</a></li>
+              <li><a href="#"><span class="dot"></span>Node.js Systems</a></li>
+              <li><a href="#"><span class="dot"></span>Rails Craft</a></li>
+            </ul></div>
+            <div><h4>Mobile Craft</h4><ul>
+              <li><a href="#"><span class="dot"></span>Native Android</a></li>
+              <li><a href="#"><span class="dot"></span>iOS Studio</a></li>
+              <li><a href="#"><span class="dot"></span>React Native</a></li>
+              <li><a href="#"><span class="dot"></span>Flutter Motion</a></li>
+            </ul></div>
+            <div><h4>Frontend &amp; Design</h4><ul>
+              <li><a href="#"><span class="dot"></span>Experience Design</a></li>
+              <li><a href="#"><span class="dot"></span>Vue Interfaces</a></li>
+              <li><a href="#"><span class="dot"></span>Angular Systems</a></li>
+              <li><a href="#"><span class="dot"></span>React Foundations</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Ship 2× faster</strong><span>Full-stack squads plugged into your roadmap in a week.</span></div>
+              <a class="btn btn-primary" href="#">Explore squads →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Industries <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Commerce</h4><ul>
+              <li><a href="#"><span class="dot"></span>Retail &amp; Ecommerce</a></li>
+              <li><a href="#"><span class="dot"></span>Marketplaces</a></li>
+              <li><a href="#"><span class="dot"></span>Supply &amp; Logistics</a></li>
+            </ul></div>
+            <div><h4>People &amp; Places</h4><ul>
+              <li><a href="#"><span class="dot"></span>Learning Platforms</a></li>
+              <li><a href="#"><span class="dot"></span>Real Estate Tech</a></li>
+              <li><a href="#"><span class="dot"></span>Travel &amp; Hospitality</a></li>
+            </ul></div>
+            <div><h4>Business Systems</h4><ul>
+              <li><a href="#"><span class="dot"></span>Healthcare Tech</a></li>
+              <li><a href="#"><span class="dot"></span>HRIS Suites</a></li>
+              <li><a href="#"><span class="dot"></span>Cybersecurity</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Industry playbooks</strong><span>Battle-tested blueprints for regulated verticals.</span></div>
+              <a class="btn btn-primary" href="#">Download →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Digital Marketing <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Search</h4><ul>
+              <li><a href="#"><span class="dot"></span>Organic SEO</a></li>
+              <li><a href="#"><span class="dot"></span>Technical Audits</a></li>
+              <li><a href="#"><span class="dot"></span>Content Ops</a></li>
+            </ul></div>
+            <div><h4>Performance</h4><ul>
+              <li><a href="#"><span class="dot"></span>Paid Media (PPC)</a></li>
+              <li><a href="#"><span class="dot"></span>Growth Analytics</a></li>
+              <li><a href="#"><span class="dot"></span>Conversion Design</a></li>
+            </ul></div>
+            <div><h4>Brand</h4><ul>
+              <li><a href="#"><span class="dot"></span>Social Presence</a></li>
+              <li><a href="#"><span class="dot"></span>Creative Studio</a></li>
+              <li><a href="#"><span class="dot"></span>Reputation</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Full-funnel growth</strong><span>From first click to loyal customer, engineered.</span></div>
+              <a class="btn btn-primary" href="#">Book audit →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button class="nav-link" type="button">Hire Developer <i class="caret"></i></button>
+        <div class="mega">
+          <div class="mega-grid">
+            <div><h4>Backend</h4><ul>
+              <li><a href="#"><span class="dot"></span>PHP Engineers</a></li>
+              <li><a href="#"><span class="dot"></span>Laravel Experts</a></li>
+              <li><a href="#"><span class="dot"></span>Java Architects</a></li>
+            </ul></div>
+            <div><h4>Mobile</h4><ul>
+              <li><a href="#"><span class="dot"></span>Android Devs</a></li>
+              <li><a href="#"><span class="dot"></span>iOS Devs</a></li>
+              <li><a href="#"><span class="dot"></span>Cross-platform</a></li>
+            </ul></div>
+            <div><h4>Frontend &amp; Design</h4><ul>
+              <li><a href="#"><span class="dot"></span>UI/UX Designers</a></li>
+              <li><a href="#"><span class="dot"></span>Frontend Devs</a></li>
+              <li><a href="#"><span class="dot"></span>Web App Engineers</a></li>
+            </ul></div>
+            <div class="promo">
+              <div><strong>Talent in 72h</strong><span>Vetted engineers integrated with your workflow.</span></div>
+              <a class="btn btn-primary" href="#">Hire now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item"><a class="nav-link" href="#blog">Blog</a></div>
+    </nav>
+    <a class="btn btn-primary" href="#contact">Start a Project</a>
+  </div>
+</header> 
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">About Us</span>
+      <h1>Meet The Expert That Will Love Working With You</h1>
+      <p>Rightbyte Technologies is a full-cycle software and app development company that covers and manages specific client business needs with the help of the best possible technology solutions.</p>
+      <a href="#" class="btn-dark">Book A Call</a>
+    </div>
+    <div class="hero-image">
+      <div class="rbt-visual" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900'); background-size: cover; background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">TST</div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats-section">
+  <div class="container stats-grid">
+    <div class="stat-cards">
+      <div class="stat-card"><div class="num">250+</div><div class="label">Projects</div></div>
+      <div class="stat-card"><div class="num">150+</div><div class="label">Clients</div></div>
+      <div class="stat-card"><div class="num">15+</div><div class="label">Years Experience</div></div>
+      <div class="stat-card"><div class="num">50+</div><div class="label">Top Brands</div></div>
+    </div>
+    <div class="stats-text">
+      <h2>Who We Are</h2>
+      <p>Since 2008, we have been inventing digital breakthroughs, helping startups and enterprises come out on top in their markets.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Trust -->
+<section class="trust">
+  <div class="container">
+    <h2>See Who Trust Us</h2>
+    <div class="logos">
+      <div class="logo-pill c1">Collabera</div>
+      <div class="logo-pill c2">PS</div>
+      <div class="logo-pill c3">NOKIA</div>
+      <div class="logo-pill c4">Jio DIGITAL LIFE</div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="values">
+  <div class="container values-grid">
+    <div class="values-text">
+      <h2>A Group of Creative Minds Developing the World's Top Apps and Websites</h2>
+      <p>We at Rightbyte believe in our core values and ensure they will help you succeed in your business. We believe in a healthy environment where we can share our thoughts and understanding.</p>
+      <p>Our core values are the reason behind our success as an organization. Rightbyte is happily ready to share our core values with our clients so they can also properly understand our work culture.</p>
+    </div>
+    <div class="values-cards">
+      <div class="value-card"><div class="value-icon">♡</div><h4>Loyalty</h4></div>
+      <div class="value-card"><div class="value-icon">◉</div><h4>Honesty</h4></div>
+      <div class="value-card"><div class="value-icon">👍</div><h4>Trust</h4></div>
+      <div class="value-card"><div class="value-icon">◈</div><h4>Transparency</h4></div>
+      <div class="value-card"><div class="value-icon">📋</div><h4>Accountability</h4></div>
+      <div class="value-card"><div class="value-icon">⟲</div><h4>Value-centricity</h4></div>
+    </div>
+  </div>
+
+  <div class="container reinvent">
+    <h2>Reinventing Businesses With The Innovative Solutions</h2>
+    <p>Rightbyte Technologies growth and success reflect the excellence of delivering top-notch solutions. By providing software-related solutions that are scalable, dependable, user-centric, and simple to use, we hope to empower a variety of sectors.</p>
+    <p>Our team chooses tested strategies to stay one step ahead of the market competition. To overcome obstacles and achieve corporate goals, we have the top subject matter specialists in the business.</p>
+  </div>
+</section>
+
+<!-- Principles -->
+<section class="principles">
+  <div class="container">
+    <span class="badge">Our Guiding Principles</span>
+    <div class="tabs">
+      <div class="tab active" data-tab="0">Reputation</div>
+      <div class="tab" data-tab="1">Respect</div>
+      <div class="tab" data-tab="2">Transparency</div>
+      <div class="tab" data-tab="3">A Positive Attitude</div>
+      <div class="tab" data-tab="4">Proactive</div>
+    </div>
+    <div class="tab-content" id="tab-content">
+      <h3>Reputation</h3>
+      <p>We make every effort to guarantee the project's success and deliver solutions on time for our clients. As a young, dynamic team, establishing a solid reputation is paramount.</p>
+    </div>
+
+    <div class="cta-banner">
+      <h2>You Dream, We Promise it to Convert it Into Reality</h2>
+      <a href="#" class="btn-light">Contact Us!</a>
+    </div>
+  </div>
+</section>
+
+<!-- Mission Vision Values -->
+<section class="mission">
+  <div class="mission-left">
+    <h3>Perks &amp; Benefits With Us</h3>
+    <div class="perk"><span class="perk-icon">👍</span> Flexible Working Hours</div>
+    <div class="perk"><span class="perk-icon">👍</span> Daily Snacks &amp; Drinks</div>
+    <div class="perk"><span class="perk-icon">👍</span> Performance Bonus</div>
+    <div class="perk"><span class="perk-icon">👍</span> Learning opportunities</div>
+  </div>
+  <div class="mission-right">
+    <span class="mvv-badge">Mission And Vision</span>
+    <h2>Getting Clients' Trust &amp; Still a Long Way to Go</h2>
+
+    <div class="mvv-block">
+      <div class="mvv-head">👁 Our Mission</div>
+      <p>We create software. We collaborate with our clients to make the world a better place for everyone.</p>
+    </div>
+    <div class="mvv-block">
+      <div class="mvv-head">◎ Our Vision</div>
+      <p>We create the globe is a concise but comprehensive statement that sums up our company's mission.</p>
+    </div>
+    <div class="mvv-block">
+      <div class="mvv-head">⟲ Values</div>
+      <ul>
+        <li>We work hard at what we like to do.</li>
+        <li>We take pride in our team and strive for improvement.</li>
+        <li>We get the desired results by cooperating flexibly and honestly.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section class="why-us">
+  <div class="container">
+    <div class="subtitle">We support you in achieving your aim by solving the problems your users face</div>
+    <h2>Why Us</h2>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon">✓</div><h4>Result-Oriented</h4><p>The only indicator of the project's success is the achievement of the g...</p><a class="read-more" href="#">Read More</a></div>
+      <div class="why-card"><div class="why-icon">⇅</div><h4>Flexible</h4><p>We already have 100+ highly skilled IT specialists on our team. We can...</p><a class="read-more" href="#">Read More</a></div>
+      <div class="why-card"><div class="why-icon">◈</div><h4>Transparent</h4><p>We work openly and honestly with all of our clients. We guarantee cons...</p><a class="read-more" href="#">Read More</a></div>
+      <div class="why-card"><div class="why-icon">◎</div><h4>Experienced</h4><p>Our skilled team is well-managed to provide software d...</p><a class="read-more" href="#">Read More</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Infrastructure -->
+<section class="infra">
+  <div class="container">
+    <span class="badge">Our Infrastructure</span>
+    <h2>State-of-The-Art IT Infrastructure at Rightbyte</h2>
+    <p class="lead">We ensure world-class infrastructure by providing our employees with a comfortable, stress-free office environment. Our mission is to give each colleague the tools and resources necessary to work comfortably, efficiently, and effectively.</p>
+    <div class="infra-grid">
+      <div class="infra-img" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=800')"></div>
+      <div class="infra-img" style="background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800')"></div>
+      <div class="infra-img" style="background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800')"></div>
+      <div class="infra-img" style="background-image:url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Life at Rightbyte -->
+<section class="life">
+  <div class="container">
+    <span class="badge">Enjoy The Life at Rightbyte</span>
+    <h2>We celebrate festivals, birthdays, functions, and many more things together. Enjoy life as a part of Rightbyte.</h2>
+    <div class="life-grid">
+      <div class="life-img" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800')"></div>
+      <div class="life-img" style="background-image:url('https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800')"></div>
+      <div class="life-img tall" style="background-image:url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800')"></div>
+      <div class="life-img" style="background-image:url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800')"></div>
+      <div class="life-img" style="background-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Global Offices — WE ARE HERE -->
+<section class="global">
+  <div class="container">
+    <span class="badge">Our Global Offices</span>
+    <h2>Many of our clients are based in the international market, so we've decided to share our development centre's location.</h2>
+    <p class="lead">Rightbyte is one of the most trusted names in web development companies, and if you're searching for a quality, reputable company, look no further than Rightbyte.</p>
+    <div class="globe-wrap">
+      <div class="rbt-ghost">RBT</div>
+      <div class="globe-map">
+        <div class="globe-pins">
+          <div class="pin p1"><span>CANADA</span></div>
+          <div class="pin p2"><span>USA</span></div>
+          <div class="pin p3"><span>INDIA</span></div>
+          <div class="pin p4"><span>SINGAPORE</span></div>
+        </div>
+      </div>
+      <div class="we-are-here">WE ARE HERE</div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="container test-grid">
+    <div class="test-left">
+      <span class="chip">Client Feedbacks</span>
+      <h2>Hear What Our Client Say About Us!</h2>
+      <div class="test-avatars" id="test-avatars"></div>
+    </div>
+    <div class="test-card" id="test-card">
+      <div class="avatar" id="test-avatar"></div>
+      <p id="test-text"></p>
+      <h4 id="test-name"></h4>
+      <div class="role" id="test-role"></div>
+    </div>
+  </div>
+  <div class="dots" id="test-dots"></div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="logo" style="justify-content: center; display: flex; margin-bottom: 24px;"><span class="dot">b.</span> <span>RIGHT</span><span class="light">BYTE</span></div>
+    <div class="foot-links">
+      <a href="#">Home</a>
+      <a href="#">Company</a>
+      <a href="#">Services</a>
+      <a href="#">Industries</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="copy">© 2026 Rightbyte Technologies. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  const tabData = [
+    { title: 'Reputation', text: "We make every effort to guarantee the project's success and deliver solutions on time for our clients. As a young, dynamic team, establishing a solid reputation is paramount." },
+    { title: 'Respect', text: "We treat every client, colleague, and partner with genuine respect. Diverse ideas make better products." },
+    { title: 'Transparency', text: "Open communication and clear reporting keep every stakeholder aligned throughout the project." },
+    { title: 'A Positive Attitude', text: "A can-do mindset drives us through every challenge and keeps our team energized." },
+    { title: 'Proactive', text: "We anticipate needs and act before problems arise, delivering value beyond expectations." }
+  ];
+  const tabs = document.querySelectorAll('.tab');
+  const content = document.getElementById('tab-content');
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    const d = tabData[t.dataset.tab];
+    content.innerHTML = `<h3>${d.title}</h3><p>${d.text}</p>`;
+  }));
+
+  // Testimonials toggle
+  const testimonials = [
+    { name: 'Ankit Jain', role: 'CTO, NJ Group Singapore', img: 'https://randomuser.me/api/portraits/men/32.jpg',
+      text: "The Rightbyte's software development team are excellent. We often collaborate with them on various projects, ranging in complexity from easy to sophisticated, and they do an excellent job. Communication flows easily and frequently. The team is dependable, quick to act, and responsive." },
+    { name: 'Sarah Mitchell', role: 'Product Head, FinEdge', img: 'https://randomuser.me/api/portraits/women/44.jpg',
+      text: "Working with Rightbyte transformed our product roadmap. Their engineers understood our domain quickly and delivered scalable features weeks ahead of schedule. True partners, not just vendors." },
+    { name: 'Rahul Verma', role: 'Founder, LogiTrack', img: 'https://randomuser.me/api/portraits/men/68.jpg',
+      text: "From day one, the Rightbyte team acted as an extension of our own. Their transparency, code quality, and proactive suggestions saved us significant time and cost." },
+    { name: 'Emily Chen', role: 'VP Engineering, HealthOS', img: 'https://randomuser.me/api/portraits/women/65.jpg',
+      text: "Rightbyte delivered a HIPAA-ready platform that our compliance team praised. Their attention to security detail and clean architecture set them apart." },
+    { name: 'David O\'Connor', role: 'CEO, RetailSpring', img: 'https://randomuser.me/api/portraits/men/85.jpg',
+      text: "A team that truly cares. They challenged our assumptions, proposed better UX flows, and shipped a beautiful, fast storefront. Highly recommended." }
+  ];
+  const avatarsEl = document.getElementById('test-avatars');
+  const dotsEl = document.getElementById('test-dots');
+  const nameEl = document.getElementById('test-name');
+  const roleEl = document.getElementById('test-role');
+  const textEl = document.getElementById('test-text');
+  const avatarEl = document.getElementById('test-avatar');
+
+  testimonials.forEach((t, i) => {
+    const a = document.createElement('div');
+    a.className = 'av' + (i === 0 ? ' active' : '');
+    a.style.backgroundImage = `url('${t.img}')`;
+    a.addEventListener('click', () => select(i));
+    avatarsEl.appendChild(a);
+    const d = document.createElement('span');
+    if (i === 0) d.className = 'active';
+    d.addEventListener('click', () => select(i));
+    dotsEl.appendChild(d);
+  });
+
+  function select(i) {
+    const t = testimonials[i];
+    nameEl.textContent = t.name;
+    roleEl.textContent = t.role;
+    textEl.textContent = t.text;
+    avatarEl.style.backgroundImage = `url('${t.img}')`;
+    [...avatarsEl.children].forEach((c, j) => c.classList.toggle('active', i === j));
+    [...dotsEl.children].forEach((c, j) => c.classList.toggle('active', i === j));
+  }
+  select(0);
+</script>
+
+</body>
+</html>

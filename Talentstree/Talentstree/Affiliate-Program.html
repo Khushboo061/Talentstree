@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Affiliate Program in Software Development | Rightbyte Technologies</title>
+<meta name="description" content="Join the Rightbyte Affiliate Partner Program. Earn commissions by referring clients to a leading software development and consulting company." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Poppins', sans-serif; color: #1a1a1a; line-height: 1.6; background: #fff; }
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header { background: linear-gradient(rgba(5,5,10,.92), rgba(5,5,10,.96)), url('/__l5e/assets-v1/1c64b1c2-cbcb-4705-9dd1-e361061c5417/circuit-bg.png') center/cover no-repeat; color: #fff; position: sticky; top: 0; z-index: 100; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 40px; max-width: 1400px; margin: 0 auto; }
+  .logo { font-weight: 800; font-size: 22px; letter-spacing: 2px; display: flex; align-items: center; gap: 6px; }
+  .logo .light { color: #aaa; font-weight: 500; letter-spacing: 4px; }
+  .nav-links { display: flex; gap: 36px; list-style: none; font-size: 15px; font-weight: 500; align-items: center; }
+  .nav-links a:hover { color: #e63946; }
+  .nav-links .has-caret::after { content: " ⌄"; font-size: 12px; opacity: .8; }
+  .quote-btn { background: #fff; color: #0a0a0a; padding: 12px 26px; border-radius: 40px; font-weight: 600; transition: transform .2s; }
+  .quote-btn:hover { transform: translateY(-2px); }
+
+  /* Hero */
+  .hero { padding: 90px 0; background: #fff; position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; top: -160px; left: -160px; width: 420px; height: 420px; border-radius: 50%; border: 40px solid #f2f2f2; z-index: 0; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
+  .pill { display: inline-block; background: #0a0a0a; color: #fff; padding: 12px 26px; border-radius: 40px; font-weight: 700; font-size: 14px; margin-bottom: 28px; }
+  .hero h1 { font-size: 54px; font-weight: 800; line-height: 1.15; color: #0a0a0a; margin-bottom: 26px; }
+  .hero p { color: #444; font-size: 16px; margin-bottom: 34px; max-width: 560px; }
+  .btn-dark { display: inline-block; background: #0a0a0a; color: #fff; padding: 16px 38px; border-radius: 40px; font-weight: 600; transition: transform .2s; }
+  .btn-dark:hover { transform: translateY(-2px); }
+  .btn-white { display: inline-block; background: #fff; color: #0a0a0a; padding: 16px 38px; border-radius: 40px; font-weight: 600; transition: transform .2s; }
+  .btn-white:hover { transform: translateY(-2px); }
+  .hero-img { border-radius: 260px 12px 12px 12px; overflow: hidden; background: linear-gradient(135deg,#e8b4b4,#c98a8a); aspect-ratio: 4/3; position: relative; }
+  .hero-img img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+
+  /* Section: Our Affiliate Program */
+  .program { padding: 90px 0; background: #f7f7f7; }
+  .program-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .program p { color: #444; margin-bottom: 18px; font-size: 15.5px; }
+  .program h2 { font-size: 26px; margin-bottom: 24px; color: #0a0a0a; }
+  .accordion { display: flex; flex-direction: column; gap: 18px; }
+  .acc { background: #fff; border-radius: 20px; padding: 26px 30px; box-shadow: 0 2px 12px rgba(0,0,0,.04); cursor: pointer; }
+  .acc-head { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 20px; }
+  .acc-head .ico { font-size: 26px; font-weight: 300; color: #0a0a0a; }
+  .acc-body { margin-top: 14px; color: #555; font-size: 15px; display: none; }
+  .acc.open .acc-body { display: block; }
+  .acc.open .ico::before { content: "–"; }
+  .acc:not(.open) .ico::before { content: "+"; }
+
+  /* Advantages */
+  .adv { padding: 90px 0; text-align: center; }
+  .adv h2 { font-size: 42px; font-weight: 800; margin-bottom: 18px; }
+  .adv > .container > p { color: #555; max-width: 900px; margin: 0 auto 50px; }
+  .adv-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 30px; }
+  .adv-card { padding: 40px 30px; border-radius: 16px; transition: box-shadow .3s; text-align: center; }
+  .adv-card:hover, .adv-card.active { box-shadow: 0 20px 40px rgba(0,0,0,.08); }
+  .adv-card .icon { width: 78px; height: 78px; border-radius: 50%; background: #f0f0f0; margin: 0 auto 22px; display: flex; align-items: center; justify-content: center; font-size: 32px; }
+  .adv-card h3 { font-size: 20px; margin-bottom: 14px; }
+  .adv-card p { color: #555; font-size: 15px; }
+
+  /* Become CTA banner */
+  .become { padding: 80px 0; }
+  .become-banner { position: relative; border-radius: 20px; overflow: hidden; padding: 90px 40px; color: #fff; text-align: center; background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.65)), url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1600') center/cover no-repeat; }
+  .become-banner h2 { font-size: 44px; font-weight: 800; margin-bottom: 20px; line-height: 1.2; }
+  .become-banner p { max-width: 780px; margin: 0 auto 34px; font-size: 16px; }
+
+  /* How it works */
+  .how { padding: 90px 0; text-align: center; position: relative; overflow: hidden; }
+  .how::after { content: ""; position: absolute; right: -80px; bottom: -80px; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle at center, transparent 55%, #eee 56%, transparent 58%, #eee 59%, transparent 61%, #eee 62%, transparent 64%); opacity: .5; z-index: 0; }
+  .how .pill { background: #0a0a0a; }
+  .how h2 { font-size: 42px; font-weight: 800; margin-bottom: 60px; }
+  .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 40px; position: relative; z-index: 1; }
+  .step .circle { width: 130px; height: 130px; border-radius: 50%; background: #0a0a0a; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 60px; font-weight: 800; margin: 0 auto 26px; }
+  .step h3 { font-size: 22px; margin-bottom: 14px; }
+  .step p { color: #555; max-width: 300px; margin: 0 auto 10px; font-size: 15px; }
+  .step a { color: #0a0a0a; font-weight: 600; border-bottom: 1px solid #0a0a0a; }
+  .dash { position: absolute; top: 65px; left: 16.66%; width: 66%; height: 60px; z-index: 0; }
+
+  /* Footer */
+  footer { background: linear-gradient(rgba(5,5,10,.94), rgba(5,5,10,.97)), url('/__l5e/assets-v1/1c64b1c2-cbcb-4705-9dd1-e361061c5417/circuit-bg.png') center/cover no-repeat; color: #ccc; padding: 70px 0 30px; margin-top: 40px; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+  footer h4 { color: #fff; margin-bottom: 20px; font-size: 16px; }
+  footer ul { list-style: none; }
+  footer li { margin-bottom: 10px; font-size: 14px; }
+  footer li a:hover { color: #e63946; }
+  .footer-bottom { border-top: 1px solid #333; padding-top: 24px; text-align: center; font-size: 13px; }
+
+  @media (max-width: 900px) {
+    .hero-grid, .program-grid, .adv-grid, .steps, .footer-grid { grid-template-columns: 1fr; }
+    .hero h1, .adv h2, .become-banner h2, .how h2 { font-size: 34px; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">b. <span>RIGHT</span><span class="light">BYTE</span></div>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a class="has-caret" href="/AboutUs.html">Company</a></li>
+      <li><a class="has-caret" href="#">Services</a></li>
+      <li><a class="has-caret" href="#">Industries</a></li>
+      <li><a class="has-caret" href="#">Digital Marketing</a></li>
+      <li><a class="has-caret" href="#">Hire Developers</a></li>
+      <li><a href="#">Blog</a></li>
+    </ul>
+    <a class="quote-btn" href="/contact-us.html">Request a Quote</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="pill">Join the Software Affiliate Partner Program</span>
+      <h1>Affiliate Program in Software Development</h1>
+      <p>Do you enjoy collaborating with clients at the outsourcing software development company? Do you frequently link your friends with the resources they need? Are you naturally a promoter?</p>
+      <a class="btn-dark" href="#become">Get Started</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000" alt="Affiliate marketing" />
+    </div>
+  </div>
+</section>
+
+<!-- Our Affiliate Program -->
+<section class="program">
+  <div class="container program-grid">
+    <div>
+      <span class="pill">Our Affiliate Program</span>
+      <p style="margin-top:26px;">In addition to the services you already offer, if you are a reputable consultancy, an independent consultant, or a marketing agency, you could need software development services for your clients. We recognize that developing software is not one of your top priorities. Still, we are prepared to take on this responsibility and provide your clients with software specifically suited to their industry and business requirements.</p>
+      <p>We can look for new chances for custom software development services if you work in sales. It would be best if you supplied us with pertinent leads, and we'll compensate you for your work through our referral program.</p>
+      <p>Join the Rightbyte's Affiliate Programme to receive compensation for the leads you send us for IT consulting and software development services.</p>
+    </div>
+    <div>
+      <h2>Choose A Referral Rate Model</h2>
+      <div class="accordion">
+        <div class="acc open">
+          <div class="acc-head">Flat Rate Model <span class="ico"></span></div>
+          <div class="acc-body">Suits first-time affiliates experimenting with the affiliate commission methodology.</div>
+        </div>
+        <div class="acc">
+          <div class="acc-head">Recurring Rate Model <span class="ico"></span></div>
+          <div class="acc-body">Earn a recurring commission for every ongoing engagement your referral maintains with Rightbyte.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Advantages -->
+<section class="adv">
+  <div class="container">
+    <h2>Rightbyte's ADVANTAGES</h2>
+    <p>Join the affiliate program from a leading software development and consulting company and utilize your content to earn profits.</p>
+    <div class="adv-grid">
+      <div class="adv-card">
+        <div class="icon">🤝</div>
+        <h3>Best Affiliate Commission Prices</h3>
+        <p>As a top mobile app development company, we provide enticing commission rates for our affiliate partners.</p>
+      </div>
+      <div class="adv-card active">
+        <div class="icon">💳</div>
+        <h3>Quick Payout</h3>
+        <p>There is no lengthy waiting period when you work as one of our affiliate partners.</p>
+      </div>
+      <div class="adv-card">
+        <div class="icon">📊</div>
+        <h3>Effective online model</h3>
+        <p>As a leading app development company, we use a successful affiliate commission-earning scheme for our business partners.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Become CTA -->
+<section class="become" id="become">
+  <div class="container">
+    <div class="become-banner">
+      <h2>Become an Affiliate Partner of a Software Development Company</h2>
+      <p>Work as an affiliate for the top web and mobile app development company and earn a commission for online content-based referrals.</p>
+      <a class="btn-white" href="/contact-us.html">Let's Collaborate</a>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="how">
+  <div class="container">
+    <span class="pill">How Rightbyte Affiliate Program Work:</span>
+    <h2 style="margin-top:24px;">Here's how Our Affiliate Program Works:</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="circle">1</div>
+        <h3>Join the Program</h3>
+        <p>The Rightbyte's affiliate program is open to everyone. You don't even have to be a customer.</p>
+        <a href="#">Read More</a>
+      </div>
+      <div class="step">
+        <div class="circle">2</div>
+        <h3>Share With Your Audience</h3>
+        <p>To earn that sweet recurring commission, all you need to do is start sharing Rightbyte with your audience.</p>
+        <a href="#">Read More</a>
+      </div>
+      <div class="step">
+        <div class="circle">3</div>
+        <h3>Earn!</h3>
+        <p>The more you promote Rightbyte's work to your audience, the greater your earnings.</p>
+        <a href="#">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="logo" style="color:#fff; margin-bottom:16px;">b. <span>RIGHT</span><span class="light">BYTE</span></div>
+      <p style="font-size:14px; color:#aaa; max-width:340px;">Rightbyte Technologies — building custom software, web, and mobile solutions that drive real business growth.</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="/AboutUs.html">About Us</a></li>
+        <li><a href="/Career.html">Careers</a></li>
+        <li><a href="/LeadershipCircle.html">Leadership</a></li>
+        <li><a href="/becomeAPartner.html">Become a Partner</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="/Our-Methodology.html">Our Methodology</a></li>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Mobile Apps</a></li>
+        <li><a href="#">Digital Marketing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="/contact-us.html">Contact Us</a></li>
+        <li>info@rightbyte.com</li>
+        <li>+1 (000) 000-0000</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Rightbyte Technologies. All rights reserved.</div>
+</footer>
+
+<script>
+  document.querySelectorAll('.acc').forEach(a => {
+    a.addEventListener('click', () => {
+      document.querySelectorAll('.acc').forEach(x => x !== a && x.classList.remove('open'));
+      a.classList.toggle('open');
+    });
+  });
+</script>
+</body>
+</html>
